@@ -1,0 +1,3 @@
+{ "name": "Konzertradar", "short_name": "Radar", "start_url": "./", "display": "standalone",
+  "background_color": "#05050b", "theme_color": "#05050b",
+  "icons": [ { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png" }, { "src": "assets/icon.svg", "sizes": "any", "type": "image/svg+xml" } ] }

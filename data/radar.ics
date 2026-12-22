@@ -1,0 +1,128 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//konzertradar//DE
+CALSCALE:GREGORIAN
+X-WR-CALNAME:KONZERTRADAR
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:1c80ecbbf0fd@konzertradar
+DTSTAMP:20261221T234615Z
+DTSTART;TZID=Europe/Berlin:20270207T190000
+DTEND;TZID=Europe/Berlin:20270207T220000
+SUMMARY:Two Door Cinema Club
+LOCATION:Inselparkhalle\, Hamburg
+DESCRIPTION:Platz 15 in deiner Mediathek\nhttps://www.eventim.de/en/artist/two-door-cinema-club/
+URL:https://www.eventim.de/en/artist/two-door-cinema-club/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Two Door Cinema Club
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:abff783a1481@konzertradar
+DTSTAMP:20261221T234615Z
+DTSTART;TZID=Europe/Berlin:20270309T200000
+DTEND;TZID=Europe/Berlin:20270309T230000
+SUMMARY:Bonobo
+LOCATION:Georg Elser Halle\, Hamburg
+DESCRIPTION:Platz 18 in deiner Mediathek\nhttps://www.stereoboard.com/Bonobo-tickets
+URL:https://www.stereoboard.com/Bonobo-tickets
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Bonobo
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:79d172016b2e@konzertradar
+DTSTAMP:20261221T234615Z
+DTSTART;TZID=Europe/Berlin:20270317T200000
+DTEND;TZID=Europe/Berlin:20270317T230000
+SUMMARY:Betterov
+LOCATION:Laeiszhalle\, Kleiner Saal (Lesung)\, Hamburg
+DESCRIPTION:Platz 32 in deiner Mediathek\nhttps://www.mvp.de/hamburg/veranstaltungen/betterov-goldener-retriever-musikalische-lesung-hamburg/
+URL:https://www.mvp.de/hamburg/veranstaltungen/betterov-goldener-retriever-musikalische-lesung-hamburg/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Betterov
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:17d7495b06a3@konzertradar
+DTSTAMP:20261221T234615Z
+DTSTART;TZID=Europe/Berlin:20270320T190000
+DTEND;TZID=Europe/Berlin:20270320T220000
+SUMMARY:Kakkmaddafakka
+LOCATION:Grosse Freiheit 36\, Hamburg
+DESCRIPTION:Platz 21 in deiner Mediathek\nhttps://www.regioactive.de/themen/kakkmaddafakka
+URL:https://www.regioactive.de/themen/kakkmaddafakka
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Kakkmaddafakka
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a8be5556e64b@konzertradar
+DTSTAMP:20261221T234615Z
+DTSTART;TZID=Europe/Berlin:20270410T200000
+DTEND;TZID=Europe/Berlin:20270410T230000
+SUMMARY:Leoniden
+LOCATION:Sporthalle Hamburg\, Hamburg
+DESCRIPTION:Platz 7 in deiner Mediathek\nhttps://www.eventim.de/en/artist/leoniden/
+URL:https://www.eventim.de/en/artist/leoniden/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Leoniden
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:88f6af05fc5c@konzertradar
+DTSTAMP:20261221T234615Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270423
+SUMMARY:Von Wegen Lisbeth
+LOCATION:Die Pumpe\, Kiel
+DESCRIPTION:Platz 4 in deiner Mediathek\nhttps://ms-aktuell.de/welt/von-wegen-lisbeth-clubtour-2027/
+URL:https://ms-aktuell.de/welt/von-wegen-lisbeth-clubtour-2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Von Wegen Lisbeth
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c709c332d422@konzertradar
+DTSTAMP:20261221T234615Z
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270627
+SUMMARY:Kraftklub
+LOCATION:Volksparkstadion\, Hamburg
+DESCRIPTION:Platz 12 in deiner Mediathek\nhttps://ms-aktuell.de/welt/kraftklub-tour-2027-18-09-2026/
+URL:https://ms-aktuell.de/welt/kraftklub-tour-2027-18-09-2026/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Kraftklub
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a21b52d62508@konzertradar
+DTSTAMP:20261221T234615Z
+DTSTART;VALUE=DATE:20271011
+DTEND;VALUE=DATE:20271012
+SUMMARY:Roy Bianco & Die Abbrunzati Boys
+LOCATION:Barclays Arena\, Hamburg
+DESCRIPTION:Platz 40 in deiner Mediathek\nhttps://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/roy-bianco-die-abbrunzati-boys-1/
+URL:https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/roy-bianco-die-abbrunzati-boys-1/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Roy Bianco & Die Abbrunzati Boys
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

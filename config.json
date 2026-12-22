@@ -1,0 +1,22 @@
+{
+  "appName": "KONZERTRADAR",
+  "appUrl": "https://DEIN-GITHUB-NAME.github.io/konzertradar/",
+  "watch": [
+    { "name": "Hamburg", "lat": 53.5511, "lon": 9.9937, "radiusKm": 60 }
+  ],
+  "countries": ["DE", "DK", "NL", "AT", "CH", "BE", "PL", "CZ"],
+  "notify": {
+    "newConcerts": true,
+    "newMinScore": 20,
+    "anywhereMaxRank": 25,
+    "reminderDayBefore": true,
+    "reminderMinScore": 0,
+    "availability": true,
+    "maxPerPush": 8
+  },
+  "scan": {
+    "dailyTop": 300,
+    "rotationDays": 7,
+    "maxRequests": 4500
+  }
+}
