@@ -1,6 +1,6 @@
 {
   "appName": "KONZERTRADAR",
-  "appUrl": "https://DEIN-GITHUB-NAME.github.io/konzertradar/",
+  "appUrl": "https://herethatthere.github.io/konzertradar/",
   "watch": [
     { "name": "Hamburg", "lat": 53.5511, "lon": 9.9937, "radiusKm": 60 }
   ],
