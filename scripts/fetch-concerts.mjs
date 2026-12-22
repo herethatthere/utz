@@ -69,6 +69,7 @@ async function getJSON(url, tries = 3) {
     const res = await fetch(url, { headers: { accept: 'application/json' } });
     if (res.status === 429) { await sleep(1500 * (i + 1)); continue; }
     if (res.status === 404) return null;
+    if (res.status === 401 || res.status === 403) throw new Error(`AUTH ${url.includes('bandsintown') ? 'Bandsintown' : 'Ticketmaster'}`);
     if (!res.ok) throw new Error(`${res.status} ${url.replace(/apikey=[^&]+|app_id=[^&]+/g, 'KEY')}`);
     return res.json();
   }
@@ -195,7 +196,7 @@ const todo = artists.filter(a => a.rank <= top || (a.rank % rot) === (dayIndex %
 console.log(`Heute: ${today}. Prüfe ${todo.length} von ${artists.length} Artists.`);
 
 const fresh = [];
-let checked = 0, budgetHit = false;
+let checked = 0, budgetHit = false, authFailed = false;
 if (!haveSource) console.warn('Kein TM_API_KEY und keine BIT_APP_ID gesetzt: überspringe Abruf, verarbeite nur Erinnerungen.');
 else {
   for (const artist of todo) {
@@ -207,6 +208,10 @@ else {
       found = [...await ticketmaster(artist, st), ...await bandsintown(artist)];
     } catch (err) {
       if (err.message === 'REQUEST_BUDGET') { budgetHit = true; break; }
+      if (err.message.startsWith('AUTH')) {
+        console.error(`::error::${err.message.slice(5)} lehnt den Schlüssel ab (401/403). Secret prüfen: Consumer Key, keine Leerzeichen.`);
+        authFailed = true; break;
+      }
       console.warn(`Fehler bei ${artist.name}: ${err.message}`);
       continue;
     }
@@ -228,7 +233,7 @@ else {
 }
 
 // Ticketmaster Inventory Status: "wenige Tickets" / "ausverkauft" (nur falls der Key dafür freigeschaltet ist)
-if (env.TM_API_KEY && !budgetHit) {
+if (env.TM_API_KEY && !budgetHit && !authFailed) {
   const relevant = [...events.values()].filter(e => e.tmId && (inWatch(e) || (artistByNorm.get(normName(e.artist))?.rank ?? 9999) <= (config.notify?.anywhereMaxRank ?? 25)));
   for (let i = 0; i < relevant.length; i += 20) {
     const chunk = relevant.slice(i, i + 20);
