@@ -84,6 +84,17 @@ function color(el, i) { el.style.setProperty('--c', `var(${PALETTE[i % PALETTE.l
 const fit = name => `--len:${Math.max(6, [...name].length)}`;
 
 // ---------- Kalender (.ics) ----------
+function notes(e) {
+  const min = e.priceMin ?? e.price ?? null, max = e.priceMax ?? null;
+  const price = e.availability === 'soldout' ? 'Ausverkauft' + (min != null ? ` (regulär ab ${euro(min)})` : '')
+    : min != null ? (max && max > min ? `${euro(min)} bis ${euro(max)}` : `ab ${euro(min)}`) : 'noch nicht bekannt';
+  const L = [`Preis: ${price}${min != null && e.priceChecked ? ` (Stand ${ddmm(e.priceChecked)})` : ''}`];
+  const ti = ticketInfo(e);
+  if (ti.flag && e.availability !== 'soldout') L.push(`Status: ${ti.flag}`);
+  L.push(`Ort: ${e.venue}, ${e.city}`);
+  if (e.ticketUrl || e.url) L.push(`Tickets: ${e.ticketUrl || e.url}`);
+  return L.join('\n');
+}
 function icsFor(events) {
   const e2 = s => String(s || '').replace(/[\\;,]/g, m => '\\' + m).replace(/\n/g, '\\n');
   const stamp = new Date().toISOString().replace(/[-:]/g, '').slice(0, 15) + 'Z';
@@ -96,7 +107,7 @@ function icsFor(events) {
       L.push(`DTSTART;TZID=Europe/Berlin:${d}T${e.time.replace(':', '')}00`,
         `DTEND;TZID=Europe/Berlin:${d}T${pad(Math.min(23, h + 3))}${e.time.slice(3, 5)}00`);
     } else L.push(`DTSTART;VALUE=DATE:${d}`, `DTEND;VALUE=DATE:${addDays(e.date, 1).replace(/-/g, '')}`);
-    L.push(`SUMMARY:${e2(e.artist)}`, `LOCATION:${e2(e.venue + ', ' + e.city)}`, `DESCRIPTION:${e2(e.ticketUrl || '')}`,
+    L.push(`SUMMARY:${e2(e.artist)}`, `LOCATION:${e2(e.venue + ', ' + e.city)}`, `DESCRIPTION:${e2(notes(e))}`,
       'BEGIN:VALARM', 'ACTION:DISPLAY', `DESCRIPTION:Morgen: ${e2(e.artist)}`, 'TRIGGER:-P1D', 'END:VALARM', 'END:VEVENT');
   }
   L.push('END:VCALENDAR');

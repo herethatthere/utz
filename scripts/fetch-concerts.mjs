@@ -266,6 +266,24 @@ await writeJSON('data/concerts.json', {
 });
 
 // ---------- Kalender-Abo (data/radar.ics) ----------
+// Notiz pro Termin: immer eine Preiszeile, dazu Ticketstatus und Link
+function icsNotes(e) {
+  const eur = v => v.toLocaleString('de-DE', { minimumFractionDigits: v % 1 ? 2 : 0, maximumFractionDigits: 2 }) + ' €';
+  const dm = iso => { const d = new Date(iso); return `${String(d.getUTCDate()).padStart(2, '0')}.${String(d.getUTCMonth() + 1).padStart(2, '0')}.`; };
+  const min = e.priceMin ?? e.price ?? null, max = e.priceMax ?? null;
+  let price;
+  if (e.availability === 'soldout') price = 'Ausverkauft' + (min != null ? ` (regulär ab ${eur(min)})` : '');
+  else if (min != null) price = max && max > min ? `${eur(min)} bis ${eur(max)}` : `ab ${eur(min)}`;
+  else price = 'noch nicht bekannt';
+  const lines = [`Preis: ${price}${min != null && e.priceChecked ? ` (Stand ${dm(e.priceChecked)})` : ''}`];
+  if (e.availability === 'few') lines.push('Status: Wenige Tickets');
+  if (e.availability === 'presale') lines.push(`Vorverkauf ab ${e.saleStart ? dm(e.saleStart) : 'bald'}`);
+  if (e.availability === 'offsale') lines.push('Status: Kein Verkauf');
+  if (e.status) lines.push(`Status: ${e.status}`);
+  lines.push(`Ort: ${e.venue}, ${e.city}`);
+  if (e.ticketUrl || e.url) lines.push(`Tickets: ${e.ticketUrl || e.url}`);
+  return lines.join('\n');
+}
 // Konzerte im Radius + Top-Artists überall, mit Erinnerung am Vortag.
 {
   const esc = s => String(s || '').replace(/[\\;,]/g, m => '\\' + m).replace(/\n/g, '\\n');
@@ -285,7 +303,7 @@ await writeJSON('data/concerts.json', {
       lines.push(`DTSTART;VALUE=DATE:${d}`, `DTEND;VALUE=DATE:${next.toISOString().slice(0, 10).replace(/-/g, '')}`);
     }
     lines.push(`SUMMARY:${esc(e.artist)}${e.status ? ' (' + esc(e.status) + ')' : ''}`, `LOCATION:${esc(`${e.venue}, ${e.city}`)}`,
-      `DESCRIPTION:${esc(`${e.availability === 'soldout' ? 'Ausverkauft' : e.priceMin ? `Tickets ab ${e.priceMin.toFixed(2).replace('.', ',')} €` : ''}\n${e.ticketUrl || ''}`)}`);
+      `DESCRIPTION:${esc(icsNotes(e))}`);
     if (e.ticketUrl) lines.push(`URL:${e.ticketUrl}`);
     lines.push('BEGIN:VALARM', 'ACTION:DISPLAY', `DESCRIPTION:Morgen: ${esc(e.artist)}`, 'TRIGGER:-P1D', 'END:VALARM', 'END:VEVENT');
   }
