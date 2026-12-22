@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-21T23:46:15.229Z",
- "checkedArtists": 35,
+ "updated": "2026-12-22T00:53:54.756Z",
+ "checkedArtists": 0,
  "totalArtists": 3808,
  "sources": {
-  "ticketmaster": false,
-  "bandsintown": false,
+  "ticketmaster": true,
+  "bandsintown": true,
   "web": true
  },
  "events": [
