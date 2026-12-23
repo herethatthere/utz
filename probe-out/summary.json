@@ -1,0 +1,309 @@
+{
+ "mojo": {
+  "status": 200,
+  "url": "https://www.mojo.de/",
+  "len": 49990,
+  "jsonld": 1,
+  "events": 0,
+  "feeds": [],
+  "nextData": false,
+  "wpJson": true
+ },
+ "grossefreiheit": {
+  "status": 200,
+  "url": "https://grossefreiheit36.de/",
+  "len": 210820,
+  "jsonld": 1,
+  "events": 0,
+  "feeds": [],
+  "nextData": false,
+  "wpJson": false
+ },
+ "uebel": {
+  "status": 200,
+  "url": "https://www.uebelundgefaehrlich.com/",
+  "len": 140998,
+  "jsonld": 0,
+  "events": 0,
+  "feeds": [
+   "href=\"https://www.uebelundgefaehrlich.com/veranstaltungen/mythical-rave-pull-2/\""
+  ],
+  "nextData": false,
+  "wpJson": true
+ },
+ "knust": {
+  "status": 200,
+  "url": "https://knusthamburg.de/",
+  "len": 140752,
+  "jsonld": 0,
+  "events": 0,
+  "feeds": [
+   "href=\"https://knusthamburg.de/feed/\"",
+   "href=\"https://knusthamburg.de/comments/feed/\""
+  ],
+  "nextData": false,
+  "wpJson": true
+ },
+ "molotow": {
+  "error": "TimeoutError: The operation was aborted due to timeout"
+ },
+ "docks": {
+  "error": "TypeError: fetch failed"
+ },
+ "markthalle": {
+  "status": 200,
+  "url": "https://markthalle-hamburg.de/",
+  "len": 48505,
+  "jsonld": 1,
+  "events": 0,
+  "feeds": [
+   "href=\"https://markthalle-hamburg.de/win-a-guitar-signed-by-soundgarden-2/feed/\"",
+   "href=\"https://www.bandsintown.com/e/108995144?app_id=ggl_feed&came_from=289&utm_medium=web&utm_source=ggl_feed&utm_campaign=event&source=ea\""
+  ],
+  "nextData": false,
+  "wpJson": true
+ },
+ "gruenspan": {
+  "status": 200,
+  "url": "https://www.gruenspan.de/",
+  "len": 276139,
+  "jsonld": 13,
+  "events": 12,
+  "feeds": [],
+  "nextData": false,
+  "wpJson": true
+ },
+ "fabrik": {
+  "status": 200,
+  "url": "https://fabrik.de/",
+  "len": 174100,
+  "jsonld": 3,
+  "events": 3,
+  "feeds": [],
+  "nextData": false,
+  "wpJson": false
+ },
+ "sporthalle": {
+  "error": "TypeError: fetch failed"
+ },
+ "barclays": {
+  "status": 200,
+  "url": "https://www.barclays-arena.de/events",
+  "len": 79508,
+  "jsonld": 2,
+  "events": 0,
+  "feeds": [],
+  "nextData": false,
+  "wpJson": false
+ },
+ "inselpark": {
+  "error": "TypeError: fetch failed"
+ },
+ "elphi": {
+  "status": 200,
+  "url": "https://www.elbphilharmonie.de/de/programm/",
+  "len": 146586,
+  "jsonld": 0,
+  "events": 0,
+  "feeds": [],
+  "nextData": false,
+  "wpJson": false
+ },
+ "logo": {
+  "status": 200,
+  "url": "https://www.logohamburg.de/",
+  "len": 133497,
+  "jsonld": 1,
+  "events": 0,
+  "feeds": [
+   "href=\"https://www.logohamburg.de/feed/\"",
+   "href=\"https://www.logohamburg.de/comments/feed/\""
+  ],
+  "nextData": false,
+  "wpJson": true
+ },
+ "nochtspeicher": {
+  "status": 200,
+  "url": "https://nochtspeicher.de/",
+  "len": 137525,
+  "jsonld": 0,
+  "events": 0,
+  "feeds": [],
+  "nextData": false,
+  "wpJson": false
+ },
+ "hafenklang": {
+  "error": "TypeError: fetch failed"
+ },
+ "kampnagel": {
+  "status": 404,
+  "url": "https://kampnagel.de/programm/",
+  "len": 53605,
+  "jsonld": 1,
+  "events": 0,
+  "feeds": [],
+  "nextData": false,
+  "wpJson": false
+ },
+ "mehr": {
+  "status": 200,
+  "url": "https://www.atgentertainment.de/",
+  "len": 472604,
+  "jsonld": 2,
+  "events": 0,
+  "feeds": [
+   "href=\"/spielstaetten/musical-dome-koeln-mieten/\""
+  ],
+  "nextData": false,
+  "wpJson": false
+ },
+ "kj": {
+  "status": 200,
+  "url": "https://www.kj.de/",
+  "len": 206675,
+  "jsonld": 0,
+  "events": 0,
+  "feeds": [
+   "href=\"https://kj.de/rss.xml\""
+  ],
+  "nextData": false,
+  "wpJson": false
+ },
+ "kj_konzerte": {
+  "error": "TypeError: fetch failed"
+ },
+ "fkp": {
+  "status": 200,
+  "url": "https://fkpscorpio.com/",
+  "len": 52212,
+  "jsonld": 1,
+  "events": 0,
+  "feeds": [],
+  "nextData": false,
+  "wpJson": false
+ },
+ "mvp": {
+  "status": 200,
+  "url": "https://www.mvp.de/hamburg/veranstaltungen/",
+  "len": 387381,
+  "jsonld": 1,
+  "events": 0,
+  "feeds": [
+   "href=\"https://www.mvp.de/hamburg/veranstaltungen/theater-buehne-comedy-musicals/\"",
+   "href=\"/hamburg/veranstaltungen/der-teufel-traegt-prada-das-musical-hamburg/\"",
+   "href=\"/hamburg/veranstaltungen/die-weihnachtsbaeckerei-das-musical-schmidts-tivoli-hamburg/\"",
+   "href=\"/hamburg/veranstaltungen/die-weihnachtsbaeckerei-das-musical/\"",
+   "href=\"/hamburg/veranstaltungen/disneys-der-koenig-der-loewen-das-musical-hamburg/\"",
+   "href=\"/theater-buehne-comedy-musicals/\""
+  ],
+  "nextData": false,
+  "wpJson": false
+ },
+ "mvp_konzerte": {
+  "status": 404,
+  "url": "https://www.mvp.de/hamburg/konzerte/",
+  "len": 75710,
+  "jsonld": 0,
+  "events": 0,
+  "feeds": [
+   "href=\"https://www.mvp.de/veranstaltungen/theater-buehne-comedy-musicals/\"",
+   "href=\"/theater-buehne-comedy-musicals/\""
+  ],
+  "nextData": false,
+  "wpJson": false
+ },
+ "regioactive": {
+  "status": 403,
+  "url": "https://www.regioactive.de/events/hamburg",
+  "len": 6022,
+  "jsonld": 0,
+  "events": 0,
+  "feeds": [],
+  "nextData": false,
+  "wpJson": false
+ },
+ "stadtpark": {
+  "status": 200,
+  "url": "https://www.stadtparkopenair.de/",
+  "len": 373424,
+  "jsonld": 0,
+  "events": 0,
+  "feeds": [
+   "href=\"https://www.stadtparkopenair.de/feed/\""
+  ],
+  "nextData": false,
+  "wpJson": true
+ },
+ "uebel_prog": {
+  "status": 404,
+  "url": "https://www.uebelundgefaehrlich.com/programm/",
+  "len": 139863,
+  "jsonld": 0,
+  "events": 0,
+  "feeds": [
+   "href=\"https://www.uebelundgefaehrlich.com/veranstaltungen/mythical-rave-pull-2/\""
+  ],
+  "nextData": false,
+  "wpJson": true
+ },
+ "bahnhofpauli": {
+  "error": "TypeError: fetch failed"
+ },
+ "knust_prog": {
+  "status": 200,
+  "url": "https://knusthamburg.de/programm/",
+  "len": 483576,
+  "jsonld": 0,
+  "events": 0,
+  "feeds": [
+   "href=\"https://knusthamburg.de/feed/\"",
+   "href=\"https://knusthamburg.de/comments/feed/\""
+  ],
+  "nextData": false,
+  "wpJson": true
+ },
+ "mojo_prog": {
+  "status": 200,
+  "url": "https://www.mojo.de/programm/",
+  "len": 102808,
+  "jsonld": 1,
+  "events": 0,
+  "feeds": [],
+  "nextData": false,
+  "wpJson": true
+ },
+ "gf_prog": {
+  "status": 404,
+  "url": "https://grossefreiheit36.de/programm/",
+  "len": 133848,
+  "jsonld": 0,
+  "events": 0,
+  "feeds": [],
+  "nextData": false,
+  "wpJson": false
+ },
+ "hamburgde": {
+  "error": "TypeError: fetch failed"
+ },
+ "eventim_hh": {
+  "error": "TimeoutError: The operation was aborted due to timeout"
+ },
+ "ra_web": {
+  "status": 403,
+  "url": "https://ra.co/events/de/hamburg",
+  "len": 768,
+  "jsonld": 0,
+  "events": 0,
+  "feeds": [],
+  "nextData": false,
+  "wpJson": false
+ },
+ "ra_area": {
+  "status": 200,
+  "len": 114
+ },
+ "ra_events": {
+  "status": 200,
+  "len": 5088
+ }
+}
