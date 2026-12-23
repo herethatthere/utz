@@ -6,8 +6,143 @@ X-WR-CALNAME:UTZ
 X-WR-TIMEZONE:Europe/Berlin
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
+UID:3bbd309db5b3@konzertradar
+DTSTAMP:20261223T122736Z
+DTSTART;TZID=Europe/Berlin:20270102T230000
+DTEND;TZID=Europe/Berlin:20270102T230000
+SUMMARY:FJAAK
+LOCATION:PAL\, Hamburg
+DESCRIPTION:Preis: ab 25 € (Stand 23.12.)\nOrt: PAL\, Hamburg\nTickets: https://ra.co/events/2612097
+URL:https://ra.co/events/2612097
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: FJAAK
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ec96cc676bd1@konzertradar
+DTSTAMP:20261223T122736Z
+DTSTART;TZID=Europe/Berlin:20270109T220000
+DTEND;TZID=Europe/Berlin:20270109T230000
+SUMMARY:ESSE
+LOCATION:Haus73\, Hamburg
+DESCRIPTION:Preis: ab 8 € (Stand 23.12.)\nOrt: Haus73\, Hamburg\nTickets: https://ra.co/events/2615210
+URL:https://ra.co/events/2615210
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: ESSE
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8b8cdc91c359@konzertradar
+DTSTAMP:20261223T122736Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Holly Humberstone
+LOCATION:Gruenspan\, Hamburg
+DESCRIPTION:Preis: noch nicht bekannt\nOrt: Gruenspan\, Hamburg\nTickets: https://www.gruenspan.de/konzerte/holly-humberstone/
+URL:https://www.gruenspan.de/konzerte/holly-humberstone/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Holly Humberstone
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:17040780f35a@konzertradar
+DTSTAMP:20261223T122736Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Die Fantastischen Vier
+LOCATION:Barclays Arena\, Hamburg
+DESCRIPTION:Preis: noch nicht bekannt\nOrt: Barclays Arena\, Hamburg\nTickets: https://www.barclays-arena.de/events/die-fantastischen-vier
+URL:https://www.barclays-arena.de/events/die-fantastischen-vier
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Die Fantastischen Vier
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cf155407e02a@konzertradar
+DTSTAMP:20261223T122736Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:anaïs
+LOCATION:Mojo Club\, Hamburg
+DESCRIPTION:Preis: Ausverkauft\nOrt: Mojo Club\, Hamburg\nTickets: https://www.mojo.de/programm/anais-2/
+URL:https://www.mojo.de/programm/anais-2/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: anaïs
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6a839220e43b@konzertradar
+DTSTAMP:20261223T122736Z
+DTSTART;TZID=Europe/Berlin:20270129T180000
+DTEND;TZID=Europe/Berlin:20270129T210000
+SUMMARY:Levin Liam
+LOCATION:Uebel & Gefährlich\, Hamburg
+DESCRIPTION:Preis: Ausverkauft\nOrt: Uebel & Gefährlich\, Hamburg\nTickets: https://www.uebelundgefaehrlich.com/veranstaltungen/levin-liam-3/
+URL:https://www.uebelundgefaehrlich.com/veranstaltungen/levin-liam-3/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Levin Liam
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a2f74f81401e@konzertradar
+DTSTAMP:20261223T122736Z
+DTSTART;TZID=Europe/Berlin:20270130T220000
+DTEND;TZID=Europe/Berlin:20270130T230000
+SUMMARY:ESSE
+LOCATION:Haus73\, Hamburg
+DESCRIPTION:Preis: ab 8 € (Stand 23.12.)\nOrt: Haus73\, Hamburg\nTickets: https://ra.co/events/2615209
+URL:https://ra.co/events/2615209
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: ESSE
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bc66befe014e@konzertradar
+DTSTAMP:20261223T122736Z
+DTSTART;TZID=Europe/Berlin:20270204T190000
+DTEND;TZID=Europe/Berlin:20270204T220000
+SUMMARY:Too Many Zooz
+LOCATION:Uebel & Gefährlich\, Hamburg
+DESCRIPTION:Preis: noch nicht bekannt\nOrt: Uebel & Gefährlich\, Hamburg\nTickets: https://www.uebelundgefaehrlich.com/veranstaltungen/too-many-zooz/
+URL:https://www.uebelundgefaehrlich.com/veranstaltungen/too-many-zooz/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Too Many Zooz
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3eb58cbcee4c@konzertradar
+DTSTAMP:20261223T122736Z
+DTSTART;TZID=Europe/Berlin:20270206T235900
+DTEND;TZID=Europe/Berlin:20270206T235900
+SUMMARY:Justice
+LOCATION:Uebel & Gefährlich\, Hamburg
+DESCRIPTION:Preis: noch nicht bekannt\nOrt: Uebel & Gefährlich\, Hamburg\nTickets: https://ra.co/events/2550701
+URL:https://ra.co/events/2550701
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Justice
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:1c80ecbbf0fd@konzertradar
-DTSTAMP:20261222T150838Z
+DTSTAMP:20261223T122736Z
 DTSTART;TZID=Europe/Berlin:20270207T190000
 DTEND;TZID=Europe/Berlin:20270207T220000
 SUMMARY:Two Door Cinema Club
@@ -21,8 +156,113 @@ TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:7306a8d70779@konzertradar
+DTSTAMP:20261223T122736Z
+DTSTART;TZID=Europe/Berlin:20270208T200000
+DTEND;TZID=Europe/Berlin:20270208T230000
+SUMMARY:almost monday
+LOCATION:Uebel & Gefährlich\, Hamburg
+DESCRIPTION:Preis: noch nicht bekannt\nOrt: Uebel & Gefährlich\, Hamburg\nTickets: https://www.uebelundgefaehrlich.com/veranstaltungen/almost-monday-2/
+URL:https://www.uebelundgefaehrlich.com/veranstaltungen/almost-monday-2/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: almost monday
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6ef1642db9c2@konzertradar
+DTSTAMP:20261223T122736Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Ecco2k
+LOCATION:Mojo Club\, Hamburg
+DESCRIPTION:Preis: noch nicht bekannt\nOrt: Mojo Club\, Hamburg\nTickets: https://www.mojo.de/programm/ecco2k/
+URL:https://www.mojo.de/programm/ecco2k/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Ecco2k
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:018cb17fafb9@konzertradar
+DTSTAMP:20261223T122736Z
+DTSTART;TZID=Europe/Berlin:20270218T200000
+DTEND;TZID=Europe/Berlin:20270218T230000
+SUMMARY:Christian Löffler
+LOCATION:Elbphilharmonie Hamburg\, Hamburg
+DESCRIPTION:Preis: ab 29 € (Stand 23.12.)\nOrt: Elbphilharmonie Hamburg\, Hamburg\nTickets: https://ra.co/events/2283898
+URL:https://ra.co/events/2283898
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Christian Löffler
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e8a3db94e2ce@konzertradar
+DTSTAMP:20261223T122736Z
+DTSTART;TZID=Europe/Berlin:20270219T190000
+DTEND;TZID=Europe/Berlin:20270219T220000
+SUMMARY:dicht & ergreifend
+LOCATION:Uebel & Gefährlich\, Hamburg
+DESCRIPTION:Preis: noch nicht bekannt\nOrt: Uebel & Gefährlich\, Hamburg\nTickets: https://www.uebelundgefaehrlich.com/veranstaltungen/dicht-ergreifend/
+URL:https://www.uebelundgefaehrlich.com/veranstaltungen/dicht-ergreifend/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: dicht & ergreifend
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:efb01498a5f7@konzertradar
+DTSTAMP:20261223T122736Z
+DTSTART;TZID=Europe/Berlin:20270220T235900
+DTEND;TZID=Europe/Berlin:20270220T235900
+SUMMARY:Stella Bossi
+LOCATION:Uebel & Gefährlich\, Hamburg
+DESCRIPTION:Preis: ab 17\,99 € (Stand 23.12.)\nOrt: Uebel & Gefährlich\, Hamburg\nTickets: https://www.uebelundgefaehrlich.com/veranstaltungen/stella-bossi-3/
+URL:https://www.uebelundgefaehrlich.com/veranstaltungen/stella-bossi-3/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Stella Bossi
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:797d31ce53ac@konzertradar
+DTSTAMP:20261223T122736Z
+DTSTART;TZID=Europe/Berlin:20270227T190000
+DTEND;TZID=Europe/Berlin:20270227T220000
+SUMMARY:RAUM27
+LOCATION:Markthalle\, Hamburg
+DESCRIPTION:Preis: noch nicht bekannt\nOrt: Markthalle\, Hamburg\nTickets: https://markthalle-hamburg.de/konzerte/raum27-3/
+URL:https://markthalle-hamburg.de/konzerte/raum27-3/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: RAUM27
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7fed9c8c563b@konzertradar
+DTSTAMP:20261223T122736Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:Mamas Gun
+LOCATION:Mojo Club\, Hamburg
+DESCRIPTION:Preis: noch nicht bekannt\nOrt: Mojo Club\, Hamburg\nTickets: https://www.mojo.de/programm/mamas-gun/
+URL:https://www.mojo.de/programm/mamas-gun/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Mamas Gun
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:abff783a1481@konzertradar
-DTSTAMP:20261222T150838Z
+DTSTAMP:20261223T122736Z
 DTSTART;TZID=Europe/Berlin:20270309T200000
 DTEND;TZID=Europe/Berlin:20270309T230000
 SUMMARY:Bonobo
@@ -36,8 +276,83 @@ TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:adffd078a8e0@konzertradar
+DTSTAMP:20261223T122736Z
+DTSTART;TZID=Europe/Berlin:20270312T190000
+DTEND;TZID=Europe/Berlin:20270312T220000
+SUMMARY:Dina Summer
+LOCATION:Uebel & Gefährlich\, Hamburg
+DESCRIPTION:Preis: ab 27 € (Stand 23.12.)\nOrt: Uebel & Gefährlich\, Hamburg\nTickets: https://www.uebelundgefaehrlich.com/veranstaltungen/dina-summer/
+URL:https://www.uebelundgefaehrlich.com/veranstaltungen/dina-summer/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Dina Summer
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a144995f2cd6@konzertradar
+DTSTAMP:20261223T122736Z
+DTSTART;TZID=Europe/Berlin:20270312T210000
+DTEND;TZID=Europe/Berlin:20270312T230000
+SUMMARY:Ami Warning
+LOCATION:Knust\, Hamburg
+DESCRIPTION:Preis: noch nicht bekannt\nOrt: Knust\, Hamburg\nTickets: https://knusthamburg.de/event/ami-warning_111731925/
+URL:https://knusthamburg.de/event/ami-warning_111731925/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Ami Warning
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5aa1a206a1d6@konzertradar
+DTSTAMP:20261223T122736Z
+DTSTART;TZID=Europe/Berlin:20270313T190000
+DTEND;TZID=Europe/Berlin:20270313T220000
+SUMMARY:Tränen
+LOCATION:Uebel & Gefährlich\, Hamburg
+DESCRIPTION:Preis: noch nicht bekannt\nOrt: Uebel & Gefährlich\, Hamburg\nTickets: https://www.uebelundgefaehrlich.com/veranstaltungen/traenen/
+URL:https://www.uebelundgefaehrlich.com/veranstaltungen/traenen/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Tränen
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:95c55dc9c9c5@konzertradar
+DTSTAMP:20261223T122736Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Ex:Re
+LOCATION:Mojo Club\, Hamburg
+DESCRIPTION:Preis: noch nicht bekannt\nOrt: Mojo Club\, Hamburg\nTickets: https://www.mojo.de/programm/exre/
+URL:https://www.mojo.de/programm/exre/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Ex:Re
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:27ff318cb227@konzertradar
+DTSTAMP:20261223T122736Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Scorpion Gang
+LOCATION:Grosse Freiheit 36\, Hamburg
+DESCRIPTION:Preis: noch nicht bekannt\nOrt: Grosse Freiheit 36\, Hamburg\nTickets: https://grossefreiheit36.de/events/scorpion-gang-13-03-2027
+URL:https://grossefreiheit36.de/events/scorpion-gang-13-03-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Scorpion Gang
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:79d172016b2e@konzertradar
-DTSTAMP:20261222T150838Z
+DTSTAMP:20261223T122736Z
 DTSTART;TZID=Europe/Berlin:20270317T200000
 DTEND;TZID=Europe/Berlin:20270317T230000
 SUMMARY:Betterov
@@ -51,8 +366,23 @@ TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:a1d154169a58@konzertradar
+DTSTAMP:20261223T122736Z
+DTSTART;TZID=Europe/Berlin:20270319T190000
+DTEND;TZID=Europe/Berlin:20270319T220000
+SUMMARY:SERPENTIN
+LOCATION:Uebel & Gefährlich\, Hamburg
+DESCRIPTION:Preis: noch nicht bekannt\nOrt: Uebel & Gefährlich\, Hamburg\nTickets: https://www.uebelundgefaehrlich.com/veranstaltungen/serpentin-2/
+URL:https://www.uebelundgefaehrlich.com/veranstaltungen/serpentin-2/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: SERPENTIN
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:17d7495b06a3@konzertradar
-DTSTAMP:20261222T150838Z
+DTSTAMP:20261223T122736Z
 DTSTART;TZID=Europe/Berlin:20270320T190000
 DTEND;TZID=Europe/Berlin:20270320T220000
 SUMMARY:Kakkmaddafakka
@@ -66,8 +396,128 @@ TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:ebe2bdb7c854@konzertradar
+DTSTAMP:20261223T122736Z
+DTSTART;TZID=Europe/Berlin:20270320T190000
+DTEND;TZID=Europe/Berlin:20270320T220000
+SUMMARY:pølaroit
+LOCATION:Uebel & Gefährlich\, Hamburg
+DESCRIPTION:Preis: noch nicht bekannt\nOrt: Uebel & Gefährlich\, Hamburg\nTickets: https://www.uebelundgefaehrlich.com/veranstaltungen/polaroit-live/
+URL:https://www.uebelundgefaehrlich.com/veranstaltungen/polaroit-live/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: pølaroit
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:486043d3f48c@konzertradar
+DTSTAMP:20261223T122736Z
+DTSTART;TZID=Europe/Berlin:20270320T200000
+DTEND;TZID=Europe/Berlin:20270320T230000
+SUMMARY:Mr. Scruff
+LOCATION:Knust\, Hamburg
+DESCRIPTION:Preis: ab 25\,95 € (Stand 23.12.)\nOrt: Knust\, Hamburg\nTickets: https://knusthamburg.de/event/mr-scruff-all-night-long_111710408/
+URL:https://knusthamburg.de/event/mr-scruff-all-night-long_111710408/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Mr. Scruff
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d7251b40a745@konzertradar
+DTSTAMP:20261223T122736Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Ritter Lean
+LOCATION:Mojo Club\, Hamburg
+DESCRIPTION:Preis: noch nicht bekannt\nOrt: Mojo Club\, Hamburg\nTickets: https://www.mojo.de/programm/ritter-lean-2/
+URL:https://www.mojo.de/programm/ritter-lean-2/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Ritter Lean
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2ae53b6c9cde@konzertradar
+DTSTAMP:20261223T122736Z
+DTSTART;TZID=Europe/Berlin:20270323T190000
+DTEND;TZID=Europe/Berlin:20270323T220000
+SUMMARY:Goldroger
+LOCATION:Uebel & Gefährlich\, Hamburg
+DESCRIPTION:Preis: noch nicht bekannt\nOrt: Uebel & Gefährlich\, Hamburg\nTickets: https://www.uebelundgefaehrlich.com/veranstaltungen/goldroger-2/
+URL:https://www.uebelundgefaehrlich.com/veranstaltungen/goldroger-2/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Goldroger
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8b8c2abebe3e@konzertradar
+DTSTAMP:20261223T122736Z
+DTSTART;TZID=Europe/Berlin:20270325T190000
+DTEND;TZID=Europe/Berlin:20270325T220000
+SUMMARY:Waving The Guns
+LOCATION:Markthalle\, Hamburg
+DESCRIPTION:Preis: noch nicht bekannt\nOrt: Markthalle\, Hamburg\nTickets: https://markthalle-hamburg.de/konzerte/waving-the-guns-2/
+URL:https://markthalle-hamburg.de/konzerte/waving-the-guns-2/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Waving The Guns
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4d79ea2459fd@konzertradar
+DTSTAMP:20261223T122736Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:RAUM27
+LOCATION:Grosse Freiheit 36\, Hamburg
+DESCRIPTION:Preis: noch nicht bekannt\nOrt: Grosse Freiheit 36\, Hamburg\nTickets: https://grossefreiheit36.de/events/raum27-27-03-2027
+URL:https://grossefreiheit36.de/events/raum27-27-03-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: RAUM27
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2b6161b7274c@konzertradar
+DTSTAMP:20261223T122736Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:Jordan Rakei
+LOCATION:Grosse Freiheit 36\, Hamburg
+DESCRIPTION:Preis: noch nicht bekannt\nOrt: Grosse Freiheit 36\, Hamburg\nTickets: https://grossefreiheit36.de/events/jordan-rakei-29-03-2027
+URL:https://grossefreiheit36.de/events/jordan-rakei-29-03-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Jordan Rakei
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:65c35a60678f@konzertradar
+DTSTAMP:20261223T122736Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:Razz
+LOCATION:Mojo Club\, Hamburg
+DESCRIPTION:Preis: noch nicht bekannt\nOrt: Mojo Club\, Hamburg\nTickets: https://www.mojo.de/programm/razz/
+URL:https://www.mojo.de/programm/razz/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Razz
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:a8be5556e64b@konzertradar
-DTSTAMP:20261222T150838Z
+DTSTAMP:20261223T122736Z
 DTSTART;TZID=Europe/Berlin:20270410T200000
 DTEND;TZID=Europe/Berlin:20270410T230000
 SUMMARY:Leoniden
@@ -81,8 +531,83 @@ TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:feca216ca6b2@konzertradar
+DTSTAMP:20261223T122736Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270414
+SUMMARY:Buntspecht
+LOCATION:Grosse Freiheit 36\, Hamburg
+DESCRIPTION:Preis: noch nicht bekannt\nOrt: Grosse Freiheit 36\, Hamburg\nTickets: https://grossefreiheit36.de/events/buntspecht-13-04-2027
+URL:https://grossefreiheit36.de/events/buntspecht-13-04-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Buntspecht
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:9b808d77a81f@konzertradar
+DTSTAMP:20261223T122736Z
+DTSTART;TZID=Europe/Berlin:20270413T210000
+DTEND;TZID=Europe/Berlin:20270413T230000
+SUMMARY:IDER
+LOCATION:Knust\, Hamburg
+DESCRIPTION:Preis: noch nicht bekannt\nOrt: Knust\, Hamburg\nTickets: https://knusthamburg.de/event/ider_111718763/
+URL:https://knusthamburg.de/event/ider_111718763/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: IDER
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:18e201f52461@konzertradar
+DTSTAMP:20261223T122736Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Fortuna Ehrenfeld
+LOCATION:Mojo Club\, Hamburg
+DESCRIPTION:Preis: noch nicht bekannt\nOrt: Mojo Club\, Hamburg\nTickets: https://www.mojo.de/programm/fortuna-ehrenfeld-2/
+URL:https://www.mojo.de/programm/fortuna-ehrenfeld-2/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Fortuna Ehrenfeld
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:58dc979d8f50@konzertradar
+DTSTAMP:20261223T122736Z
+DTSTART;TZID=Europe/Berlin:20270415T200000
+DTEND;TZID=Europe/Berlin:20270415T230000
+SUMMARY:Jungle by Night
+LOCATION:Molotow\, Hamburg
+DESCRIPTION:Preis: noch nicht bekannt\nOrt: Molotow\, Hamburg\nTickets: https://ra.co/events/2606747
+URL:https://ra.co/events/2606747
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Jungle by Night
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3535d9ee6ef4@konzertradar
+DTSTAMP:20261223T122736Z
+DTSTART;TZID=Europe/Berlin:20270416T190000
+DTEND;TZID=Europe/Berlin:20270416T220000
+SUMMARY:Maël & Jonas
+LOCATION:Knust\, Hamburg
+DESCRIPTION:Preis: noch nicht bekannt\nOrt: Knust\, Hamburg\nTickets: https://knusthamburg.de/event/mael-jonas_111687944/
+URL:https://knusthamburg.de/event/mael-jonas_111687944/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Maël & Jonas
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:88f6af05fc5c@konzertradar
-DTSTAMP:20261222T150838Z
+DTSTAMP:20261223T122736Z
 DTSTART;TZID=Europe/Berlin:20270422T200000
 DTEND;TZID=Europe/Berlin:20270422T230000
 SUMMARY:Von Wegen Lisbeth
@@ -96,8 +621,218 @@ TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:c48713440da2@konzertradar
+DTSTAMP:20261223T122736Z
+DTSTART;TZID=Europe/Berlin:20270422T190000
+DTEND;TZID=Europe/Berlin:20270422T220000
+SUMMARY:Say Yes Dog
+LOCATION:Uebel & Gefährlich\, Hamburg
+DESCRIPTION:Preis: noch nicht bekannt\nOrt: Uebel & Gefährlich\, Hamburg\nTickets: https://www.uebelundgefaehrlich.com/veranstaltungen/say-yes-dog-2/
+URL:https://www.uebelundgefaehrlich.com/veranstaltungen/say-yes-dog-2/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Say Yes Dog
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b829b2a6e231@konzertradar
+DTSTAMP:20261223T122736Z
+DTSTART;TZID=Europe/Berlin:20270422T210000
+DTEND;TZID=Europe/Berlin:20270422T230000
+SUMMARY:Joy Oladokun
+LOCATION:Knust\, Hamburg
+DESCRIPTION:Preis: noch nicht bekannt\nOrt: Knust\, Hamburg\nTickets: https://knusthamburg.de/event/joy-oladokun_111702320/
+URL:https://knusthamburg.de/event/joy-oladokun_111702320/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Joy Oladokun
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b2658b58ce6c@konzertradar
+DTSTAMP:20261223T122736Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270424
+SUMMARY:Skinshape
+LOCATION:Mojo Club\, Hamburg
+DESCRIPTION:Preis: noch nicht bekannt\nOrt: Mojo Club\, Hamburg\nTickets: https://www.mojo.de/programm/skinshape-3/
+URL:https://www.mojo.de/programm/skinshape-3/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Skinshape
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:19efba404a6e@konzertradar
+DTSTAMP:20261223T122736Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:Marc Broussard
+LOCATION:Mojo Club\, Hamburg
+DESCRIPTION:Preis: noch nicht bekannt\nOrt: Mojo Club\, Hamburg\nTickets: https://www.mojo.de/programm/marc-broussard/
+URL:https://www.mojo.de/programm/marc-broussard/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Marc Broussard
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:33b4c94715ea@konzertradar
+DTSTAMP:20261223T122736Z
+DTSTART;TZID=Europe/Berlin:20270426T210000
+DTEND;TZID=Europe/Berlin:20270426T230000
+SUMMARY:Tiny Habits
+LOCATION:Knust\, Hamburg
+DESCRIPTION:Preis: noch nicht bekannt\nOrt: Knust\, Hamburg\nTickets: https://knusthamburg.de/event/tiny-habits_111701502/
+URL:https://knusthamburg.de/event/tiny-habits_111701502/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Tiny Habits
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:af1d577ee51f@konzertradar
+DTSTAMP:20261223T122736Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270428
+SUMMARY:Daniel Norgren
+LOCATION:Mojo Club\, Hamburg
+DESCRIPTION:Preis: noch nicht bekannt\nOrt: Mojo Club\, Hamburg\nTickets: https://www.mojo.de/programm/daniel-norgren/
+URL:https://www.mojo.de/programm/daniel-norgren/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Daniel Norgren
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:606f44548b3a@konzertradar
+DTSTAMP:20261223T122736Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Florence Road
+LOCATION:Mojo Club\, Hamburg
+DESCRIPTION:Preis: noch nicht bekannt\nOrt: Mojo Club\, Hamburg\nTickets: https://www.mojo.de/programm/florence-road/
+URL:https://www.mojo.de/programm/florence-road/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Florence Road
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:10f32fddbe75@konzertradar
+DTSTAMP:20261223T122736Z
+DTSTART;TZID=Europe/Berlin:20270503T200000
+DTEND;TZID=Europe/Berlin:20270503T230000
+SUMMARY:mathi
+LOCATION:Uebel & Gefährlich\, Hamburg
+DESCRIPTION:Preis: noch nicht bekannt\nOrt: Uebel & Gefährlich\, Hamburg\nTickets: https://www.uebelundgefaehrlich.com/veranstaltungen/mathi/
+URL:https://www.uebelundgefaehrlich.com/veranstaltungen/mathi/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: mathi
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:084e7fc8adbd@konzertradar
+DTSTAMP:20261223T122736Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:Ellice
+LOCATION:Grosse Freiheit 36\, Hamburg
+DESCRIPTION:Preis: noch nicht bekannt\nOrt: Grosse Freiheit 36\, Hamburg\nTickets: https://grossefreiheit36.de/events/ellice-05-05-2027
+URL:https://grossefreiheit36.de/events/ellice-05-05-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Ellice
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2b779bf7e7ff@konzertradar
+DTSTAMP:20261223T122736Z
+DTSTART;TZID=Europe/Berlin:20270506T210000
+DTEND;TZID=Europe/Berlin:20270506T230000
+SUMMARY:Moop Mama
+LOCATION:Knust\, Hamburg
+DESCRIPTION:Preis: noch nicht bekannt\nOrt: Knust\, Hamburg\nTickets: https://knusthamburg.de/event/moop-mama_111711509/
+URL:https://knusthamburg.de/event/moop-mama_111711509/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Moop Mama
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4c1a780e94a7@konzertradar
+DTSTAMP:20261223T122736Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+SUMMARY:MilleniumKid
+LOCATION:Mojo Club\, Hamburg
+DESCRIPTION:Preis: noch nicht bekannt\nOrt: Mojo Club\, Hamburg\nTickets: https://www.mojo.de/programm/milleniumkid-2/
+URL:https://www.mojo.de/programm/milleniumkid-2/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: MilleniumKid
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5b9aee7d66b3@konzertradar
+DTSTAMP:20261223T122736Z
+DTSTART;TZID=Europe/Berlin:20270519T180000
+DTEND;TZID=Europe/Berlin:20270519T210000
+SUMMARY:DJ Tennis
+LOCATION:Seehaus Hamburg\, Hamburg
+DESCRIPTION:Preis: noch nicht bekannt\nOrt: Seehaus Hamburg\, Hamburg\nTickets: https://ra.co/events/2613112
+URL:https://ra.co/events/2613112
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: DJ Tennis
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:54bf09ccc631@konzertradar
+DTSTAMP:20261223T122736Z
+DTSTART;TZID=Europe/Berlin:20270601T210000
+DTEND;TZID=Europe/Berlin:20270601T230000
+SUMMARY:Rogê
+LOCATION:Knust\, Hamburg
+DESCRIPTION:Preis: noch nicht bekannt\nOrt: Knust\, Hamburg\nTickets: https://knusthamburg.de/event/roge_111729836/
+URL:https://knusthamburg.de/event/roge_111729836/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Rogê
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:032665c1b4f1@konzertradar
+DTSTAMP:20261223T122736Z
+DTSTART;TZID=Europe/Berlin:20270604T190000
+DTEND;TZID=Europe/Berlin:20270604T220000
+SUMMARY:Leon Bridges
+LOCATION:Stadtpark Open Air\, Hamburg
+DESCRIPTION:Preis: noch nicht bekannt\nOrt: Stadtpark Open Air\, Hamburg\nTickets: https://tickets.kj.de/catalog/tickets/103354-tickets-leon-bridges-stadtpark-open-air-hamburg-am-04-06-2027
+URL:https://tickets.kj.de/catalog/tickets/103354-tickets-leon-bridges-stadtpark-open-air-hamburg-am-04-06-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Leon Bridges
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:c709c332d422@konzertradar
-DTSTAMP:20261222T150838Z
+DTSTAMP:20261223T122736Z
 DTSTART;VALUE=DATE:20270626
 DTEND;VALUE=DATE:20270627
 SUMMARY:Kraftklub
@@ -111,8 +846,128 @@ TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:1ff2f2a87628@konzertradar
+DTSTAMP:20261223T122736Z
+DTSTART;TZID=Europe/Berlin:20270730T200000
+DTEND;TZID=Europe/Berlin:20270730T230000
+SUMMARY:Freundeskreis
+LOCATION:Stadtpark Open Air\, Hamburg
+DESCRIPTION:Preis: noch nicht bekannt\nOrt: Stadtpark Open Air\, Hamburg\nTickets: https://tickets.kj.de/catalog/tickets/103069-tickets-freundeskreis-fk30-live-stadtpark-open-air-hamburg-am-30-07-2027
+URL:https://tickets.kj.de/catalog/tickets/103069-tickets-freundeskreis-fk30-live-stadtpark-open-air-hamburg-am-30-07-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Freundeskreis
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f217020af67d@konzertradar
+DTSTAMP:20261223T122736Z
+DTSTART;TZID=Europe/Berlin:20270731T140000
+DTEND;TZID=Europe/Berlin:20270731T170000
+SUMMARY:GiGi FM
+LOCATION:MS Artville\, Hamburg
+DESCRIPTION:Preis: ab 90 € (Stand 23.12.)\nOrt: MS Artville\, Hamburg\nTickets: https://ra.co/events/2495827
+URL:https://ra.co/events/2495827
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: GiGi FM
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dd624c947c7b@konzertradar
+DTSTAMP:20261223T122736Z
+DTSTART;TZID=Europe/Berlin:20270812T190000
+DTEND;TZID=Europe/Berlin:20270812T220000
+SUMMARY:Marc Rebillet
+LOCATION:Stadtpark Open Air\, Hamburg
+DESCRIPTION:Preis: noch nicht bekannt\nOrt: Stadtpark Open Air\, Hamburg\nTickets: https://vvk.link/4u4p4p2
+URL:https://vvk.link/4u4p4p2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Marc Rebillet
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0dab9b8c1f0a@konzertradar
+DTSTAMP:20261223T122736Z
+DTSTART;TZID=Europe/Berlin:20270826T190000
+DTEND;TZID=Europe/Berlin:20270826T220000
+SUMMARY:Das Lumpenpack
+LOCATION:Stadtpark Open Air\, Hamburg
+DESCRIPTION:Preis: noch nicht bekannt\nOrt: Stadtpark Open Air\, Hamburg\nTickets: https://tickets.kj.de/catalog/tickets/102702-tickets-das-lumpenpack-stadtpark-open-air-hamburg-am-26-08-2027
+URL:https://tickets.kj.de/catalog/tickets/102702-tickets-das-lumpenpack-stadtpark-open-air-hamburg-am-26-08-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Das Lumpenpack
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:da9c225ac47d@konzertradar
+DTSTAMP:20261223T122736Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270912
+SUMMARY:6euroneunzig
+LOCATION:Grosse Freiheit 36\, Hamburg
+DESCRIPTION:Preis: noch nicht bekannt\nOrt: Grosse Freiheit 36\, Hamburg\nTickets: https://grossefreiheit36.de/events/6euroneunzig-11-09-2027
+URL:https://grossefreiheit36.de/events/6euroneunzig-11-09-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: 6euroneunzig
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6b021005fc52@konzertradar
+DTSTAMP:20261223T122736Z
+DTSTART;TZID=Europe/Berlin:20270924T190000
+DTEND;TZID=Europe/Berlin:20270924T220000
+SUMMARY:Danger Dan
+LOCATION:Stadtpark Open Air\, Hamburg
+DESCRIPTION:Preis: Ausverkauft\nOrt: Stadtpark Open Air\, Hamburg\nTickets: https://tickets.kj.de/catalog/tickets/101947-tickets-danger-dan-stadtpark-open-air-hamburg-am-24-09-2027
+URL:https://tickets.kj.de/catalog/tickets/101947-tickets-danger-dan-stadtpark-open-air-hamburg-am-24-09-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Danger Dan
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:174437fe7393@konzertradar
+DTSTAMP:20261223T122736Z
+DTSTART;TZID=Europe/Berlin:20270925T190000
+DTEND;TZID=Europe/Berlin:20270925T220000
+SUMMARY:Danger Dan
+LOCATION:Stadtpark Open Air\, Hamburg
+DESCRIPTION:Preis: noch nicht bekannt\nOrt: Stadtpark Open Air\, Hamburg\nTickets: https://tickets.kj.de/catalog/tickets/99972-tickets-danger-dan-stadtpark-open-air-hamburg-am-25-09-2027
+URL:https://tickets.kj.de/catalog/tickets/99972-tickets-danger-dan-stadtpark-open-air-hamburg-am-25-09-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Danger Dan
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:93f33b12129d@konzertradar
+DTSTAMP:20261223T122736Z
+DTSTART;TZID=Europe/Berlin:20271008T200000
+DTEND;TZID=Europe/Berlin:20271008T230000
+SUMMARY:Treptow
+LOCATION:Knust\, Hamburg
+DESCRIPTION:Preis: noch nicht bekannt\nOrt: Knust\, Hamburg\nTickets: https://knusthamburg.de/event/treptow_111721236/
+URL:https://knusthamburg.de/event/treptow_111721236/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Treptow
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:a21b52d62508@konzertradar
-DTSTAMP:20261222T150838Z
+DTSTAMP:20261223T122736Z
 DTSTART;VALUE=DATE:20271011
 DTEND;VALUE=DATE:20271012
 SUMMARY:Roy Bianco & Die Abbrunzati Boys
@@ -122,6 +977,171 @@ URL:https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungsk
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Morgen: Roy Bianco & Die Abbrunzati Boys
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:92646810d2dc@konzertradar
+DTSTAMP:20261223T122736Z
+DTSTART;VALUE=DATE:20271024
+DTEND;VALUE=DATE:20271025
+SUMMARY:Romero
+LOCATION:Grosse Freiheit 36\, Hamburg
+DESCRIPTION:Preis: noch nicht bekannt\nOrt: Grosse Freiheit 36\, Hamburg\nTickets: https://grossefreiheit36.de/events/romero-24-10-2027
+URL:https://grossefreiheit36.de/events/romero-24-10-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Romero
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e32f4e538e65@konzertradar
+DTSTAMP:20261223T122736Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271030
+SUMMARY:Schiller
+LOCATION:Mojo Club\, Hamburg
+DESCRIPTION:Preis: noch nicht bekannt\nOrt: Mojo Club\, Hamburg\nTickets: https://www.mojo.de/programm/schiller-zenith/
+URL:https://www.mojo.de/programm/schiller-zenith/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Schiller
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cd2e564f2291@konzertradar
+DTSTAMP:20261223T122736Z
+DTSTART;VALUE=DATE:20271107
+DTEND;VALUE=DATE:20271108
+SUMMARY:SOFFIE
+LOCATION:Mojo Club\, Hamburg
+DESCRIPTION:Preis: noch nicht bekannt\nOrt: Mojo Club\, Hamburg\nTickets: https://www.mojo.de/programm/soffie/
+URL:https://www.mojo.de/programm/soffie/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: SOFFIE
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e20966f60e9b@konzertradar
+DTSTAMP:20261223T122736Z
+DTSTART;TZID=Europe/Berlin:20271120T190000
+DTEND;TZID=Europe/Berlin:20271120T220000
+SUMMARY:Faroon
+LOCATION:Uebel & Gefährlich\, Hamburg
+DESCRIPTION:Preis: noch nicht bekannt\nOrt: Uebel & Gefährlich\, Hamburg\nTickets: https://www.uebelundgefaehrlich.com/veranstaltungen/faroon-2/
+URL:https://www.uebelundgefaehrlich.com/veranstaltungen/faroon-2/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Faroon
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:98dfbf29bcc7@konzertradar
+DTSTAMP:20261223T122736Z
+DTSTART;TZID=Europe/Berlin:20271125T183000
+DTEND;TZID=Europe/Berlin:20271125T213000
+SUMMARY:Souly
+LOCATION:Uebel & Gefährlich\, Hamburg
+DESCRIPTION:Preis: noch nicht bekannt\nOrt: Uebel & Gefährlich\, Hamburg\nTickets: https://www.uebelundgefaehrlich.com/veranstaltungen/souly-4/
+URL:https://www.uebelundgefaehrlich.com/veranstaltungen/souly-4/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Souly
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:54560d7bb142@konzertradar
+DTSTAMP:20261223T122736Z
+DTSTART;TZID=Europe/Berlin:20271203T210000
+DTEND;TZID=Europe/Berlin:20271203T230000
+SUMMARY:Camel Power Club
+LOCATION:Knust\, Hamburg
+DESCRIPTION:Preis: noch nicht bekannt\nOrt: Knust\, Hamburg\nTickets: https://knusthamburg.de/event/camel-power-club_111711584/
+URL:https://knusthamburg.de/event/camel-power-club_111711584/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Camel Power Club
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b7108112a6a3@konzertradar
+DTSTAMP:20261223T122736Z
+DTSTART;VALUE=DATE:20271204
+DTEND;VALUE=DATE:20271205
+SUMMARY:Die Orsons
+LOCATION:Grosse Freiheit 36\, Hamburg
+DESCRIPTION:Preis: noch nicht bekannt\nOrt: Grosse Freiheit 36\, Hamburg\nTickets: https://grossefreiheit36.de/events/die-orsons-04-12-2027
+URL:https://grossefreiheit36.de/events/die-orsons-04-12-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Die Orsons
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:95eec107ad13@konzertradar
+DTSTAMP:20261223T122736Z
+DTSTART;VALUE=DATE:20271205
+DTEND;VALUE=DATE:20271206
+SUMMARY:Die Orsons
+LOCATION:Grosse Freiheit 36\, Hamburg
+DESCRIPTION:Preis: noch nicht bekannt\nOrt: Grosse Freiheit 36\, Hamburg\nTickets: https://grossefreiheit36.de/events/die-orsons-05-12-2027
+URL:https://grossefreiheit36.de/events/die-orsons-05-12-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Die Orsons
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dce08a15acae@konzertradar
+DTSTAMP:20261223T122736Z
+DTSTART;VALUE=DATE:20271208
+DTEND;VALUE=DATE:20271209
+SUMMARY:PaulWetz
+LOCATION:Grosse Freiheit 36\, Hamburg
+DESCRIPTION:Preis: noch nicht bekannt\nOrt: Grosse Freiheit 36\, Hamburg\nTickets: https://grossefreiheit36.de/events/paulwetz-08-12-2027
+URL:https://grossefreiheit36.de/events/paulwetz-08-12-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: PaulWetz
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b813da93262d@konzertradar
+DTSTAMP:20261223T122736Z
+DTSTART;VALUE=DATE:20271216
+DTEND;VALUE=DATE:20271217
+SUMMARY:Dendemann
+LOCATION:Grosse Freiheit 36\, Hamburg
+DESCRIPTION:Preis: noch nicht bekannt\nOrt: Grosse Freiheit 36\, Hamburg\nTickets: https://grossefreiheit36.de/events/dendemann-16-12-2027
+URL:https://grossefreiheit36.de/events/dendemann-16-12-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Dendemann
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7777cab87c96@konzertradar
+DTSTAMP:20261223T122736Z
+DTSTART;TZID=Europe/Berlin:20280409T183000
+DTEND;TZID=Europe/Berlin:20280409T213000
+SUMMARY:MEUTE
+LOCATION:Uebel & Gefährlich\, Hamburg
+DESCRIPTION:Preis: noch nicht bekannt\nOrt: Uebel & Gefährlich\, Hamburg\nTickets: https://www.uebelundgefaehrlich.com/veranstaltungen/meute-2/
+URL:https://www.uebelundgefaehrlich.com/veranstaltungen/meute-2/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: MEUTE
 TRIGGER:-P1D
 END:VALARM
 END:VEVENT

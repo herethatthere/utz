@@ -803,6 +803,17 @@
   "kantereitandcile": {}
  },
  "reminded": [],
- "runs": 2,
- "lastRun": "2026-12-22T15:08:38.613Z"
+ "runs": 3,
+ "lastRun": "2026-12-23T12:27:36.503Z",
+ "sourcesInit": {
+  "venue": true,
+  "ra": true
+ },
+ "raAreas": {
+  "Hamburg": {
+   "id": 148,
+   "name": "Hamburg",
+   "country": "DE"
+  }
+ }
 }
