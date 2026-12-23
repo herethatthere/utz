@@ -1,0 +1,66 @@
+{
+ "gf_events": {
+  "status": 200,
+  "url": "https://grossefreiheit36.de/events",
+  "len": 582260
+ },
+ "markthalle_wp": {
+  "status": 200,
+  "url": "https://markthalle-hamburg.de/wp-json/wp/v2/types",
+  "len": 17020
+ },
+ "markthalle_k": {
+  "status": 404,
+  "url": "https://markthalle-hamburg.de/wp-json/wp/v2/konzerte?per_page=5",
+  "len": 148
+ },
+ "mojo_wp": {
+  "status": 200,
+  "url": "https://www.mojo.de/wp-json/wp/v2/types",
+  "len": 9733
+ },
+ "knust_wp": {
+  "status": 200,
+  "url": "https://knusthamburg.de/wp-json/wp/v2/types",
+  "len": 6656
+ },
+ "logo_prog": {
+  "status": 200,
+  "url": "https://www.logohamburg.de/programm/",
+  "len": 473810
+ },
+ "uebel_all": {
+  "error": "TypeError: fetch failed"
+ },
+ "barclays_p2": {
+  "status": 200,
+  "url": "https://www.barclays-arena.de/events?page=2",
+  "len": 79508
+ },
+ "docks2": {
+  "status": 200,
+  "url": "https://docksfreiheit36.de/",
+  "len": 22212
+ },
+ "sporthalle2": {
+  "error": "TypeError: fetch failed"
+ },
+ "inselpark2": {
+  "status": 200,
+  "url": "https://inselparkarena.de/",
+  "len": 125527
+ },
+ "molotow2": {
+  "status": 200,
+  "url": "https://molotowclub.com/programm/programm.php",
+  "len": 200949
+ },
+ "ra_hh": {
+  "status": 200,
+  "len": 40836
+ },
+ "ra_tickets": {
+  "status": 200,
+  "len": 224
+ }
+}

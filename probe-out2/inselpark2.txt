@@ -1,0 +1,784 @@
+<!DOCTYPE html>
+<html lang="de" prefix="og: https://ogp.me/ns#">
+
+<head>
+
+	
+<!-- Suchmaschinen-Optimierung durch Rank Math PRO - https://rankmath.com/ -->
+<meta name="description" content="Die Inselpark Arena - Hamburgs moderne Eventlocation auf der Elbinsel. Konzerte, Sport, Messen, Kongresse &amp; Heimat der Hamburg Towers."/>
+<meta name="robots" content="index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"/>
+<link rel="canonical" href="https://inselparkarena.de/" />
+<meta property="og:locale" content="de_DE" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Inselpark Arena Hamburg" />
+<meta property="og:description" content="Die Inselpark Arena - Hamburgs moderne Eventlocation auf der Elbinsel. Konzerte, Sport, Messen, Kongresse &amp; Heimat der Hamburg Towers." />
+<meta property="og:url" content="https://inselparkarena.de/" />
+<meta property="og:site_name" content="Inselpark Arena (ehem. edel-optics.de Arena)" />
+<meta property="og:updated_time" content="2026-02-26T10:40:56+01:00" />
+<meta property="og:image" content="https://inselparkarena.de/wp-content/uploads/2024/11/ipa-screen_1920x1080.jpg" />
+<meta property="og:image:secure_url" content="https://inselparkarena.de/wp-content/uploads/2024/11/ipa-screen_1920x1080.jpg" />
+<meta property="og:image:width" content="1920" />
+<meta property="og:image:height" content="1080" />
+<meta property="og:image:alt" content="inselpark arena" />
+<meta property="og:image:type" content="image/jpeg" />
+<meta property="article:published_time" content="2023-08-16T12:49:56+02:00" />
+<meta property="article:modified_time" content="2026-02-26T10:40:56+01:00" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Inselpark Arena Hamburg" />
+<meta name="twitter:description" content="Die Inselpark Arena - Hamburgs moderne Eventlocation auf der Elbinsel. Konzerte, Sport, Messen, Kongresse &amp; Heimat der Hamburg Towers." />
+<meta name="twitter:image" content="https://inselparkarena.de/wp-content/uploads/2024/11/ipa-screen_1920x1080.jpg" />
+<meta name="twitter:label1" content="Verfasst von" />
+<meta name="twitter:data1" content="Markus" />
+<meta name="twitter:label2" content="Lesedauer" />
+<meta name="twitter:data2" content="Weniger als eine Minute" />
+<script type="application/ld+json" class="rank-math-schema">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://inselparkarena.de/#organization","name":"Inselpark Arena (ehem. edel-optics.de Arena)","url":"https://inselparkarena.de"},{"@type":"WebSite","@id":"https://inselparkarena.de/#website","url":"https://inselparkarena.de","name":"Inselpark Arena (ehem. edel-optics.de Arena)","publisher":{"@id":"https://inselparkarena.de/#organization"},"inLanguage":"de","potentialAction":{"@type":"SearchAction","target":"https://inselparkarena.de/?s={search_term_string}","query-input":"required name=search_term_string"}},{"@type":"ImageObject","@id":"https://inselparkarena.de/wp-content/uploads/2024/11/ipa-screen_1920x1080.jpg","url":"https://inselparkarena.de/wp-content/uploads/2024/11/ipa-screen_1920x1080.jpg","width":"1920","height":"1080","inLanguage":"de"},{"@type":"WebPage","@id":"https://inselparkarena.de/#webpage","url":"https://inselparkarena.de/","name":"Inselpark Arena Hamburg","datePublished":"2023-08-16T12:49:56+02:00","dateModified":"2026-02-26T10:40:56+01:00","about":{"@id":"https://inselparkarena.de/#organization"},"isPartOf":{"@id":"https://inselparkarena.de/#website"},"primaryImageOfPage":{"@id":"https://inselparkarena.de/wp-content/uploads/2024/11/ipa-screen_1920x1080.jpg"},"inLanguage":"de"},{"@type":"Person","@id":"https://inselparkarena.de/author/markus-freise/","name":"Markus","url":"https://inselparkarena.de/author/markus-freise/","image":{"@type":"ImageObject","@id":"https://secure.gravatar.com/avatar/04b3f676584fbfa40ef26b6d43701a13a573dbad9f489f613e1f1a75a7665c93?s=96&amp;d=mm&amp;r=g","url":"https://secure.gravatar.com/avatar/04b3f676584fbfa40ef26b6d43701a13a573dbad9f489f613e1f1a75a7665c93?s=96&amp;d=mm&amp;r=g","caption":"Markus","inLanguage":"de"},"sameAs":["https://edelopticsarena.de"],"worksFor":{"@id":"https://inselparkarena.de/#organization"}},{"@type":"Article","headline":"Inselpark Arena Hamburg","keywords":"inselpark arena","datePublished":"2023-08-16T12:49:56+02:00","dateModified":"2026-02-26T10:40:56+01:00","author":{"@id":"https://inselparkarena.de/author/markus-freise/","name":"Markus"},"publisher":{"@id":"https://inselparkarena.de/#organization"},"description":"Die Inselpark Arena - Hamburgs moderne Eventlocation auf der Elbinsel. Konzerte, Sport, Messen, Kongresse &amp; Heimat der Hamburg Towers.","name":"Inselpark Arena Hamburg","@id":"https://inselparkarena.de/#richSnippet","isPartOf":{"@id":"https://inselparkarena.de/#webpage"},"image":{"@id":"https://inselparkarena.de/wp-content/uploads/2024/11/ipa-screen_1920x1080.jpg"},"inLanguage":"de","mainEntityOfPage":{"@id":"https://inselparkarena.de/#webpage"}}]}</script>
+<!-- /Rank Math WordPress SEO Plugin -->
+
+<link rel='dns-prefetch' href='//unpkg.com' />
+<link rel="alternate" type="application/rss+xml" title="Inselpark Arena Hamburg &raquo; Feed" href="https://inselparkarena.de/feed/" />
+<link rel="alternate" type="application/rss+xml" title="Inselpark Arena Hamburg &raquo; Kommentar-Feed" href="https://inselparkarena.de/comments/feed/" />
+<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://inselparkarena.de/wp-json/oembed/1.0/embed?url=https%3A%2F%2Finselparkarena.de%2F" />
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://inselparkarena.de/wp-json/oembed/1.0/embed?url=https%3A%2F%2Finselparkarena.de%2F&#038;format=xml" />
+<style id="wp-img-auto-sizes-contain-inline-css">
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
+</style>
+<style id="wp-emoji-styles-inline-css">
+
+	img.wp-smiley, img.emoji {
+		display: inline !important;
+		border: none !important;
+		box-shadow: none !important;
+		height: 1em !important;
+		width: 1em !important;
+		margin: 0 0.07em !important;
+		vertical-align: -0.1em !important;
+		background: none !important;
+		padding: 0 !important;
+	}
+/*# sourceURL=wp-emoji-styles-inline-css */
+</style>
+<style id="wp-block-library-inline-css">
+:root{--wp-block-synced-color:#7a00df;--wp-block-synced-color--rgb:122,0,223;--wp-bound-block-color:var(--wp-block-synced-color);--wp-editor-canvas-background:#ddd;--wp-admin-theme-color:#3858e9;--wp-admin-theme-color--rgb:56,88,233;--wp-admin-theme-color-darker-10:#2145e6;--wp-admin-theme-color-darker-10--rgb:33.0384615385,68.7307692308,230.4615384615;--wp-admin-theme-color-darker-20:#183ad6;--wp-admin-theme-color-darker-20--rgb:23.6923076923,58.1538461538,214.3076923077;--wp-admin-border-width-focus:2px}@media (min-resolution:192dpi){:root{--wp-admin-border-width-focus:1.5px}}body.admin-color-fresh{--wp-admin-theme-color:#007cba;--wp-admin-theme-color--rgb:0,124,186;--wp-admin-theme-color-darker-10:#006ba1;--wp-admin-theme-color-darker-10--rgb:0,107,160.5;--wp-admin-theme-color-darker-20:#005a87;--wp-admin-theme-color-darker-20--rgb:0,90,135;--wp-admin-border-width-focus:2px}@media (min-resolution:192dpi){body.admin-color-fresh{--wp-admin-border-width-focus:1.5px}}.wp-element-button{cursor:pointer}:root .has-very-light-gray-background-color{background-color:#eee}:root .has-very-dark-gray-background-color{background-color:#313131}:root .has-very-light-gray-color{color:#eee}:root .has-very-dark-gray-color{color:#313131}:root .has-vivid-green-cyan-to-vivid-cyan-blue-gradient-background{background:linear-gradient(135deg,#00d084,#0693e3)}:root .has-purple-crush-gradient-background{background:linear-gradient(135deg,#34e2e4,#4721fb 50%,#ab1dfe)}:root .has-hazy-dawn-gradient-background{background:linear-gradient(135deg,#faaca8,#dad0ec)}:root .has-subdued-olive-gradient-background{background:linear-gradient(135deg,#fafae1,#67a671)}:root .has-atomic-cream-gradient-background{background:linear-gradient(135deg,#fdd79a,#004a59)}:root .has-nightshade-gradient-background{background:linear-gradient(135deg,#330968,#31cdcf)}:root .has-midnight-gradient-background{background:linear-gradient(135deg,#020381,#2874fc)}:root{--wp--preset--font-size--normal:16px;--wp--preset--font-size--huge:42px}.has-regular-font-size{font-size:1em}.has-larger-font-size{font-size:2.625em}.has-normal-font-size{font-size:var(--wp--preset--font-size--normal)}.has-huge-font-size{font-size:var(--wp--preset--font-size--huge)}:root .has-text-align-center{text-align:center}:root .has-text-align-left{text-align:left}:root .has-text-align-right{text-align:right}:root .has-inline-color,:root .has-link-color a,:root .has-text-color{-webkit-text-fill-color:currentColor}.has-fit-text{white-space:nowrap!important}#end-resizable-editor-section{display:none}.aligncenter{clear:both}.items-justified-left{justify-content:flex-start}.items-justified-center{justify-content:center}.items-justified-right{justify-content:flex-end}.items-justified-space-between{justify-content:space-between}.screen-reader-text{border:0;clip-path:inset(50%);height:1px;margin:-1px;overflow:hidden;overflow-wrap:normal!important;padding:0;position:absolute;width:1px;word-break:normal!important}.screen-reader-text:focus{background-color:#ddd;clip-path:none;color:#444;display:block;font-size:1em;height:auto;left:5px;line-height:normal;padding:15px 23px 14px;text-decoration:none;top:5px;width:auto;z-index:100000}html :where(.has-border-color){border-style:solid}html :where([style^=border-color],[style*=";border-color"],[style*="; border-color"]){border-style:solid}html :where([style^=border-top-color],[style*=";border-top-color"],[style*="; border-top-color"]){border-top-style:solid}html :where([style^=border-right-color],[style*=";border-right-color"],[style*="; border-right-color"]){border-right-style:solid}html :where([style^=border-bottom-color],[style*=";border-bottom-color"],[style*="; border-bottom-color"]){border-bottom-style:solid}html :where([style^=border-left-color],[style*=";border-left-color"],[style*="; border-left-color"]){border-left-style:solid}html :where([style^=border-width],[style*=";border-width"],[style*="; border-width"]){border-style:solid}html :where([style^=border-top-width],[style*=";border-top-width"],[style*="; border-top-width"]){border-top-style:solid}html :where([style^=border-right-width],[style*=";border-right-width"],[style*="; border-right-width"]){border-right-style:solid}html :where([style^=border-bottom-width],[style*=";border-bottom-width"],[style*="; border-bottom-width"]){border-bottom-style:solid}html :where([style^=border-left-width],[style*=";border-left-width"],[style*="; border-left-width"]){border-left-style:solid}html :where(img[class*=wp-image-]){height:auto;max-width:100%}:where(figure){margin:0 0 1em}html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:var(--wp-admin--admin-bar--height,0px)}@media screen and (max-width:600px){html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:0px}}@supports (not (-webkit-backdrop-filter:blur(1px))) and (not (-moz-appearance:none)){mtd[columnalign=right]{text-align:-webkit-right}mtd[columnalign=left]{text-align:-webkit-left}menclose[notation~=top]{border-top:.065em solid;padding-top:.1em}menclose[notation~=bottom]{border-bottom:.065em solid;padding-bottom:.1em}}
+
+/*# sourceURL=/wp-includes/css/dist/block-library/common.min.css */
+</style>
+<style id="wp-block-button-inline-css">
+.wp-block-button__link{align-content:center;box-sizing:border-box;cursor:pointer;display:inline-block;height:100%;overflow-wrap:anywhere;text-align:center;word-break:normal}.wp-block-button__link.aligncenter{text-align:center}.wp-block-button__link.alignright{text-align:right}:where(.wp-block-button__link){border-radius:9999px;box-shadow:none;padding:calc(.667em + 2px) calc(1.333em + 2px);text-decoration:none}.wp-block-button[style*=text-decoration] .wp-block-button__link{text-decoration:inherit}.wp-block-buttons>.wp-block-button.has-custom-width{max-width:none}.wp-block-buttons>.wp-block-button.has-custom-width .wp-block-button__link{width:100%}.wp-block-buttons>.wp-block-button.has-custom-font-size .wp-block-button__link{font-size:inherit}.wp-block-buttons>.wp-block-button[class*=wp-block-button__width]{width:calc(var(--wp--block-button--width)*1% - var(--wp--style--block-gap, .5em)*(1 - var(--wp--block-button--width)/100))}.wp-block-buttons>.wp-block-button.wp-block-button__width-25{width:calc(25% - var(--wp--style--block-gap, .5em)*.75)}.wp-block-buttons>.wp-block-button.wp-block-button__width-50{width:calc(50% - var(--wp--style--block-gap, .5em)*.5)}.wp-block-buttons>.wp-block-button.wp-block-button__width-75{width:calc(75% - var(--wp--style--block-gap, .5em)*.25)}.wp-block-buttons>.wp-block-button.wp-block-button__width-100{flex-basis:100%;width:100%}.wp-block-buttons.is-vertical>.wp-block-button[class*=wp-block-button__width]{width:calc(var(--wp--block-button--width)*1%)}.wp-block-buttons.is-vertical>.wp-block-button.wp-block-button__width-25{width:25%}.wp-block-buttons.is-vertical>.wp-block-button.wp-block-button__width-50{width:50%}.wp-block-buttons.is-vertical>.wp-block-button.wp-block-button__width-75{width:75%}.wp-block-button.is-style-squared,.wp-block-button__link.wp-block-button.is-style-squared{border-radius:0}.wp-block-button.no-border-radius,.wp-block-button__link.no-border-radius{border-radius:0!important}:root :where(.wp-block-button .wp-block-button__link.is-style-outline),:root :where(.wp-block-button.is-style-outline>.wp-block-button__link){border:2px solid;padding:.667em 1.333em}:root :where(.wp-block-button .wp-block-button__link.is-style-outline:not(.has-text-color)),:root :where(.wp-block-button.is-style-outline>.wp-block-button__link:not(.has-text-color)){color:currentColor}:root :where(.wp-block-button .wp-block-button__link.is-style-outline:not(.has-background)),:root :where(.wp-block-button.is-style-outline>.wp-block-button__link:not(.has-background)){background-color:transparent;background-image:none}
+/*# sourceURL=https://inselparkarena.de/wp-includes/blocks/button/style.min.css */
+</style>
+<style id="wp-block-gallery-inline-css">
+.blocks-gallery-grid:not(.has-nested-images),.wp-block-gallery:not(.has-nested-images){display:flex;flex-wrap:wrap;list-style-type:none;margin:0;padding:0}.blocks-gallery-grid:not(.has-nested-images) .blocks-gallery-image,.blocks-gallery-grid:not(.has-nested-images) .blocks-gallery-item,.wp-block-gallery:not(.has-nested-images) .blocks-gallery-image,.wp-block-gallery:not(.has-nested-images) .blocks-gallery-item{display:flex;flex-direction:column;flex-grow:1;justify-content:center;margin:0 1em 1em 0;position:relative;width:calc(50% - 1em)}.blocks-gallery-grid:not(.has-nested-images) .blocks-gallery-image:nth-of-type(2n),.blocks-gallery-grid:not(.has-nested-images) .blocks-gallery-item:nth-of-type(2n),.wp-block-gallery:not(.has-nested-images) .blocks-gallery-image:nth-of-type(2n),.wp-block-gallery:not(.has-nested-images) .blocks-gallery-item:nth-of-type(2n){margin-right:0}.blocks-gallery-grid:not(.has-nested-images) .blocks-gallery-image figure,.blocks-gallery-grid:not(.has-nested-images) .blocks-gallery-item figure,.wp-block-gallery:not(.has-nested-images) .blocks-gallery-image figure,.wp-block-gallery:not(.has-nested-images) .blocks-gallery-item figure{align-items:flex-end;display:flex;height:100%;justify-content:flex-start;margin:0}.blocks-gallery-grid:not(.has-nested-images) .blocks-gallery-image img,.blocks-gallery-grid:not(.has-nested-images) .blocks-gallery-item img,.wp-block-gallery:not(.has-nested-images) .blocks-gallery-image img,.wp-block-gallery:not(.has-nested-images) .blocks-gallery-item img{display:block;height:auto;max-width:100%;width:auto}.blocks-gallery-grid:not(.has-nested-images) .blocks-gallery-image figcaption,.blocks-gallery-grid:not(.has-nested-images) .blocks-gallery-item figcaption,.wp-block-gallery:not(.has-nested-images) .blocks-gallery-image figcaption,.wp-block-gallery:not(.has-nested-images) .blocks-gallery-item figcaption{background:linear-gradient(0deg,rgba(0,0,0,.7),rgba(0,0,0,.3) 70%,transparent);bottom:0;box-sizing:border-box;color:#fff;font-size:.8em;margin:0;max-height:100%;overflow:auto;padding:3em .77em .7em;position:absolute;text-align:center;width:100%;z-index:2}.blocks-gallery-grid:not(.has-nested-images) .blocks-gallery-image figcaption img,.blocks-gallery-grid:not(.has-nested-images) .blocks-gallery-item figcaption img,.wp-block-gallery:not(.has-nested-images) .blocks-gallery-image figcaption img,.wp-block-gallery:not(.has-nested-images) .blocks-gallery-item figcaption img{display:inline}.blocks-gallery-grid:not(.has-nested-images) figcaption,.wp-block-gallery:not(.has-nested-images) figcaption{flex-grow:1}.blocks-gallery-grid:not(.has-nested-images).is-cropped .blocks-gallery-image a,.blocks-gallery-grid:not(.has-nested-images).is-cropped .blocks-gallery-image img,.blocks-gallery-grid:not(.has-nested-images).is-cropped .blocks-gallery-item a,.blocks-gallery-grid:not(.has-nested-images).is-cropped .blocks-gallery-item img,.wp-block-gallery:not(.has-nested-images).is-cropped .blocks-gallery-image a,.wp-block-gallery:not(.has-nested-images).is-cropped .blocks-gallery-image img,.wp-block-gallery:not(.has-nested-images).is-cropped .blocks-gallery-item a,.wp-block-gallery:not(.has-nested-images).is-cropped .blocks-gallery-item img{flex:1;height:100%;object-fit:cover;width:100%}.blocks-gallery-grid:not(.has-nested-images).columns-1 .blocks-gallery-image,.blocks-gallery-grid:not(.has-nested-images).columns-1 .blocks-gallery-item,.wp-block-gallery:not(.has-nested-images).columns-1 .blocks-gallery-image,.wp-block-gallery:not(.has-nested-images).columns-1 .blocks-gallery-item{margin-right:0;width:100%}@media (min-width:600px){.blocks-gallery-grid:not(.has-nested-images).columns-3 .blocks-gallery-image,.blocks-gallery-grid:not(.has-nested-images).columns-3 .blocks-gallery-item,.wp-block-gallery:not(.has-nested-images).columns-3 .blocks-gallery-image,.wp-block-gallery:not(.has-nested-images).columns-3 .blocks-gallery-item{margin-right:1em;width:calc(33.33333% - .66667em)}.blocks-gallery-grid:not(.has-nested-images).columns-4 .blocks-gallery-image,.blocks-gallery-grid:not(.has-nested-images).columns-4 .blocks-gallery-item,.wp-block-gallery:not(.has-nested-images).columns-4 .blocks-gallery-image,.wp-block-gallery:not(.has-nested-images).columns-4 .blocks-gallery-item{margin-right:1em;width:calc(25% - .75em)}.blocks-gallery-grid:not(.has-nested-images).columns-5 .blocks-gallery-image,.blocks-gallery-grid:not(.has-nested-images).columns-5 .blocks-gallery-item,.wp-block-gallery:not(.has-nested-images).columns-5 .blocks-gallery-image,.wp-block-gallery:not(.has-nested-images).columns-5 .blocks-gallery-item{margin-right:1em;width:calc(20% - .8em)}.blocks-gallery-grid:not(.has-nested-images).columns-6 .blocks-gallery-image,.blocks-gallery-grid:not(.has-nested-images).columns-6 .blocks-gallery-item,.wp-block-gallery:not(.has-nested-images).columns-6 .blocks-gallery-image,.wp-block-gallery:not(.has-nested-images).columns-6 .blocks-gallery-item{margin-right:1em;width:calc(16.66667% - .83333em)}.blocks-gallery-grid:not(.has-nested-images).columns-7 .blocks-gallery-image,.blocks-gallery-grid:not(.has-nested-images).columns-7 .blocks-gallery-item,.wp-block-gallery:not(.has-nested-images).columns-7 .blocks-gallery-image,.wp-block-gallery:not(.has-nested-images).columns-7 .blocks-gallery-item{margin-right:1em;width:calc(14.28571% - .85714em)}.blocks-gallery-grid:not(.has-nested-images).columns-8 .blocks-gallery-image,.blocks-gallery-grid:not(.has-nested-images).columns-8 .blocks-gallery-item,.wp-block-gallery:not(.has-nested-images).columns-8 .blocks-gallery-image,.wp-block-gallery:not(.has-nested-images).columns-8 .blocks-gallery-item{margin-right:1em;width:calc(12.5% - .875em)}.blocks-gallery-grid:not(.has-nested-images).columns-1 .blocks-gallery-image:nth-of-type(1n),.blocks-gallery-grid:not(.has-nested-images).columns-1 .blocks-gallery-item:nth-of-type(1n),.blocks-gallery-grid:not(.has-nested-images).columns-2 .blocks-gallery-image:nth-of-type(2n),.blocks-gallery-grid:not(.has-nested-images).columns-2 .blocks-gallery-item:nth-of-type(2n),.blocks-gallery-grid:not(.has-nested-images).columns-3 .blocks-gallery-image:nth-of-type(3n),.blocks-gallery-grid:not(.has-nested-images).columns-3 .blocks-gallery-item:nth-of-type(3n),.blocks-gallery-grid:not(.has-nested-images).columns-4 .blocks-gallery-image:nth-of-type(4n),.blocks-gallery-grid:not(.has-nested-images).columns-4 .blocks-gallery-item:nth-of-type(4n),.blocks-gallery-grid:not(.has-nested-images).columns-5 .blocks-gallery-image:nth-of-type(5n),.blocks-gallery-grid:not(.has-nested-images).columns-5 .blocks-gallery-item:nth-of-type(5n),.blocks-gallery-grid:not(.has-nested-images).columns-6 .blocks-gallery-image:nth-of-type(6n),.blocks-gallery-grid:not(.has-nested-images).columns-6 .blocks-gallery-item:nth-of-type(6n),.blocks-gallery-grid:not(.has-nested-images).columns-7 .blocks-gallery-image:nth-of-type(7n),.blocks-gallery-grid:not(.has-nested-images).columns-7 .blocks-gallery-item:nth-of-type(7n),.blocks-gallery-grid:not(.has-nested-images).columns-8 .blocks-gallery-image:nth-of-type(8n),.blocks-gallery-grid:not(.has-nested-images).columns-8 .blocks-gallery-item:nth-of-type(8n),.wp-block-gallery:not(.has-nested-images).columns-1 .blocks-gallery-image:nth-of-type(1n),.wp-block-gallery:not(.has-nested-images).columns-1 .blocks-gallery-item:nth-of-type(1n),.wp-block-gallery:not(.has-nested-images).columns-2 .blocks-gallery-image:nth-of-type(2n),.wp-block-gallery:not(.has-nested-images).columns-2 .blocks-gallery-item:nth-of-type(2n),.wp-block-gallery:not(.has-nested-images).columns-3 .blocks-gallery-image:nth-of-type(3n),.wp-block-gallery:not(.has-nested-images).columns-3 .blocks-gallery-item:nth-of-type(3n),.wp-block-gallery:not(.has-nested-images).columns-4 .blocks-gallery-image:nth-of-type(4n),.wp-block-gallery:not(.has-nested-images).columns-4 .blocks-gallery-item:nth-of-type(4n),.wp-block-gallery:not(.has-nested-images).columns-5 .blocks-gallery-image:nth-of-type(5n),.wp-block-gallery:not(.has-nested-images).columns-5 .blocks-gallery-item:nth-of-type(5n),.wp-block-gallery:not(.has-nested-images).columns-6 .blocks-gallery-image:nth-of-type(6n),.wp-block-gallery:not(.has-nested-images).columns-6 .blocks-gallery-item:nth-of-type(6n),.wp-block-gallery:not(.has-nested-images).columns-7 .blocks-gallery-image:nth-of-type(7n),.wp-block-gallery:not(.has-nested-images).columns-7 .blocks-gallery-item:nth-of-type(7n),.wp-block-gallery:not(.has-nested-images).columns-8 .blocks-gallery-image:nth-of-type(8n),.wp-block-gallery:not(.has-nested-images).columns-8 .blocks-gallery-item:nth-of-type(8n){margin-right:0}}.blocks-gallery-grid:not(.has-nested-images) .blocks-gallery-image:last-child,.blocks-gallery-grid:not(.has-nested-images) .blocks-gallery-item:last-child,.wp-block-gallery:not(.has-nested-images) .blocks-gallery-image:last-child,.wp-block-gallery:not(.has-nested-images) .blocks-gallery-item:last-child{margin-right:0}.blocks-gallery-grid:not(.has-nested-images).alignleft,.blocks-gallery-grid:not(.has-nested-images).alignright,.wp-block-gallery:not(.has-nested-images).alignleft,.wp-block-gallery:not(.has-nested-images).alignright{max-width:420px;width:100%}.blocks-gallery-grid:not(.has-nested-images).aligncenter .blocks-gallery-item figure,.wp-block-gallery:not(.has-nested-images).aligncenter .blocks-gallery-item figure{justify-content:center}.wp-block-gallery:not(.is-cropped) .blocks-gallery-item{align-self:flex-start}figure.wp-block-gallery.has-nested-images:where(.is-layout-flex){align-items:normal}.wp-block-gallery.has-nested-images:where(.is-layout-flex) figure.wp-block-image:not(#individual-image){margin:0;width:calc(50% - var(--wp--style--unstable-gallery-gap, 16px)/2)}.wp-block-gallery.has-nested-images:where(.is-layout-flex) figure.wp-block-image{box-sizing:border-box;display:flex;flex-direction:column;flex-grow:1;justify-content:center;max-width:100%}.wp-block-gallery.has-nested-images:where(.is-layout-flex) figure.wp-block-image>a,.wp-block-gallery.has-nested-images:where(.is-layout-flex) figure.wp-block-image>div{flex-direction:column;flex-grow:1;margin:0}.wp-block-gallery.has-nested-images:where(.is-layout-flex) figure.wp-block-image img{display:block;height:auto;max-width:100%!important;width:auto}.wp-block-gallery.has-nested-images:where(.is-layout-flex) figcaption{flex-basis:100%;flex-grow:1;text-align:center}.wp-block-gallery.has-nested-images:where(.is-layout-flex):not(.is-cropped) figure.wp-block-image:not(#individual-image){margin-bottom:auto;margin-top:0}.wp-block-gallery.has-nested-images:where(.is-layout-flex).is-cropped figure.wp-block-image:not(#individual-image){align-self:inherit}.wp-block-gallery.has-nested-images:where(.is-layout-flex).is-cropped figure.wp-block-image:not(#individual-image)>a,.wp-block-gallery.has-nested-images:where(.is-layout-flex).is-cropped figure.wp-block-image:not(#individual-image)>div:not(.components-drop-zone){display:flex}.wp-block-gallery.has-nested-images:where(.is-layout-flex).is-cropped figure.wp-block-image:not(#individual-image) a,.wp-block-gallery.has-nested-images:where(.is-layout-flex).is-cropped figure.wp-block-image:not(#individual-image) img{flex:1 0 0%;height:100%;object-fit:cover;width:100%}.wp-block-gallery.has-nested-images:where(.is-layout-flex).columns-1 figure.wp-block-image:not(#individual-image){width:100%}@media (min-width:600px){.wp-block-gallery.has-nested-images:where(.is-layout-flex).columns-3 figure.wp-block-image:not(#individual-image){width:calc(33.33333% - var(--wp--style--unstable-gallery-gap, 16px)*.66667)}.wp-block-gallery.has-nested-images:where(.is-layout-flex).columns-4 figure.wp-block-image:not(#individual-image){width:calc(25% - var(--wp--style--unstable-gallery-gap, 16px)*.75)}.wp-block-gallery.has-nested-images:where(.is-layout-flex).columns-5 figure.wp-block-image:not(#individual-image){width:calc(20% - var(--wp--style--unstable-gallery-gap, 16px)*.8)}.wp-block-gallery.has-nested-images:where(.is-layout-flex).columns-6 figure.wp-block-image:not(#individual-image){width:calc(16.66667% - var(--wp--style--unstable-gallery-gap, 16px)*.83333)}.wp-block-gallery.has-nested-images:where(.is-layout-flex).columns-7 figure.wp-block-image:not(#individual-image){width:calc(14.28571% - var(--wp--style--unstable-gallery-gap, 16px)*.85714)}.wp-block-gallery.has-nested-images:where(.is-layout-flex).columns-8 figure.wp-block-image:not(#individual-image){width:calc(12.5% - var(--wp--style--unstable-gallery-gap, 16px)*.875)}.wp-block-gallery.has-nested-images:where(.is-layout-flex).columns-default figure.wp-block-image:not(#individual-image){width:calc(33.33% - var(--wp--style--unstable-gallery-gap, 16px)*.66667)}.wp-block-gallery.has-nested-images:where(.is-layout-flex).columns-default figure.wp-block-image:not(#individual-image):first-child:nth-last-child(2),.wp-block-gallery.has-nested-images:where(.is-layout-flex).columns-default figure.wp-block-image:not(#individual-image):first-child:nth-last-child(2)~figure.wp-block-image:not(#individual-image){width:calc(50% - var(--wp--style--unstable-gallery-gap, 16px)*.5)}.wp-block-gallery.has-nested-images:where(.is-layout-flex).columns-default figure.wp-block-image:not(#individual-image):first-child:last-child{width:100%}}.wp-block-gallery.has-nested-images:where(.is-layout-flex).alignleft,.wp-block-gallery.has-nested-images:where(.is-layout-flex).alignright{max-width:420px;width:100%}.wp-block-gallery.has-nested-images:where(.is-layout-flex).aligncenter{justify-content:center}.wp-block-gallery.has-nested-images figure.wp-block-image{margin:0;position:relative}.wp-block-gallery.has-nested-images figure.wp-block-image figcaption,.wp-block-gallery.has-nested-images figure.wp-block-image:has(figcaption):before{bottom:0;left:0;max-height:100%;position:absolute;right:0}.wp-block-gallery.has-nested-images figure.wp-block-image:has(figcaption):before{backdrop-filter:blur(3px);content:"";height:100%;mask-image:linear-gradient(0deg,#000 20%,transparent);max-height:3em;pointer-events:none}.wp-block-gallery.has-nested-images figure.wp-block-image figcaption{box-sizing:border-box;color:#fff;font-size:13px;margin:0;overflow:auto;padding:1em;text-align:center;text-shadow:0 0 1.5px #000}.wp-block-gallery.has-nested-images figure.wp-block-image figcaption::-webkit-scrollbar{height:12px;width:12px}.wp-block-gallery.has-nested-images figure.wp-block-image figcaption::-webkit-scrollbar-track{background-color:transparent}.wp-block-gallery.has-nested-images figure.wp-block-image figcaption::-webkit-scrollbar-thumb{background-clip:padding-box;background-color:transparent;border:3px solid transparent;border-radius:8px}.wp-block-gallery.has-nested-images figure.wp-block-image figcaption:focus-within::-webkit-scrollbar-thumb,.wp-block-gallery.has-nested-images figure.wp-block-image figcaption:focus::-webkit-scrollbar-thumb,.wp-block-gallery.has-nested-images figure.wp-block-image figcaption:hover::-webkit-scrollbar-thumb{background-color:hsla(0,0%,100%,.8)}.wp-block-gallery.has-nested-images figure.wp-block-image figcaption{scrollbar-color:transparent transparent;scrollbar-gutter:stable both-edges;scrollbar-width:thin}.wp-block-gallery.has-nested-images figure.wp-block-image figcaption:focus,.wp-block-gallery.has-nested-images figure.wp-block-image figcaption:focus-within,.wp-block-gallery.has-nested-images figure.wp-block-image figcaption:hover{scrollbar-color:hsla(0,0%,100%,.8) transparent}.wp-block-gallery.has-nested-images figure.wp-block-image figcaption{will-change:transform}@media (hover:none){.wp-block-gallery.has-nested-images figure.wp-block-image figcaption{scrollbar-color:hsla(0,0%,100%,.8) transparent}}.wp-block-gallery.has-nested-images figure.wp-block-image figcaption{background:linear-gradient(0deg,rgba(0,0,0,.4),transparent)}.wp-block-gallery.has-nested-images figure.wp-block-image figcaption img{display:inline}.wp-block-gallery.has-nested-images figure.wp-block-image figcaption a{color:inherit}.wp-block-gallery.has-nested-images figure.wp-block-image.has-custom-border img{box-sizing:border-box}.wp-block-gallery.has-nested-images figure.wp-block-image.has-custom-border>a,.wp-block-gallery.has-nested-images figure.wp-block-image.has-custom-border>div,.wp-block-gallery.has-nested-images figure.wp-block-image.is-style-rounded>a,.wp-block-gallery.has-nested-images figure.wp-block-image.is-style-rounded>div{flex:1 1 auto}.wp-block-gallery.has-nested-images figure.wp-block-image.has-custom-border figcaption,.wp-block-gallery.has-nested-images figure.wp-block-image.is-style-rounded figcaption{background:none;color:inherit;flex:initial;margin:0;padding:10px 10px 9px;position:relative;text-shadow:none}.wp-block-gallery.has-nested-images figure.wp-block-image.has-custom-border:before,.wp-block-gallery.has-nested-images figure.wp-block-image.is-style-rounded:before{content:none}:where(.wp-block-gallery.has-nested-images.is-layout-grid)>.blocks-gallery-caption{grid-column:1/-1;text-align:center}
+/*# sourceURL=https://inselparkarena.de/wp-includes/blocks/gallery/style.min.css */
+</style>
+<style id="wp-block-image-inline-css">
+.wp-block-image>a,.wp-block-image>figure>a{color:inherit;display:inline-block}.wp-block-image img{box-sizing:border-box;height:auto;max-width:100%;vertical-align:bottom}@media not (prefers-reduced-motion){.wp-block-image img.hide{visibility:hidden}.wp-block-image img.show{animation:show-content-image .4s}}.wp-block-image[style*=border-radius] img,.wp-block-image[style*=border-radius]>a{border-radius:inherit}.wp-block-image.has-custom-border img{box-sizing:border-box}.wp-block-image.aligncenter{text-align:center}.wp-block-image.alignfull>a,.wp-block-image.alignwide>a{width:100%}.wp-block-image.alignfull img,.wp-block-image.alignwide img{height:auto;width:100%}.wp-block-image .aligncenter,.wp-block-image .alignleft,.wp-block-image .alignright,.wp-block-image.aligncenter,.wp-block-image.alignleft,.wp-block-image.alignright{display:table}.wp-block-image .aligncenter>figcaption,.wp-block-image .alignleft>figcaption,.wp-block-image .alignright>figcaption,.wp-block-image.aligncenter>figcaption,.wp-block-image.alignleft>figcaption,.wp-block-image.alignright>figcaption{caption-side:bottom;display:table-caption}.wp-block-image .alignleft{float:left;margin:.5em 1em .5em 0}.wp-block-image .alignright{float:right;margin:.5em 0 .5em 1em}.wp-block-image .aligncenter{margin-left:auto;margin-right:auto}.wp-block-image :where(figcaption){margin-bottom:1em;margin-top:.5em}.wp-block-image.is-style-circle-mask img{border-radius:9999px}@supports (mask-image:none) or (-webkit-mask-image:none){.wp-block-image.is-style-circle-mask img{border-radius:0;mask-image:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='50'/%3E%3C/svg%3E");mask-mode:alpha;mask-position:center;mask-repeat:no-repeat;mask-size:contain}}:root :where(.wp-block-image.is-style-rounded img,.wp-block-image .is-style-rounded img){border-radius:9999px}.wp-block-image figure{margin:0}.wp-lightbox-container{display:flex;flex-direction:column;position:relative}.wp-lightbox-container img{cursor:zoom-in}.wp-lightbox-container:has(img:hover) button{opacity:1}.wp-lightbox-container button{align-items:center;backdrop-filter:blur(16px) saturate(180%);background-color:rgba(90,90,90,.25);border:none;border-radius:4px;cursor:zoom-in;display:flex;height:20px;justify-content:center;opacity:0;padding:0;position:absolute;right:16px;text-align:center;top:16px;width:20px;z-index:100}@media not (prefers-reduced-motion){.wp-lightbox-container button{transition:opacity .2s ease}}.wp-lightbox-container button:focus-visible{outline:3px auto rgba(90,90,90,.25);outline:3px auto -webkit-focus-ring-color;outline-offset:3px}.wp-lightbox-container button:hover{cursor:pointer;opacity:1}.wp-lightbox-container button:focus{opacity:1}.wp-lightbox-container button:focus,.wp-lightbox-container button:hover,.wp-lightbox-container button:not(:hover):not(:active):not(.has-background){background-color:rgba(90,90,90,.25);border:none}.wp-lightbox-overlay{box-sizing:border-box;cursor:zoom-out;height:100vh;left:0;overflow:hidden;position:fixed;top:0;visibility:hidden;width:100%;z-index:100000}.wp-lightbox-overlay .wp-lightbox-close-button{align-items:center;cursor:pointer;display:flex;font-family:inherit;gap:8px;justify-content:center;line-height:1;min-height:40px;min-width:40px;padding:0 4px;position:absolute;right:calc(env(safe-area-inset-right) + 16px);top:calc(env(safe-area-inset-top) + 16px);z-index:5000000}.wp-lightbox-overlay .wp-lightbox-close-button:focus,.wp-lightbox-overlay .wp-lightbox-close-button:hover,.wp-lightbox-overlay .wp-lightbox-close-button:not(:hover):not(:active):not(.has-background){background:none;border:none}.wp-lightbox-overlay .wp-lightbox-close-button:has(.wp-lightbox-close-text:not([hidden])) .wp-lightbox-close-icon svg{height:1em;width:1em}.wp-lightbox-overlay .wp-lightbox-close-icon svg{display:block}.wp-lightbox-overlay .wp-lightbox-navigation-button-next,.wp-lightbox-overlay .wp-lightbox-navigation-button-prev{align-items:center;bottom:16px;cursor:pointer;display:flex;font-family:inherit;gap:4px;justify-content:center;line-height:1;min-height:40px;min-width:40px;padding:0 8px;position:absolute;z-index:2000002}.wp-lightbox-overlay .wp-lightbox-navigation-button-next[hidden],.wp-lightbox-overlay .wp-lightbox-navigation-button-prev[hidden]{display:none}@media (min-width:960px){.wp-lightbox-overlay .wp-lightbox-navigation-button-next,.wp-lightbox-overlay .wp-lightbox-navigation-button-prev{bottom:50%;transform:translateY(-50%)}}.wp-lightbox-overlay .wp-lightbox-navigation-button-next:focus,.wp-lightbox-overlay .wp-lightbox-navigation-button-next:hover,.wp-lightbox-overlay .wp-lightbox-navigation-button-next:not(:hover):not(:active):not(.has-background),.wp-lightbox-overlay .wp-lightbox-navigation-button-prev:focus,.wp-lightbox-overlay .wp-lightbox-navigation-button-prev:hover,.wp-lightbox-overlay .wp-lightbox-navigation-button-prev:not(:hover):not(:active):not(.has-background){background:none;border:none;padding:0 8px}.wp-lightbox-overlay .wp-lightbox-navigation-button-next:has(.wp-lightbox-navigation-text:not([hidden])) .wp-lightbox-navigation-icon svg,.wp-lightbox-overlay .wp-lightbox-navigation-button-prev:has(.wp-lightbox-navigation-text:not([hidden])) .wp-lightbox-navigation-icon svg{display:block;height:1.5em;width:1.5em}.wp-lightbox-overlay .wp-lightbox-navigation-button-prev{left:calc(env(safe-area-inset-left) + 16px)}.wp-lightbox-overlay .wp-lightbox-navigation-button-next{right:calc(env(safe-area-inset-right) + 16px)}.wp-lightbox-overlay .wp-lightbox-navigation-icon svg{vertical-align:middle}.wp-lightbox-overlay .lightbox-image-container{cursor:default;height:var(--wp--lightbox-container-height);left:50%;overflow:hidden;position:absolute;top:50%;transform:translate(calc(-50% + var(--wp--lightbox-drag-offset, 0px)),-50%);transform-origin:top left;width:var(--wp--lightbox-container-width);z-index:2000001}.wp-lightbox-overlay .wp-block-image{align-items:center;box-sizing:border-box;display:flex;height:100%;justify-content:center;margin:0;position:relative;transform-origin:0 0;width:100%;z-index:3000000}.wp-lightbox-overlay .wp-block-image img{height:var(--wp--lightbox-image-height);min-height:var(--wp--lightbox-image-height);min-width:var(--wp--lightbox-image-width);width:var(--wp--lightbox-image-width)}.wp-lightbox-overlay .wp-block-image figcaption{display:none}.wp-lightbox-overlay .lightbox-thumbnail-container{--wp--lightbox-image-width:var(--wp--lightbox-thumbnail-width);--wp--lightbox-image-height:var(--wp--lightbox-thumbnail-height)}.wp-lightbox-overlay button{background:none;border:none}.wp-lightbox-overlay .scrim{background-color:#fff;height:100%;opacity:.9;position:absolute;width:100%;z-index:2000000}.wp-lightbox-overlay.active{visibility:visible}@media not (prefers-reduced-motion){.wp-lightbox-overlay.active{animation:turn-on-visibility .25s both}.wp-lightbox-overlay.active img{animation:turn-on-visibility .35s both}.wp-lightbox-overlay.show-closing-animation:not(.active){animation:turn-off-visibility .35s both}.wp-lightbox-overlay.show-closing-animation:not(.active) img{animation:turn-off-visibility .25s both}.wp-lightbox-overlay.zoom.active{animation:none;opacity:1;visibility:visible}.wp-lightbox-overlay.zoom.active .lightbox-image-container{animation:lightbox-zoom-in .4s}.wp-lightbox-overlay.zoom.active .lightbox-image-container img{animation:none}.wp-lightbox-overlay.zoom.active .scrim{animation:turn-on-visibility .4s forwards}.wp-lightbox-overlay.zoom.show-closing-animation:not(.active){animation:none}.wp-lightbox-overlay.zoom.show-closing-animation:not(.active) .lightbox-image-container{animation:lightbox-zoom-out .4s}.wp-lightbox-overlay.zoom.show-closing-animation:not(.active) .lightbox-image-container img{animation:none}.wp-lightbox-overlay.zoom.show-closing-animation:not(.active) .scrim{animation:turn-off-visibility .4s forwards}}@keyframes show-content-image{0%{visibility:hidden}99%{visibility:hidden}to{visibility:visible}}@keyframes turn-on-visibility{0%{opacity:0}to{opacity:1}}@keyframes turn-off-visibility{0%{opacity:1;visibility:visible}99%{opacity:0;visibility:visible}to{opacity:0;visibility:hidden}}@keyframes lightbox-zoom-in{0%{clip-path:var(--wp--lightbox-initial-clip);transform:translate(calc((-100vw + var(--wp--lightbox-scrollbar-width))/2 + var(--wp--lightbox-initial-left-position)),calc(-50vh + var(--wp--lightbox-initial-top-position))) scale(var(--wp--lightbox-scale))}to{clip-path:inset(0);transform:translate(-50%,-50%) scale(1)}}@keyframes lightbox-zoom-out{0%{clip-path:inset(0);transform:translate(-50%,-50%) scale(1);visibility:visible}99%{visibility:visible}to{clip-path:var(--wp--lightbox-initial-clip);transform:translate(calc((-100vw + var(--wp--lightbox-scrollbar-width))/2 + var(--wp--lightbox-initial-left-position)),calc(-50vh + var(--wp--lightbox-initial-top-position))) scale(var(--wp--lightbox-scale));visibility:hidden}}
+/*# sourceURL=https://inselparkarena.de/wp-includes/blocks/image/style.min.css */
+</style>
+<style id="wp-block-paragraph-inline-css">
+.is-small-text{font-size:.875em}.is-regular-text{font-size:1em}.is-large-text{font-size:2.25em}.is-larger-text{font-size:3em}.has-drop-cap:not(:focus):first-letter{float:left;font-size:8.4em;font-style:normal;font-weight:100;line-height:.68;margin:.05em .1em 0 0;text-transform:uppercase}body.rtl .has-drop-cap:not(:focus):first-letter{float:none;margin-left:.1em}p.has-drop-cap.has-background{overflow:hidden}:root :where(p.has-background){padding:var(--wp--style--block-background-padding,1.25em 2.375em)}:where(p.has-text-color:not(.has-link-color)) a{color:inherit}p.has-text-align-left[style*="writing-mode:vertical-lr"],p.has-text-align-right[style*="writing-mode:vertical-rl"]{rotate:180deg}
+/*# sourceURL=https://inselparkarena.de/wp-includes/blocks/paragraph/style.min.css */
+</style>
+<style id="wp-block-separator-inline-css">
+@charset "UTF-8";.wp-block-separator{border:none;border-top:2px solid}:root :where(.wp-block-separator.is-style-dots){height:auto;line-height:1;text-align:center}:root :where(.wp-block-separator.is-style-dots):before{color:currentColor;content:"···";font-family:serif;font-size:1.5em;letter-spacing:2em;padding-left:2em}.wp-block-separator.is-style-dots{background:none!important;border:none!important}
+/*# sourceURL=https://inselparkarena.de/wp-includes/blocks/separator/style.min.css */
+</style>
+<style id="wp-block-spacer-inline-css">
+.wp-block-spacer{clear:both}
+/*# sourceURL=https://inselparkarena.de/wp-includes/blocks/spacer/style.min.css */
+</style>
+
+<style id="classic-theme-styles-inline-css">
+/*! This file is auto-generated */
+.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
+/*# sourceURL=/wp-includes/css/classic-themes.min.css */
+</style>
+
+<style id="global-styles-inline-css">
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--color--lokschuppen-schwarz: #000000;--wp--preset--color--lokschuppen-weiss: #ffffff;--wp--preset--color--lokschuppen-hellgrau: #e9efef;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--text-shadow--light: 0.05em 0.05em 0.1em rgba(0, 0, 0, 0.3);--wp--preset--text-shadow--strong: 0.1em 0.1em 0.25em rgba(0, 0, 0, 0.5);--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}.wp-block-button{--wp--preset--dimension--25: 25%;--wp--preset--dimension--50: 50%;--wp--preset--dimension--75: 75%;--wp--preset--dimension--100: 100%;}:where(body) { margin: 0; }:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}body{padding-top: 0px;padding-right: 0px;padding-bottom: 0px;padding-left: 0px;}:root :where(.wp-element-button, .wp-block-button__link){background-color: #32373c;border-width: 0;color: #fff;font-family: inherit;font-size: inherit;font-style: inherit;font-weight: inherit;letter-spacing: inherit;line-height: inherit;padding-top: calc(0.667em + 2px);padding-right: calc(1.333em + 2px);padding-bottom: calc(0.667em + 2px);padding-left: calc(1.333em + 2px);text-decoration: none;text-transform: inherit;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-lokschuppen-schwarz-color{color: var(--wp--preset--color--lokschuppen-schwarz) !important;}.has-lokschuppen-weiss-color{color: var(--wp--preset--color--lokschuppen-weiss) !important;}.has-lokschuppen-hellgrau-color{color: var(--wp--preset--color--lokschuppen-hellgrau) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-lokschuppen-schwarz-background-color{background-color: var(--wp--preset--color--lokschuppen-schwarz) !important;}.has-lokschuppen-weiss-background-color{background-color: var(--wp--preset--color--lokschuppen-weiss) !important;}.has-lokschuppen-hellgrau-background-color{background-color: var(--wp--preset--color--lokschuppen-hellgrau) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-lokschuppen-schwarz-border-color{border-color: var(--wp--preset--color--lokschuppen-schwarz) !important;}.has-lokschuppen-weiss-border-color{border-color: var(--wp--preset--color--lokschuppen-weiss) !important;}.has-lokschuppen-hellgrau-border-color{border-color: var(--wp--preset--color--lokschuppen-hellgrau) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}.has-light-text-shadow{text-shadow: var(--wp--preset--text-shadow--light) !important;}.has-strong-text-shadow{text-shadow: var(--wp--preset--text-shadow--strong) !important;}
+:where(.wp-block-gallery.is-layout-flex){gap: var( --wp--style--gallery-gap-default, var( --gallery-block--gutter-size, var( --wp--style--block-gap, 0.5em ) ) );}:where(.wp-block-gallery.is-layout-grid){gap: var( --wp--style--gallery-gap-default, var( --gallery-block--gutter-size, var( --wp--style--block-gap, 0.5em ) ) );}
+/*# sourceURL=global-styles-inline-css */
+</style>
+
+<link rel='stylesheet' id='cmplz-general-css' href='https://inselparkarena.de/wp-content/plugins/complianz-gdpr/assets/css/cookieblocker.min.css?ver=1797958781' media='all' />
+<link rel='stylesheet' id='fancybox_style-css' href='https://inselparkarena.de/wp-content/themes/InselparkArena/css/jquery.fancybox.min.css?ver=1.1' media='all' />
+<link rel='stylesheet' id='df_styles-css' href='https://inselparkarena.de/wp-content/themes/InselparkArena/css/site.css?ver=1.1' media='all' />
+<link rel='stylesheet' id='cmplz-banner-1-optin-css' href='https://inselparkarena.de/wp-content/uploads/complianz/css/banner-1-optin.css?ver=1797958784' media='all' />
+<script id="jquery-core-js" src="https://inselparkarena.de/wp-includes/js/jquery/jquery.min.js?ver=3.7.1"></script>
+<script id="jquery-migrate-js" src="https://inselparkarena.de/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.6.0"></script>
+<script id="swiperjs-js" src="https://unpkg.com/swiper/swiper-bundle.min.js?ver=8742638cd108d0177fd99b308eb0b289"></script>
+<link rel="https://api.w.org/" href="https://inselparkarena.de/wp-json/" /><link rel="alternate" title="JSON" type="application/json" href="https://inselparkarena.de/wp-json/wp/v2/pages/129" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://inselparkarena.de/xmlrpc.php?rsd" />
+			<style>.cmplz-hidden {
+					display: none !important;
+				}
+
+				/* Sizes the close icon before the banner stylesheet arrives. The
+					same rule is in the generated sheet, and the template carries
+					width/height attributes — but templates/cookiebanner.php is
+					theme-overridable, so a copied template only gets it here. */
+				.cmplz-cookiebanner .cmplz-close svg {
+					width: 20px;
+					height: 20px;
+				}</style>
+				<link rel="icon" href="https://inselparkarena.de/wp-content/uploads/2024/04/cropped-favicon-32x32.png" sizes="32x32" />
+<link rel="icon" href="https://inselparkarena.de/wp-content/uploads/2024/04/cropped-favicon-192x192.png" sizes="192x192" />
+<link rel="apple-touch-icon" href="https://inselparkarena.de/wp-content/uploads/2024/04/cropped-favicon-180x180.png" />
+<meta name="msapplication-TileImage" content="https://inselparkarena.de/wp-content/uploads/2024/04/cropped-favicon-270x270.png" />
+<style id="wp-custom-css">
+#lokTextblock-block_9360557d013ccddb01ce146bccd8997d
+{
+	background-color:#21BFFC;
+	color: #fff;
+	margin-bottom: 50px;
+}
+#lokTextblock-block_9360557d013ccddb01ce146bccd8997d
+{
+	padding-top: 36px;
+}
+
+#lokTextblock-block_9360557d013ccddb01ce146bccd8997d h2 {
+	margin-bottom: 0;
+}
+#lokTextblock-block_9360557d013ccddb01ce146bccd8997d a {
+	color: #fff;
+}
+
+#lokTextblock-block_1fb63baedb151ffbc676f02073d82648 {
+	background-color:#21BFFC;
+	color: #fff;
+	margin-bottom: 50px;
+}
+
+#lokTextblock-block_1fb63baedb151ffbc676f02073d82648 h2 {
+	margin-bottom: 0;
+	margin-top: 36px;
+}
+
+#lokTextblock-block_1fb63baedb151ffbc676f02073d82648 a {
+	color: #fff;
+}
+</style>
+
+	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<script>
+var gform;gform||(document.addEventListener("gform_main_scripts_loaded",function(){gform.scriptsLoaded=!0}),document.addEventListener("gform/theme/scripts_loaded",function(){gform.themeScriptsLoaded=!0}),window.addEventListener("DOMContentLoaded",function(){gform.domLoaded=!0}),gform={domLoaded:!1,scriptsLoaded:!1,themeScriptsLoaded:!1,isFormEditor:()=>"function"==typeof InitializeEditor,callIfLoaded:function(o){return!(!gform.domLoaded||!gform.scriptsLoaded||!gform.themeScriptsLoaded&&!gform.isFormEditor()||(gform.isFormEditor()&&console.warn("The use of gform.initializeOnLoaded() is deprecated in the form editor context and will be removed in Gravity Forms 3.1."),o(),0))},initializeOnLoaded:function(o){gform.callIfLoaded(o)||(document.addEventListener("gform_main_scripts_loaded",()=>{gform.scriptsLoaded=!0,gform.callIfLoaded(o)}),document.addEventListener("gform/theme/scripts_loaded",()=>{gform.themeScriptsLoaded=!0,gform.callIfLoaded(o)}),window.addEventListener("DOMContentLoaded",()=>{gform.domLoaded=!0,gform.callIfLoaded(o)}))},hooks:{action:{},filter:{}},addAction:function(o,r,e,t){gform.addHook("action",o,r,e,t)},addFilter:function(o,r,e,t){gform.addHook("filter",o,r,e,t)},doAction:function(o){gform.doHook("action",o,arguments)},applyFilters:function(o){return gform.doHook("filter",o,arguments)},removeAction:function(o,r){gform.removeHook("action",o,r)},removeFilter:function(o,r,e){gform.removeHook("filter",o,r,e)},addHook:function(o,r,e,t,n){null==gform.hooks[o][r]&&(gform.hooks[o][r]=[]);var d=gform.hooks[o][r];null==n&&(n=r+"_"+d.length),gform.hooks[o][r].push({tag:n,callable:e,priority:t=null==t?10:t})},doHook:function(r,o,e){var t;if(e=Array.prototype.slice.call(e,1),null!=gform.hooks[r][o]&&((o=gform.hooks[r][o]).sort(function(o,r){return o.priority-r.priority}),o.forEach(function(o){"function"!=typeof(t=o.callable)&&(t=window[t]),"action"==r?t.apply(null,e):e[0]=t.apply(null,e)})),"filter"==r)return e[0]},removeHook:function(o,r,t,n){var e;null!=gform.hooks[o][r]&&(e=(e=gform.hooks[o][r]).filter(function(o,r,e){return!!(null!=n&&n!=o.tag||null!=t&&t!=o.priority)}),gform.hooks[o][r]=e)}});
+</script>
+
+
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+	<meta name="description" content="Konzerte, Events, Disco, Messen, Kongresse, Ausstellungen & Feiern" />
+	<meta name="keywords" content="K" />
+
+	<link rel="stylesheet" href="https://unpkg.com/js-datepicker/dist/datepicker.min.css">
+	<script src="https://unpkg.com/js-datepicker"></script>
+	<script src="//cdnjs.cloudflare.com/ajax/libs/ScrollMagic/2.0.7/ScrollMagic.min.js"></script>
+
+
+	<link rel="shortcut icon" type="image/x-icon" href="https://inselparkarena.de/wp-content/themes/InselparkArena/images/favicon.png" />
+	<link rel="apple-touch-icon" href="https://inselparkarena.de/wp-content/themes/InselparkArena/images/apple-touch-icon.png" />
+
+	<link rel="pingback" href="https://inselparkarena.de/xmlrpc.php" />
+	<link rel="alternate" type="application/rss+xml" title="Inselpark Arena Hamburg RSS-Feed" href="https://inselparkarena.de/?feed=rss2" />
+
+	<meta name="language" content="deutsch, de" />
+
+	<meta property='og:title' content='Konzerte, Basketball, Messen, Kongresse und mehr Events im Hamburger Süden – Willkommen in der Inselpark Arena!' />
+	<meta property='twitter:title' content='Konzerte, Basketball, Messen, Kongresse und mehr Events im Hamburger Süden – Willkommen in der Inselpark Arena!' />
+	<meta name='description' content='Konzerte, Basketball, Messen, Kongresse und mehr Events im Hamburger Süden – Willkommen in der Inselpark Arena!'>
+	<meta property='og:description' content='Konzerte, Basketball, Messen, Kongresse und mehr Events im Hamburger Süden – Willkommen in der Inselpark Arena!' />
+	<meta property='twitter:description' content='Konzerte, Basketball, Messen, Kongresse und mehr Events im Hamburger Süden – Willkommen in der Inselpark Arena!' />
+
+
+	<title>Inselpark Arena Hamburg</title>
+
+	<script src="https://inselparkarena.de/wp-content/themes/InselparkArena/js/respond.js"></script>
+
+
+<link rel='stylesheet' id='gforms_reset_css-css' href='https://inselparkarena.de/wp-content/plugins/gravityforms/legacy/css/formreset.min.css?ver=3.3.0' media='all' />
+<link rel='stylesheet' id='gforms_formsmain_css-css' href='https://inselparkarena.de/wp-content/plugins/gravityforms/legacy/css/formsmain.min.css?ver=3.3.0' media='all' />
+<link rel='stylesheet' id='gforms_ready_class_css-css' href='https://inselparkarena.de/wp-content/plugins/gravityforms/legacy/css/readyclass.min.css?ver=3.3.0' media='all' />
+<link rel='stylesheet' id='gforms_browsers_css-css' href='https://inselparkarena.de/wp-content/plugins/gravityforms/legacy/css/browsers.min.css?ver=3.3.0' media='all' />
+<style id="core-block-supports-inline-css">
+.wp-block-gallery.wp-block-gallery-1{--wp--style--unstable-gallery-gap:var( --wp--style--gallery-gap-default, var( --gallery-block--gutter-size, var( --wp--style--block-gap, 0.5em ) ) );}
+/*# sourceURL=core-block-supports-inline-css */
+</style>
+
+</head>
+
+<body data-rsssl=1 data-cmplz=1 class="home wp-singular page-template-default page page-id-129 wp-theme-InselparkArena">
+
+	<div id="sniffer">&nbsp;</div><!-- Zur Feststellung ob Smartphone oder Desktop -->
+
+	<div id="wrapall">
+
+		<header id="header" class="noprint">
+			<div id="secondary">
+				<div class="wrap">
+					<div class="contact">
+						<img src="https://inselparkarena.de/wp-content/themes/InselparkArena/images/Phone-small.svg" alt="Telefonnummer"><a href="tel:040 - 57308610">040 - 57308610</a>
+					</div>
+					<div class="contact">
+						<img src="https://inselparkarena.de/wp-content/themes/InselparkArena/images/Email-small.svg" alt="E-Mail"><a href="mailto:moin@inselparkarena.de">moin@inselparkarena.de</a>
+					</div>
+				</div>
+			</div>
+							<div class="wrap">
+					<div id="nav">
+						<a href="/">
+															<img src="https://inselparkarena.de/wp-content/themes/InselparkArena/images/InselparkArena.png" alt="Inselpark Arena">
+													</a>
+						<nav class="main">
+							<ul id="menu-hauptmenue" class="menu"><li id="menu-item-122" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-122"><a href="/event">Veranstaltungen</a></li>
+<li id="menu-item-127" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-127"><a href="https://inselparkarena.de/anreise-parken/">Anreise &#038; Parken</a></li>
+<li id="menu-item-126" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-126"><a href="https://inselparkarena.de/einlass-sicherheit/">Einlass &#038; Sicherheit</a></li>
+<li id="menu-item-125" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-125"><a href="https://inselparkarena.de/jugendschutz/">Jugendschutz</a></li>
+<li id="menu-item-123" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-123"><a href="https://inselparkarena.de/ueber-die-arena/">Die Arena</a>
+<ul class="sub-menu">
+	<li id="menu-item-229" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-229"><a href="https://inselparkarena.de/ueber-die-arena/#team">Team</a></li>
+	<li id="menu-item-1296" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-1296"><a href="https://inselparkarena.de/ueber-die-arena/#jobs">Jobs</a></li>
+</ul>
+</li>
+<li id="menu-item-124" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-124"><a href="https://inselparkarena.de/informationen-fuer-veranstalterinnen/">Infos für Veranstalter:innen</a></li>
+</ul>						</nav>
+						<div class="spacer"></div>
+					</div>
+				</div>
+										<a id="rwd_menu_link">
+					<span></span>
+					<span></span>
+					<span></span>
+				</a>
+				<div id="mobile_menu">
+											<img src="https://inselparkarena.de/wp-content/themes/InselparkArena/images/InselparkArena.png" alt="Inselpark Arena">
+										<ul id="menu-hauptmenue-1" class="menu"><li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-122"><a href="/event">Veranstaltungen</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-127"><a href="https://inselparkarena.de/anreise-parken/">Anreise &#038; Parken</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-126"><a href="https://inselparkarena.de/einlass-sicherheit/">Einlass &#038; Sicherheit</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-125"><a href="https://inselparkarena.de/jugendschutz/">Jugendschutz</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-123"><a href="https://inselparkarena.de/ueber-die-arena/">Die Arena</a>
+<ul class="sub-menu">
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-229"><a href="https://inselparkarena.de/ueber-die-arena/#team">Team</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-1296"><a href="https://inselparkarena.de/ueber-die-arena/#jobs">Jobs</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-124"><a href="https://inselparkarena.de/informationen-fuer-veranstalterinnen/">Infos für Veranstalter:innen</a></li>
+</ul>				</div>
+					</header>
+		<div id="headerSpacer"></div>
+
+		<section id="content" class="clear">	<article id="copy"class="front article post-129 page type-page status-publish has-post-thumbnail hentry">
+						<div class="content"><a name="copytop" id="copytop" class="clear"></a><div class="lokSlider" id="lokSlider-block_13ff9481277037428c3631e5429572d4">
+    <div>
+        <div class="swiper-container">
+            <div class="swiper-wrapper">
+                                <div class="swiper-slide" style="background-image: url(https://inselparkarena.de/wp-content/uploads/2023/08/20230329_MarvinContessi_Trettmann_003_S.jpg)"></div>
+                            </div>
+        </div>
+        <div class="title shade"></div>
+        <div class="title">
+            <h1><span>MOIN.</span></h1>
+                        <span class="divider white"></span>
+            <p>Die Inselpark Arena ist Hamburgs moderne Multifunktionsarena auf der Elbinsel</p>
+                    </div>
+    </div>
+    <div class="event-search front">
+        <div>
+            <form action="/event" method="get" id="eventSearch">
+                <input type="hidden" name="mode" value="grid">
+                <input type="text" id="dateFrom" data-polyfill="all" value="" id="from" name="from1798028124" placeholder="Startdatum">
+                <input type="text" id="dateTo" data-polyfill="all" value="" id="to1798028124" name="to1798028124" placeholder="Enddatum">
+                <input type="hidden" name="from">
+                <input type="hidden" name="to">
+                <select name="kat">
+                    <option value="">Alle Kategorien</option>
+                    <option value="comedy-kabarett" >Comedy &amp; Kabarett</option><option value="konzert" >Konzert</option><option value="messe-kongress" >Messe &amp; Kongress</option><option value="sport" >Sport</option>                </select>
+                <button type="submit" class="button center"><span>Suchen</span></button>
+            </form>
+        </div>
+    </div>
+</div>
+
+
+
+<p class="wp-block-paragraph"></p>
+
+
+
+<p class="wp-block-paragraph"></p>
+
+
+<div class="lokFeatures" id="lokFeature-block_c279636d192e91e79a2af5bb920db107">
+            <div class="lokFeature">
+            <div class="lokFeatureImg" style="background-image: url(https://inselparkarena.de/wp-content/uploads/2023/08/20230329_MarvinContessi_Trettmann_023_S.jpg);"></div>
+            <div>
+                <span class="coltop"></span>
+                <h3>Veranstaltungen</h3>
+                <p>Die Terminübersicht unserer Konzerte, Basketballspiele &amp; weiterer Events</p>
+                <p class="buttons"><a href="/event" class="button white">Alle Veranstaltungen</a></p>
+            </div>
+        </div>
+            <div class="lokFeature">
+            <div class="lokFeatureImg" style="background-image: url(https://inselparkarena.de/wp-content/uploads/2023/08/MSSP_Inselparkhalle_4334_S.jpg);"></div>
+            <div>
+                <span class="coltop"></span>
+                <h3>Die Arena</h3>
+                <p>Die Geschichte der Arena und wichtige Informationen rund um deinen Besuch</p>
+                <p class="buttons"><a href="https://inselparkarena.de/ueber-die-arena/" class="button white">Mehr erfahren </a></p>
+            </div>
+        </div>
+            <div class="lokFeature">
+            <div class="lokFeatureImg" style="background-image: url(https://inselparkarena.de/wp-content/uploads/2023/08/52536916_2596537857087265_4900996836552081408_o.jpg);"></div>
+            <div>
+                <span class="coltop"></span>
+                <h3>Mieten</h3>
+                <p>Multifunktionale Räumlichkeiten in der Inselpark Arena für deine Veranstaltungen</p>
+                <p class="buttons"><a href="https://inselparkarena.de/ueber-die-arena/" class="button white">Mehr erfahren </a></p>
+            </div>
+        </div>
+    </div>
+
+<div class="logTextblock" id="lokTextblock-block_b250e71a54ec16cf9c3098cacb4afb88">
+    <div class="wrap">
+        <span class="coltop"></span>
+                <h2><strong>Cashless</strong> Arena</h2>
+                <span class="divider"></span>
+        <p style="text-align: center"><img decoding="async" alt="" class="alignnone wp-image-988 size-full" height="100" src="https://inselparkarena.de/wp-content/uploads/2024/11/eic-cashless_100x100_orange.png" width="100"></p>
+<h3 style="text-align: center;margin-top: 0"><strong>Du kannst an allen Tresen, allen Garderoben und bei der Taschenabgabe bargeldlos bezahlen</strong></h3>
+    </div>
+</div>
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+
+
+<div class="logTextblock" id="lokTextblock-block_457269935ad801460fb7d5d42c62485b">
+    <div class="wrap">
+        <span class="coltop"></span>
+                <h2>High<strong>lights</strong></h2>
+                <span class="divider"></span>
+            </div>
+</div>
+
+<div class="lokEventSlider" id="lokEventSlider-block_ffea44bd8a385b2d12d6b75452b17226">
+    <div class="swiper-container">
+        <div class="swiper-wrapper">
+                                                                                                                                                                                                                                <div class="swiper-slide mod41 event highlight">
+                    <div class="img">
+                        <a href="https://inselparkarena.de/event/hamburger-singewettstreit/" class="img">
+                            <img decoding="async" src="https://inselparkarena.de/wp-content/uploads/2026/11/20230225-165804_HaSiWe2023_bb-1920x1080.jpg" alt="">
+                        </a>
+                        <script>console.log("48. Hamburger Singewettstreit",1702)</script>
+                        </a>
+                                                <a href="https://tickets.hamburger-singewettstreit.de/48/" class="button ticket-url" target="_blank" rel="noopener">Tickets&nbsp;kaufen</a>
+                                                <span class="day"><span>27.</span></span>
+                    </div>
+                    <span href="https://inselparkarena.de/event/hamburger-singewettstreit/" class="details">
+                        <div>
+                            <div>
+                                <h3><a href="https://inselparkarena.de/event/hamburger-singewettstreit/">48. Hamburger Singewettstreit</a></h3>
+                                <p class="date">27.02.2027</p>
+                            </div>
+                            <p class="description"></p>
+                        </div>
+                                                <a href="https://tickets.hamburger-singewettstreit.de/48/" class="button ticket-url" target="_blank" rel="noopener">Tickets&nbsp;kaufen</a>
+                                                <a href="https://inselparkarena.de/event/hamburger-singewettstreit/" class="button details">Details</a>
+                    </span>
+                </div>
+                                                                                                                                                                                                                                                                                            <div class="swiper-slide mod41 event highlight">
+                    <div class="img">
+                        <a href="https://inselparkarena.de/event/tobi-krell-2/" class="img">
+                            <img decoding="async" src="https://inselparkarena.de/wp-content/uploads/2026/09/TobiPortraits_cHans-Florian-Hopfner_1-1920x1080.jpg" alt="">
+                        </a>
+                        <script>console.log("Tobi Krell",1652)</script>
+                        </a>
+                                                <a href="https://www.eventim.de/event/tobi-krell-raetsel-wissen-abenteuer-die-grosse-hallentour-2027-inselpark-arena-22351306/?affiliate=GMD&amp;utm_source=google&amp;utm_medium=cpc&amp;utm_campaign=ar_Kinder&amp;utm_agid=201906343139&amp;utm_term=tobi%20krell%20hamburg&amp;creative=830230629546&amp;device=c&amp;placement=&amp;gad_source=1&amp;gad_campaignid=853833748&amp;gbraid=0AAAAAD7CsdPqJuob4isIG_4m7HGQOrF1b&amp;gclid=EAIaIQobChMI97KV-pL4lwMVIaODBx1J4jDdEAAYASAAEgLs9fD_BwE" class="button ticket-url" target="_blank" rel="noopener">Tickets&nbsp;kaufen</a>
+                                                <span class="day"><span>04.</span></span>
+                    </div>
+                    <span href="https://inselparkarena.de/event/tobi-krell-2/" class="details">
+                        <div>
+                            <div>
+                                <h3><a href="https://inselparkarena.de/event/tobi-krell-2/">Tobi Krell</a></h3>
+                                <p class="date">04.09.2027</p>
+                            </div>
+                            <p class="description"></p>
+                        </div>
+                                                <a href="https://www.eventim.de/event/tobi-krell-raetsel-wissen-abenteuer-die-grosse-hallentour-2027-inselpark-arena-22351306/?affiliate=GMD&amp;utm_source=google&amp;utm_medium=cpc&amp;utm_campaign=ar_Kinder&amp;utm_agid=201906343139&amp;utm_term=tobi%20krell%20hamburg&amp;creative=830230629546&amp;device=c&amp;placement=&amp;gad_source=1&amp;gad_campaignid=853833748&amp;gbraid=0AAAAAD7CsdPqJuob4isIG_4m7HGQOrF1b&amp;gclid=EAIaIQobChMI97KV-pL4lwMVIaODBx1J4jDdEAAYASAAEgLs9fD_BwE" class="button ticket-url" target="_blank" rel="noopener">Tickets&nbsp;kaufen</a>
+                                                <a href="https://inselparkarena.de/event/tobi-krell-2/" class="button details">Details</a>
+                    </span>
+                </div>
+                                                                                                                                                    </div>
+    </div>
+    <p class="event-slider-pager" class="text-center">
+        <img decoding="async" class="swiper-prev" src="https://inselparkarena.de/wp-content/themes/InselparkArena/images/Prev.svg" alt="">
+        <span class="swiper-pager"></span>
+        <img decoding="async" class="swiper-next" src="https://inselparkarena.de/wp-content/themes/InselparkArena/images/Next.svg" alt="">
+    </p>
+    <p class="text-center"><a href="/event" class="button white">Zu den Veranstaltungen</a></p>
+</div>
+
+<div class="logTextblock" id="lokTextblock-block_9360557d013ccddb01ce146bccd8997d">
+    <div class="wrap">
+        <span class="coltop"></span>
+                <h2><a href="https://www.eventim-light.com/de/a/672e2808a626947b6ae0d83b" target="_blank" rel="noopener">Jetzt schon <strong>Parktickets</strong> sichern</a></h2>
+                <span class="divider"></span>
+            </div>
+</div>
+
+<div class="logTextblock" id="lokTextblock-block_fb04d46bfbbb8c0beeeb3aac6aa2b862">
+    <div class="wrap">
+        <span class="coltop"></span>
+                <h2>Ein<strong>blicke</strong></h2>
+                <span class="divider"></span>
+            </div>
+</div>
+
+
+<figure class="wp-block-gallery has-nested-images columns-4 is-cropped wp-block-gallery-1 is-layout-flex wp-block-gallery-is-layout-flex">
+<figure class="wp-block-image size-full"><a href="https://edelopticsarena.de/wp-content/uploads/2023/08/20230329_MarvinContessi_Trettmann_003_S.jpg" target="_blank" rel="noopener"><img fetchpriority="high" decoding="async" width="2000" height="1334" data-id="178" src="https://edelopticsarena.de/wp-content/uploads/2023/08/20230329_MarvinContessi_Trettmann_003_S.jpg" alt="" class="wp-image-178" srcset="https://inselparkarena.de/wp-content/uploads/2023/08/20230329_MarvinContessi_Trettmann_003_S.jpg 2000w, https://inselparkarena.de/wp-content/uploads/2023/08/20230329_MarvinContessi_Trettmann_003_S-300x200.jpg 300w, https://inselparkarena.de/wp-content/uploads/2023/08/20230329_MarvinContessi_Trettmann_003_S-1024x683.jpg 1024w, https://inselparkarena.de/wp-content/uploads/2023/08/20230329_MarvinContessi_Trettmann_003_S-768x512.jpg 768w, https://inselparkarena.de/wp-content/uploads/2023/08/20230329_MarvinContessi_Trettmann_003_S-1536x1025.jpg 1536w, https://inselparkarena.de/wp-content/uploads/2023/08/20230329_MarvinContessi_Trettmann_003_S-720x480.jpg 720w" sizes="(max-width: 2000px) 100vw, 2000px" /></a></figure>
+
+
+
+<figure class="wp-block-image size-full"><a href="https://edelopticsarena.de/wp-content/uploads/2023/08/KLAHN_07.10.16_195780.jpg" target="_blank" rel="noopener"><img decoding="async" width="1000" height="667" data-id="183" src="https://edelopticsarena.de/wp-content/uploads/2023/08/KLAHN_07.10.16_195780.jpg" alt="" class="wp-image-183" srcset="https://inselparkarena.de/wp-content/uploads/2023/08/KLAHN_07.10.16_195780.jpg 1000w, https://inselparkarena.de/wp-content/uploads/2023/08/KLAHN_07.10.16_195780-300x200.jpg 300w, https://inselparkarena.de/wp-content/uploads/2023/08/KLAHN_07.10.16_195780-768x512.jpg 768w, https://inselparkarena.de/wp-content/uploads/2023/08/KLAHN_07.10.16_195780-720x480.jpg 720w" sizes="(max-width: 1000px) 100vw, 1000px" /></a></figure>
+
+
+
+<figure class="wp-block-image size-full"><a href="https://edelopticsarena.de/wp-content/uploads/2023/08/20230526_MarvinContessi_@ctssi_WeirdCrimes_006_S.jpg" target="_blank" rel="noopener"><img loading="lazy" decoding="async" width="2000" height="1333" data-id="184" src="https://edelopticsarena.de/wp-content/uploads/2023/08/20230526_MarvinContessi_@ctssi_WeirdCrimes_006_S.jpg" alt="" class="wp-image-184" srcset="https://inselparkarena.de/wp-content/uploads/2023/08/20230526_MarvinContessi_@ctssi_WeirdCrimes_006_S.jpg 2000w, https://inselparkarena.de/wp-content/uploads/2023/08/20230526_MarvinContessi_@ctssi_WeirdCrimes_006_S-300x200.jpg 300w, https://inselparkarena.de/wp-content/uploads/2023/08/20230526_MarvinContessi_@ctssi_WeirdCrimes_006_S-1024x682.jpg 1024w, https://inselparkarena.de/wp-content/uploads/2023/08/20230526_MarvinContessi_@ctssi_WeirdCrimes_006_S-768x512.jpg 768w, https://inselparkarena.de/wp-content/uploads/2023/08/20230526_MarvinContessi_@ctssi_WeirdCrimes_006_S-1536x1024.jpg 1536w, https://inselparkarena.de/wp-content/uploads/2023/08/20230526_MarvinContessi_@ctssi_WeirdCrimes_006_S-720x480.jpg 720w" sizes="auto, (max-width: 2000px) 100vw, 2000px" /></a></figure>
+
+
+
+<figure class="wp-block-image size-full"><a href="https://edelopticsarena.de/wp-content/uploads/2023/08/©2017by-mssp-michael-schwartz-photographie.jpg" target="_blank" rel="noopener"><img loading="lazy" decoding="async" width="1077" height="717" data-id="185" src="https://edelopticsarena.de/wp-content/uploads/2023/08/©2017by-mssp-michael-schwartz-photographie.jpg" alt="" class="wp-image-185" srcset="https://inselparkarena.de/wp-content/uploads/2023/08/©2017by-mssp-michael-schwartz-photographie.jpg 1077w, https://inselparkarena.de/wp-content/uploads/2023/08/©2017by-mssp-michael-schwartz-photographie-300x200.jpg 300w, https://inselparkarena.de/wp-content/uploads/2023/08/©2017by-mssp-michael-schwartz-photographie-1024x682.jpg 1024w, https://inselparkarena.de/wp-content/uploads/2023/08/©2017by-mssp-michael-schwartz-photographie-768x511.jpg 768w, https://inselparkarena.de/wp-content/uploads/2023/08/©2017by-mssp-michael-schwartz-photographie-720x480.jpg 720w" sizes="auto, (max-width: 1077px) 100vw, 1077px" /></a></figure>
+
+
+
+<figure class="wp-block-image size-full"><a href="https://edelopticsarena.de/wp-content/uploads/2023/08/justus.fotos-20230425-DSC07751.jpg" target="_blank" rel="noopener"><img loading="lazy" decoding="async" width="2000" height="1333" data-id="421" src="https://edelopticsarena.de/wp-content/uploads/2023/08/justus.fotos-20230425-DSC07751.jpg" alt="" class="wp-image-421" srcset="https://inselparkarena.de/wp-content/uploads/2023/08/justus.fotos-20230425-DSC07751.jpg 2000w, https://inselparkarena.de/wp-content/uploads/2023/08/justus.fotos-20230425-DSC07751-300x200.jpg 300w, https://inselparkarena.de/wp-content/uploads/2023/08/justus.fotos-20230425-DSC07751-1024x682.jpg 1024w, https://inselparkarena.de/wp-content/uploads/2023/08/justus.fotos-20230425-DSC07751-768x512.jpg 768w, https://inselparkarena.de/wp-content/uploads/2023/08/justus.fotos-20230425-DSC07751-1536x1024.jpg 1536w, https://inselparkarena.de/wp-content/uploads/2023/08/justus.fotos-20230425-DSC07751-720x480.jpg 720w" sizes="auto, (max-width: 2000px) 100vw, 2000px" /></a></figure>
+
+
+
+<figure class="wp-block-image size-full"><a href="https://edelopticsarena.de/wp-content/uploads/2023/08/MSSP_Inselparkhalle_1381_S.jpg" target="_blank" rel="noopener"><img loading="lazy" decoding="async" width="2000" height="1331" data-id="176" src="https://edelopticsarena.de/wp-content/uploads/2023/08/MSSP_Inselparkhalle_1381_S.jpg" alt="" class="wp-image-176" srcset="https://inselparkarena.de/wp-content/uploads/2023/08/MSSP_Inselparkhalle_1381_S.jpg 2000w, https://inselparkarena.de/wp-content/uploads/2023/08/MSSP_Inselparkhalle_1381_S-300x200.jpg 300w, https://inselparkarena.de/wp-content/uploads/2023/08/MSSP_Inselparkhalle_1381_S-1024x681.jpg 1024w, https://inselparkarena.de/wp-content/uploads/2023/08/MSSP_Inselparkhalle_1381_S-768x511.jpg 768w, https://inselparkarena.de/wp-content/uploads/2023/08/MSSP_Inselparkhalle_1381_S-1536x1022.jpg 1536w, https://inselparkarena.de/wp-content/uploads/2023/08/MSSP_Inselparkhalle_1381_S-720x480.jpg 720w" sizes="auto, (max-width: 2000px) 100vw, 2000px" /></a></figure>
+
+
+
+<figure class="wp-block-image size-full"><a href="https://edelopticsarena.de/wp-content/uploads/2023/08/20221020_MarvinContessi_Provinz_007_S.jpg" target="_blank" rel="noopener"><img loading="lazy" decoding="async" width="2000" height="1334" data-id="182" src="https://edelopticsarena.de/wp-content/uploads/2023/08/20221020_MarvinContessi_Provinz_007_S.jpg" alt="" class="wp-image-182" srcset="https://inselparkarena.de/wp-content/uploads/2023/08/20221020_MarvinContessi_Provinz_007_S.jpg 2000w, https://inselparkarena.de/wp-content/uploads/2023/08/20221020_MarvinContessi_Provinz_007_S-300x200.jpg 300w, https://inselparkarena.de/wp-content/uploads/2023/08/20221020_MarvinContessi_Provinz_007_S-1024x683.jpg 1024w, https://inselparkarena.de/wp-content/uploads/2023/08/20221020_MarvinContessi_Provinz_007_S-768x512.jpg 768w, https://inselparkarena.de/wp-content/uploads/2023/08/20221020_MarvinContessi_Provinz_007_S-1536x1025.jpg 1536w, https://inselparkarena.de/wp-content/uploads/2023/08/20221020_MarvinContessi_Provinz_007_S-720x480.jpg 720w" sizes="auto, (max-width: 2000px) 100vw, 2000px" /></a></figure>
+</figure>
+
+
+<div class="logTextblock" id="lokTextblock-block_4e7314e8a031ed36490de2692ed80d56">
+    <div class="wrap">
+        <span class="coltop"></span>
+                <span class="divider"></span>
+        <p style="text-align: center"><img loading="lazy" decoding="async" alt="" class="aligncenter wp-image-255 size-full" height="95" src="https://inselparkarena.de/wp-content/uploads/2023/08/oekostrom.png" width="94"></p>
+<p style="text-align: center">Der gesamte Strombedarf der Inselpark Arena wird mit <strong>100% Ökostrom</strong> von Hamburg Energie gedeckt. So sparen wir über 100 Tonnen CO² pro Jahr, was der CO²-Aufnahme von mehr als 8400 Bäumen entspricht.</p>
+<p style="text-align: center"><strong>Neugierig geworden? Wir freuen uns schon, <a href="/kontakt">bald von dir zu hören</a>.</strong></p>
+    </div>
+</div>
+
+
+<div class="wp-block-button"><a class="wp-block-button__link has-text-align-center no-border-radius wp-element-button" href="https://inselparkarena.de/informationen-fuer-veranstalterinnen/">Weitere Infos</a></div>
+
+
+
+<div style="height:50px" aria-hidden="true" class="wp-block-spacer"></div>
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+
+
+<div class="logTextblock" id="lokTextblock-block_2e971a2c5538712ea9409e379d10a623">
+    <div class="wrap">
+        <span class="coltop"></span>
+                <h2>Wir sind im Team <strong>#gerneperdu</strong></h2>
+                <span class="divider"></span>
+            </div>
+</div>
+
+
+<p class="wp-block-paragraph"></p>
+</div>
+				</article>
+	
+	</section> <!-- content -->
+	</div>
+	<footer>
+		<div id="maps"><div class="cmplz-placeholder-parent"><iframe data-placeholder-image="https://inselparkarena.de/wp-content/plugins/complianz-gdpr/assets/images/placeholders/google-maps-minimal-1280x920.jpg" data-category="marketing" data-service="google-maps" class="cmplz-placeholder-element cmplz-iframe cmplz-iframe-styles cmplz-no-video " data-cmplz-target="src" data-src-cmplz="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2373.4740424722463!2d9.999530777294755!3d53.495726863535204!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47b18e215844181d%3A0x8d032721e7a12827!2sedel-optics.de%20Arena!5e0!3m2!1sde!2sde!4v1692192089113!5m2!1sde!2sde"  src="about:blank"  width="100%" height="100%" frameborder="0" style="border:0;" allowfullscreen="" aria-hidden="false" tabindex="0"></iframe></div></div>
+		<div id="footerWrapper">
+			<div id="contacts">
+				<div class="inner">
+					<div id="navFooter">
+						<nav id="footer">
+							<ul id="menu-footer" class="menu"><li id="menu-item-377" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home current-menu-item page_item page-item-129 current_page_item menu-item-377"><a href="https://inselparkarena.de/" aria-current="page">Startseite</a></li>
+<li id="menu-item-382" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-382"><a href="/event">Veranstaltungen</a></li>
+<li id="menu-item-381" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-381"><a href="https://inselparkarena.de/ueber-die-arena/">Über die Arena</a></li>
+<li id="menu-item-378" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-378"><a href="https://inselparkarena.de/anreise-parken/">Anreise &#038; Parken</a></li>
+<li id="menu-item-379" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-379"><a href="https://inselparkarena.de/einlass-sicherheit/">Einlass &#038; Sicherheit</a></li>
+</ul>						</nav>
+					</div>
+					<div class="address">
+						<p>Inselpark Arena<br>
+Kurt-Emmerich-Platz 10<br>
+21109 Hamburg</p>
+						<p><span><img src="https://inselparkarena.de/wp-content/themes/InselparkArena/images/mail-w.svg"></span><a href="mailto:moin@inselparkarena.de">moin@inselparkarena.de</a></p>
+						<p><span><img src="https://inselparkarena.de/wp-content/themes/InselparkArena/images/phone-w.svg"></span>040 - 57308610</p>
+					</div>
+					<div id="contactFormsFooter">
+						<div id="contactForm" class="show contactForm">
+							<div class="typography">
+								
+                <div class='gf_browser_safari gf_browser_iphone gform_wrapper gform_legacy_markup_wrapper gform-theme--no-framework' data-form-theme='legacy' data-form-index='0' id='gform_wrapper_1' ><form method='post' enctype='multipart/form-data'  id='gform_1'  action='/' data-formid='1' novalidate>
+                        <div class='gform-body gform_body'><ul id='gform_fields_1' class='gform_fields top_label form_sublabel_below description_below validation_below' data-column-layout='fill'><li id="field_1_4" class="gfield gfield--type-honeypot gform_validation_container field_sublabel_below gfield--has-description field_description_below field_validation_below gfield_visibility_visible"><label id='gfield_label_1_4' class='gfield_label gform-field-label' for='input_1_4'><span class='gform-field-label__text'>Company</span></label><div class='ginput_container'><input name='input_4' id='input_1_4' type='text' value='' autocomplete='new-password'/></div><div class='gfield_description' id='gfield_description_1_4'>Dieses Feld dient zur Validierung und sollte nicht verändert werden.</div></li><li id="field_1_1" class="gfield gfield--type-text gf_left_half field_sublabel_below gfield--no-description field_description_below field_validation_below gfield_visibility_visible" data-group-id="16360918" data-field-span="12"><label id='gfield_label_1_1' class='gfield_label gform-field-label' for='input_1_1'><span class='gform-field-label__text'>Name</span></label><div class='ginput_container ginput_container_text'><input name='input_1' id='input_1_1' type='text' value='' class='large'    placeholder='Name'  aria-invalid="false"   /></div></li><li id="field_1_2" class="gfield gfield--type-text gf_right_half field_sublabel_below gfield--no-description field_description_below field_validation_below gfield_visibility_visible" data-group-id="6211b40e" data-field-span="12"><label id='gfield_label_1_2' class='gfield_label gform-field-label' for='input_1_2'><span class='gform-field-label__text'>E-Mail-Adresse</span></label><div class='ginput_container ginput_container_text'><input name='input_2' id='input_1_2' type='text' value='' class='large'    placeholder='E-Mail-Adresse'  aria-invalid="false"   /></div></li><li id="field_1_3" class="gfield gfield--type-textarea field_sublabel_below gfield--no-description field_description_below field_validation_below gfield_visibility_visible" data-group-id="97ab0a6d" data-field-span="12"><label id='gfield_label_1_3' class='gfield_label gform-field-label' for='input_1_3'><span class='gform-field-label__text'>Ihre Nachricht</span></label><div class='ginput_container ginput_container_textarea'><textarea name='input_3' id='input_1_3' class='textarea medium'    placeholder='Nachricht'  aria-invalid="false"   rows='10' cols='50'></textarea></div></li></ul></div><div class='gform-footer gform_footer top_label'> <button type='submit' id='gform_submit_button_1' class='gform_button button' onclick='gform.submission.handleButtonClick(this);' data-submission-type='submit' >Absenden</button> 
+            <input type='hidden' class='gform_hidden' name='gform_submission_method' data-js='gform_submission_method_1' value='postback' />
+            <input type='hidden' class='gform_hidden' name='gform_theme' data-js='gform_theme_1' id='gform_theme_1' value='legacy' />
+            <input type='hidden' class='gform_hidden' name='gform_style_settings' data-js='gform_style_settings_1' id='gform_style_settings_1' value='' />
+            <input type='hidden' class='gform_hidden' name='is_submit_1' value='1' />
+            <input type='hidden' class='gform_hidden' name='gform_submit' value='1' />
+            
+            <input type='hidden' class='gform_hidden' name='gform_currency' data-currency='USD' value='lXz6ZseDZwn5lxTddRe+a6Obked7O58cWAVopy0KjMgn2OmuBCdtM3uJburPAKyxEP2EMMqth0sN3zL3KEhf7cC98XvERrW7ah4vyDQdV3PmLHU=' />
+            <input type='hidden' class='gform_hidden' name='gform_unique_id' value='' />
+            <input type='hidden' class='gform_hidden' name='state_1' value='WyJ7XCJnZm9ybV9zdWJtaXNzaW9uX21ldGhvZFwiOltcIjJiZWM5ZGI0NDZiMjczODRjODk5YzcwZTkyMGUxZmNiMDc0NDA5ZmIyMzlmZDhlYmYwNGM5N2M5MGJlZDEzY2FcIixcIjg5MjRjZjA2MTk4OWFlMTBhZTdhN2FiZjE1MTZjZjI5M2FmMDZmM2NlZThhYzQxOGJlNjk3ZGJhODEwYjRmMmNcIl0sXCJnZm9ybV90aGVtZVwiOlwiOTdlNWRjNDkyYjg1ZDUzMDM4YmEwZWE5MGMyZTQyZmFiM2RhZjZiZGU4N2Q4YzkyODA3YmQ4MDRlYWExZjA3MFwiLFwiZ2Zvcm1fc3R5bGVfc2V0dGluZ3NcIjpcImYzMWJkMWMyMTNkZjcxYjQwMzk1M2U5NjM5YzJlM2Y4MTAwODMxYTBmMzJmZWJkODdmY2Y2YjliYjUyZmIzNDdcIixcImZvcm1faWRcIjpcIjEyODhhMjMzZjY5NjlhY2ZkYWYzZmMxZDc3ODhkMDRkNTU1ZDZjYjVjNzM5YzNhOWEzM2U5YzJiMjI2ZWUxYzFcIixcInVybFwiOlwiODRkNjRjZDcxNDU1MTVjMzU2M2NjMjk5YTU0YTNiN2JiNWIzM2ZhZTRkNTZjMmVhODdlNmE0ZmQxMTk2NGQyOFwiLFwic3RhdGVfdGltZXN0YW1wXCI6XCIwZDA3ZWVlMzBkMmNlMGRlODVlZDc2MGQ5MTk5M2FmYWRhNGQ5MWMxZWY2NGE2OWIxYTRjMGY4NDkwMjNiNmUyXCJ9IiwiNTFiM2M3NzVjMDU3MTVlYmYyYTIzMWRlMGQ5NTlmNWIyMzkwMDVlYjJmOTI3OWI3ZTYxYTE3NzgwMWJkOWUxMyIsMTc5ODAyODEyNF0=' />
+            <input type='hidden' autocomplete='off' class='gform_hidden' name='gform_target_page_number_1' id='gform_target_page_number_1' value='0' />
+            <input type='hidden' autocomplete='off' class='gform_hidden' name='gform_source_page_number_1' id='gform_source_page_number_1' value='1' />
+            <input type='hidden' name='gform_field_values' value='' />
+            
+        </div>
+                        </form>
+                        </div>							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+		</div>
+		<div id="socialMediaLinks">
+			<div>
+				<a href="https://www.facebook.com/InselparkArena/" target="_blank"><img src="https://inselparkarena.de/wp-content/themes/InselparkArena/images/Facebook.svg"></a>
+				<a href="https://www.instagram.com/inselparkarena/" target="_blank"><img src="https://inselparkarena.de/wp-content/themes/InselparkArena/images/Instagram.svg"></a>
+			</div>
+			<span class="divider"></span>
+			<ul id="menu-fuss" class="menu"><li id="menu-item-376" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-376"><a href="https://inselparkarena.de/impressum/">Impressum</a></li>
+<li id="menu-item-1261" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1261"><a href="https://inselparkarena.de/cookie-richtlinie-eu/">Cookie-Richtlinie (EU)</a></li>
+</ul>		</div>
+	</footer>
+	</div>
+	<script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/InselparkArena/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+
+<!-- Consent Management powered by Complianz | GDPR/CCPA Cookie Consent https://wordpress.org/plugins/complianz-gdpr -->
+<div id="cmplz-cookiebanner-container"><div id="cmplz-cookiebanner-1-optin" class="cmplz-cookiebanner cmplz-hidden banner-1 banner-a optin cmplz-bottom-right cmplz-categories-type-view-preferences" aria-modal="true" data-nosnippet="true" role="dialog" aria-live="polite" aria-labelledby="cmplz-header-1-optin" aria-describedby="cmplz-message-1-optin">
+	<div class="cmplz-header">
+		<div class="cmplz-logo"></div>
+		<div class="cmplz-title" id="cmplz-header-1-optin">Zustimmung verwalten</div>
+		<div class="cmplz-close" tabindex="0" role="button" aria-label="Dialog schließen">
+			<svg aria-hidden="true" focusable="false" data-prefix="fas" data-icon="times" class="svg-inline--fa fa-times fa-w-11" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 352 512" width="20" height="20"><path fill="currentColor" d="M242.72 256l100.07-100.07c12.28-12.28 12.28-32.19 0-44.48l-22.24-22.24c-12.28-12.28-32.19-12.28-44.48 0L176 189.28 75.93 89.21c-12.28-12.28-32.19-12.28-44.48 0L9.21 111.45c-12.28 12.28-12.28 32.19 0 44.48L109.28 256 9.21 356.07c-12.28 12.28-12.28 32.19 0 44.48l22.24 22.24c12.28 12.28 32.2 12.28 44.48 0L176 322.72l100.07 100.07c12.28 12.28 32.2 12.28 44.48 0l22.24-22.24c12.28-12.28 12.28-32.19 0-44.48L242.72 256z"></path></svg>
+		</div>
+	</div>
+
+	<div class="cmplz-divider cmplz-divider-header"></div>
+	<div class="cmplz-body">
+		<div class="cmplz-message" id="cmplz-message-1-optin">Um dir ein optimales Erlebnis zu bieten, verwenden wir Technologien wie Cookies, um Geräteinformationen zu speichern und/oder darauf zuzugreifen. Wenn du diesen Technologien zustimmst, können wir Daten wie das Surfverhalten oder eindeutige IDs auf dieser Website verarbeiten. Wenn du deine Zustimmung nicht erteilst oder zurückziehst, können bestimmte Merkmale und Funktionen beeinträchtigt werden.</div>
+		<!-- categories start -->
+		<div class="cmplz-categories">
+			<div class="cmplz-category cmplz-functional">
+				<div class="cmplz-category-header">
+					<span class="cmplz-category-title" id="cmplz-title-functional-1-optin">Funktional</span>
+					<span class='cmplz-always-active'>
+						<span class="cmplz-banner-checkbox">
+							<input type="checkbox"
+									id="cmplz-functional-optin"
+									data-category="cmplz_functional"
+									class="cmplz-consent-checkbox cmplz-functional"
+									size="40"
+									value="1"/>
+							<label class="cmplz-label" for="cmplz-functional-optin"><span class="screen-reader-text">Funktional</span></label>
+						</span>
+						Immer aktiv					</span>
+					<button class="cmplz-category-toggle"
+							aria-expanded="false"
+							aria-controls="cmplz-desc-functional-1-optin"
+							aria-labelledby="cmplz-title-functional-1-optin">
+						<span class="cmplz-icon cmplz-open">
+							<svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" height="18"><path d="M224 416c-8.188 0-16.38-3.125-22.62-9.375l-192-192c-12.5-12.5-12.5-32.75 0-45.25s32.75-12.5 45.25 0L224 338.8l169.4-169.4c12.5-12.5 32.75-12.5 45.25 0s12.5 32.75 0 45.25l-192 192C240.4 412.9 232.2 416 224 416z"/></svg>
+						</span>
+					</button>
+				</div>
+				<div class="cmplz-description" id="cmplz-desc-functional-1-optin" hidden>
+					<span class="cmplz-description-functional">Die technische Speicherung oder der Zugang ist unbedingt erforderlich für den rechtmäßigen Zweck, die Nutzung eines bestimmten Dienstes zu ermöglichen, der vom Teilnehmer oder Nutzer ausdrücklich gewünscht wird, oder für den alleinigen Zweck, die Übertragung einer Nachricht über ein elektronisches Kommunikationsnetz durchzuführen.</span>
+				</div>
+			</div>
+
+			<div class="cmplz-category cmplz-preferences">
+				<div class="cmplz-category-header">
+					<span class="cmplz-category-title" id="cmplz-title-preferences-1-optin">Vorlieben</span>
+					<span class="cmplz-banner-checkbox">
+						<input type="checkbox"
+								id="cmplz-preferences-optin"
+								data-category="cmplz_preferences"
+								class="cmplz-consent-checkbox cmplz-preferences"
+								size="40"
+								value="1"/>
+						<label class="cmplz-label" for="cmplz-preferences-optin"><span class="screen-reader-text">Vorlieben</span></label>
+					</span>
+					<button class="cmplz-category-toggle"
+							aria-expanded="false"
+							aria-controls="cmplz-desc-preferences-1-optin"
+							aria-labelledby="cmplz-title-preferences-1-optin">
+						<span class="cmplz-icon cmplz-open">
+							<svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" height="18"><path d="M224 416c-8.188 0-16.38-3.125-22.62-9.375l-192-192c-12.5-12.5-12.5-32.75 0-45.25s32.75-12.5 45.25 0L224 338.8l169.4-169.4c12.5-12.5 32.75-12.5 45.25 0s12.5 32.75 0 45.25l-192 192C240.4 412.9 232.2 416 224 416z"/></svg>
+						</span>
+					</button>
+				</div>
+				<div class="cmplz-description" id="cmplz-desc-preferences-1-optin" hidden>
+					<span class="cmplz-description-preferences">Die technische Speicherung oder der Zugriff ist für den rechtmäßigen Zweck der Speicherung von Präferenzen erforderlich, die nicht vom Abonnenten oder Benutzer angefordert wurden.</span>
+				</div>
+			</div>
+
+			<div class="cmplz-category cmplz-statistics">
+				<div class="cmplz-category-header">
+					<span class="cmplz-category-title" id="cmplz-title-statistics-1-optin">Statistiken</span>
+					<span class="cmplz-banner-checkbox">
+						<input type="checkbox"
+								id="cmplz-statistics-optin"
+								data-category="cmplz_statistics"
+								class="cmplz-consent-checkbox cmplz-statistics"
+								size="40"
+								value="1"/>
+						<label class="cmplz-label" for="cmplz-statistics-optin"><span class="screen-reader-text">Statistiken</span></label>
+					</span>
+					<button class="cmplz-category-toggle"
+							aria-expanded="false"
+							aria-controls="cmplz-desc-statistics-1-optin"
+							aria-labelledby="cmplz-title-statistics-1-optin">
+						<span class="cmplz-icon cmplz-open">
+							<svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" height="18"><path d="M224 416c-8.188 0-16.38-3.125-22.62-9.375l-192-192c-12.5-12.5-12.5-32.75 0-45.25s32.75-12.5 45.25 0L224 338.8l169.4-169.4c12.5-12.5 32.75-12.5 45.25 0s12.5 32.75 0 45.25l-192 192C240.4 412.9 232.2 416 224 416z"/></svg>
+						</span>
+					</button>
+				</div>
+				<div class="cmplz-description" id="cmplz-desc-statistics-1-optin" hidden>
+					<span class="cmplz-description-statistics">Die technische Speicherung oder der Zugriff, der ausschließlich zu statistischen Zwecken erfolgt.</span>
+					<span class="cmplz-description-statistics-anonymous">Die technische Speicherung oder der Zugriff, der ausschließlich zu anonymen statistischen Zwecken verwendet wird. Ohne eine Vorladung, die freiwillige Zustimmung deines Internetdienstanbieters oder zusätzliche Aufzeichnungen von Dritten können die zu diesem Zweck gespeicherten oder abgerufenen Informationen allein in der Regel nicht dazu verwendet werden, dich zu identifizieren.</span>
+				</div>
+			</div>
+
+			<div class="cmplz-category cmplz-marketing">
+				<div class="cmplz-category-header">
+					<span class="cmplz-category-title" id="cmplz-title-marketing-1-optin">Marketing</span>
+					<span class="cmplz-banner-checkbox">
+						<input type="checkbox"
+								id="cmplz-marketing-optin"
+								data-category="cmplz_marketing"
+								class="cmplz-consent-checkbox cmplz-marketing"
+								size="40"
+								value="1"/>
+						<label class="cmplz-label" for="cmplz-marketing-optin"><span class="screen-reader-text">Marketing</span></label>
+					</span>
+					<button class="cmplz-category-toggle"
+							aria-expanded="false"
+							aria-controls="cmplz-desc-marketing-1-optin"
+							aria-labelledby="cmplz-title-marketing-1-optin">
+						<span class="cmplz-icon cmplz-open">
+							<svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" height="18"><path d="M224 416c-8.188 0-16.38-3.125-22.62-9.375l-192-192c-12.5-12.5-12.5-32.75 0-45.25s32.75-12.5 45.25 0L224 338.8l169.4-169.4c12.5-12.5 32.75-12.5 45.25 0s12.5 32.75 0 45.25l-192 192C240.4 412.9 232.2 416 224 416z"/></svg>
+						</span>
+					</button>
+				</div>
+				<div class="cmplz-description" id="cmplz-desc-marketing-1-optin" hidden>
+					<span class="cmplz-description-marketing">Die technische Speicherung oder der Zugriff ist erforderlich, um Nutzerprofile zu erstellen, um Werbung zu versenden oder um den Nutzer auf einer Website oder über mehrere Websites hinweg zu ähnlichen Marketingzwecken zu verfolgen.</span>
+				</div>
+			</div>
+		</div><!-- categories end -->
+			</div>
+
+	<div class="cmplz-links cmplz-information">
+		<ul>
+			<li><a class="cmplz-link cmplz-manage-options cookie-statement" href="#" data-relative_url="#cmplz-manage-consent-container">Optionen verwalten</a></li>
+			<li><a class="cmplz-link cmplz-manage-third-parties cookie-statement" href="#" data-relative_url="#cmplz-cookies-overview">Dienste verwalten</a></li>
+			<li><a class="cmplz-link cmplz-manage-vendors tcf cookie-statement" href="#" data-relative_url="#cmplz-tcf-wrapper">Verwalten von {vendor_count}-Lieferanten</a></li>
+			<li><a class="cmplz-link cmplz-external cmplz-read-more-purposes tcf" target="_blank" rel="noopener noreferrer nofollow" href="https://cookiedatabase.org/tcf/purposes/" aria-label="Weitere Informationen zu den Zwecken von TCF findest du in der Cookie-Datenbank.">Lese mehr über diese Zwecke</a></li>
+		</ul>
+			</div>
+
+	<div class="cmplz-divider cmplz-footer"></div>
+
+	<div class="cmplz-buttons">
+		<button class="cmplz-btn cmplz-accept">Akzeptieren</button>
+		<button class="cmplz-btn cmplz-deny">Ablehnen</button>
+		<button class="cmplz-btn cmplz-view-preferences">Einstellungen ansehen</button>
+		<button class="cmplz-btn cmplz-save-preferences">Einstellungen speichern</button>
+		<a class="cmplz-btn cmplz-manage-options tcf cookie-statement" href="#" data-relative_url="#cmplz-manage-consent-container">Einstellungen ansehen</a>
+			</div>
+
+
+	<div class="cmplz-documents cmplz-links">
+		<ul>
+			<li><a class="cmplz-link cookie-statement" href="#" data-relative_url="">{title}</a></li>
+			<li><a class="cmplz-link privacy-statement" href="#" data-relative_url="">{title}</a></li>
+			<li><a class="cmplz-link impressum" href="#" data-relative_url="">{title}</a></li>
+		</ul>
+			</div>
+</div>
+</div>
+					<div id="cmplz-manage-consent" data-nosnippet="true"><button class="cmplz-btn cmplz-hidden cmplz-manage-consent manage-consent-1" aria-haspopup="dialog" aria-controls="cmplz-cookiebanner-1-optin">Zustimmung verwalten</button>
+
+</div><script async data-wp-strategy="async" fetchpriority="low" id="comment-reply-js" src="https://inselparkarena.de/wp-includes/js/comment-reply.min.js?ver=8742638cd108d0177fd99b308eb0b289"></script>
+<script id="fancybox_script-js" src="https://inselparkarena.de/wp-content/themes/InselparkArena/js/jquery.fancybox.min.js?ver=1.1"></script>
+<script id="df_lib-js" src="https://inselparkarena.de/wp-content/themes/InselparkArena/js/site.js?ver=1.1"></script>
+<script id="cmplz-cookiebanner-js-extra">
+var complianz = {"prefix":"cmplz_","debug":"","user_banner_id":"1","set_cookies":[],"block_ajax_content":"","banner_version":"11","version":"7.5.10","store_consent":"","do_not_track_enabled":"1","consenttype":"optin","region":"eu","geoip":"","dismiss_timeout":"","disable_cookiebanner":"","soft_cookiewall":"","dismiss_on_scroll":"","cookie_expiry":"365","url":"https://inselparkarena.de/wp-json/complianz/v1/","locale":"lang=de&locale=de_DE","set_cookies_on_root":"","cookie_domain":"","current_policy_id":"22","cookie_path":"/","categories":{"statistics":"Statistiken","marketing":"Marketing"},"tcf_active":"","placeholdertext":"Klicke hier, um {category}-Cookies zu akzeptieren und diesen Inhalt zu aktivieren","css_file":"https://inselparkarena.de/wp-content/uploads/complianz/css/banner-1-optin.css?v=11","page_links":{"eu":{"cookie-statement":{"title":"Cookie-Richtlinie ","url":"https://inselparkarena.de/cookie-richtlinie-eu/"},"impressum":{"title":"Impressum","url":"https://inselparkarena.de/impressum/"}},"us":{"impressum":{"title":"Impressum","url":"https://inselparkarena.de/impressum/"}},"uk":{"impressum":{"title":"Impressum","url":"https://inselparkarena.de/impressum/"}},"ca":{"impressum":{"title":"Impressum","url":"https://inselparkarena.de/impressum/"}},"au":{"impressum":{"title":"Impressum","url":"https://inselparkarena.de/impressum/"}},"za":{"impressum":{"title":"Impressum","url":"https://inselparkarena.de/impressum/"}},"br":{"impressum":{"title":"Impressum","url":"https://inselparkarena.de/impressum/"}}},"tm_categories":"","forceEnableStats":"","preview":"","clean_cookies":"","aria_label":"Klicke hier, um {category}-Cookies zu akzeptieren und diesen Inhalt zu aktivieren","iapi_nav":"fallback","is_cookiepolicy_page":""};
+//# sourceURL=cmplz-cookiebanner-js-extra
+</script>
+<script defer id="cmplz-cookiebanner-js" src="https://inselparkarena.de/wp-content/plugins/complianz-gdpr/cookiebanner/js/complianz.min.js?ver=1797958781"></script>
+<script id="wp-dom-ready-js" src="https://inselparkarena.de/wp-includes/js/dist/dom-ready.min.js?ver=3fe927cab37bf38d6a23"></script>
+<script id="wp-hooks-js" src="https://inselparkarena.de/wp-includes/js/dist/hooks.min.js?ver=f0f188028580e8dc1255"></script>
+<script id="wp-i18n-js" src="https://inselparkarena.de/wp-includes/js/dist/i18n.min.js?ver=1dfe7db3940c23ea9216"></script>
+<script id="wp-i18n-js-after">
+wp.i18n.setLocaleData( { 'text direction\u0004ltr': [ 'ltr' ] } );
+//# sourceURL=wp-i18n-js-after
+</script>
+<script id="wp-a11y-js-translations">
+( function( domain, translations ) {
+	var localeData = translations.locale_data[ domain ] || translations.locale_data.messages;
+	localeData[""].domain = domain;
+	wp.i18n.setLocaleData( localeData, domain );
+} )( "default", {"translation-revision-date":"2026-12-21 16:21:08+0000","generator":"GlotPress\/4.1.0","domain":"messages","locale_data":{"messages":{"":{"domain":"messages","plural-forms":"nplurals=2; plural=n != 1;","lang":"de"},"Notifications":["Benachrichtigungen"]}},"comment":{"reference":"wp-includes\/js\/dist\/a11y.js"}} );
+//# sourceURL=wp-a11y-js-translations
+</script>
+<script id="wp-a11y-js" src="https://inselparkarena.de/wp-includes/js/dist/a11y.min.js?ver=31c6cec5a4ff7aff483d"></script>
+<script id="gform_json-js" defer='defer' src="https://inselparkarena.de/wp-content/plugins/gravityforms/js/jquery.json.min.js?ver=3.3.0"></script>
+<script id="gform_gravityforms-js-extra">
+var gform_i18n = {"datepicker":{"wdOffset":1,"helpTextShort":"Press F1 for help","helpText":"Press the arrow keys to navigate by day, PageUp and PageDown to navigate by month, Alt+PageUp and Alt+PageDown to navigate by year, or Escape to cancel.","openOnFocusHelpText":"Press Down arrow to browse the calendar, or Escape to close.","tooltipTxt":"Press Escape to cancel","disabledTxt":"deaktiviert","markedTxt":"Ausgew\u00e4hlt","prevTxt":"Zur\u00fcck","nextTxt":"Weiter","monthTxt":"Monat","yearTxt":"Jahr","months":["Januar","Februar","M\u00e4rz","April","May","Juni","Juli","August","September","Oktober","November","Dezember"],"days":[{"s":"S","l":"Sonntag"},{"s":"M","l":"Montag"},{"s":"T","l":"Dienstag"},{"s":"W","l":"Mittwoch"},{"s":"T","l":"Donnerstag"},{"s":"F","l":"Freitag"},{"s":"S","l":"Samstag"}]}};
+var gf_legacy_multi = [];
+var gform_gravityforms = {"strings":{"invalid_file_extension":"Dieser Dateityp kann nicht hochgeladen werden. Zul\u00e4ssig sind die folgenden:","file_uploaded":"Die Datei wurde hochgeladen","delete_file":"Diese Datei l\u00f6schen","in_progress":"In Bearbeitung","file_exceeds_limit":"Maximale Dateigr\u00f6\u00dfe \u00fcberschritten","illegal_extension":"Dateityp nicht zul\u00e4ssig.","max_reached":"Maximale Dateianzahl erreicht","unknown_error":"Ein Problem ist beim Speichern der Datei auf dem Server aufgetreten.","currently_uploading":"Bitte warte bis alle Dateien vollst\u00e4ndig hochgeladen wurden.","cancel":"Abbrechen","cancel_upload":"Upload abbrechen","cancelled":"Abgebrochen","error":"Fehler","message":"Nachricht"},"vars":{"images_url":"https://inselparkarena.de/wp-content/plugins/gravityforms/images"}};
+var gf_global = {"gf_currency_config":{"name":"U.S. Dollar","symbol_left":"$","symbol_right":"","symbol_padding":"","thousand_separator":",","decimal_separator":".","decimals":2,"code":"USD"},"base_url":"https://inselparkarena.de/wp-content/plugins/gravityforms","number_formats":[],"version_hash":"5845774a0a87d3aac9be4c84793a8766","countries":{"AF":"Afghanistan","AX":"\u00c5landinseln","AL":"Albanien","DZ":"Algerien","AS":"Amerikanisch-Samoa","AD":"Andorra","AO":"Angola","AI":"Anguilla","AQ":"Antarktis","AG":"Antigua und Barbuda","AR":"Argentinien","AM":"Armenien","AW":"Aruba","AU":"Australien","AT":"\u00d6sterreich","AZ":"Aserbaidschan","BS":"Bahamas","BH":"Bahrain","BD":"Bangladesh","BB":"Barbados","BY":"Wei\u00dfrussland","BE":"Belgien","BZ":"Belize","BJ":"Benin","BM":"Bermuda","BT":"Bhutan","BO":"Bolivien","BQ":"Karibische Niederlande","BA":"Bosnien und Herzegowina","BW":"Botswana","BV":"Bouvetinsel","BR":"Brasilien","IO":"Britisches Territorium im Indischen Ozean","BN":"Brunei Darussalam","BG":"Bulgarien","BF":"Burkina Faso","BI":"Burundi","CV":"Kap Verde","KH":"Kambodscha","CM":"Kamerun","CA":"Kanada","KY":"Caymen Inseln","CF":"Zentralafrikanische Republik","TD":"Tschad","CL":"Chile","CN":"China","CX":"Weihnachtsinsel","CC":"Kokosinseln","CO":"Kolumbien","KM":"Komoren","CD":"Kongo, Demokratische Republik des","CG":"Kongo","CK":"Cookinseln","CR":"Costa Rica","CI":"C\u00f4te d'Ivoire","HR":"Kroatien","CU":"Kuba","CW":"Cura\u00e7ao","CY":"Zypern","CZ":"Tschechien","DK":"D\u00e4nemark","DJ":"Djibouti","DM":"Dominica","DO":"Dominikanische Republik","EC":"Ecuador","EG":"\u00c4gypten","SV":"El Salvador","GQ":"\u00c4quatorial Guinea","ER":"Eritrea","EE":"Estland","SZ":"Eswatini","ET":"\u00c4thopien","FK":"Falklandinseln","FO":"F\u00e4r\u00f6er-Inseln","FJ":"Fidschi","FI":"Finnland","FR":"Frankreich","GF":"Franz\u00f6sisch-Guayana","PF":"Franz\u00f6sisch-Polynesien","TF":"Franz\u00f6sische S\u00fcd- und Antarktisgebiete","GA":"Gabun","GM":"Gambia","GE":"Georgia","DE":"Deutschland","GH":"Ghana","GI":"Gibraltar","GR":"Griechenland","GL":"Gr\u00f6nland","GD":"Grenada","GP":"Guadeloupe","GU":"Guam","GT":"Guatemala","GG":"Guernsey","GN":"Guinea","GW":"Guinea-Bissau","GY":"Guyana","HT":"Haiti","HM":"Heard und McDonaldinseln","VA":"Heiliger Stuhl","HN":"Honduras","HK":"Hongkong","HU":"Ungarn","IS":"Island","IN":"Indien","ID":"Indonesien","IR":"Iran","IQ":"Irak","IE":"Irland","IM":"Isle of Man","IL":"Israel","IT":"Italien","JM":"Jamaika","JP":"Japan","JE":"Jersey","JO":"Jordanien","KZ":"Kasachstan","KE":"Kenia","KI":"Kiribati","KP":"Korea. Demokratische Volksrepublik","KR":"S\u00fcdkorea","KW":"Kuwait","KG":"Kirgistan","LA":"Demokratische Volksrepublik Laos","LV":"Lettland","LB":"Libanon","LS":"Lesotho","LR":"Liberia","LY":"Libyen","LI":"Liechtenstein","LT":"Litauen","LU":"Luxemburg","MO":"Macau","MG":"Madagaskar","MW":"Malawi","MY":"Malaysia","MV":"Malediven","ML":"Mali","MT":"Malta","MH":"Marshall-Inseln","MQ":"Martinique","MR":"Mauretanien","MU":"Mauritius","YT":"Mayotte","MX":"Mexiko","FM":"Mikronesien","MD":"Moldawien","MC":"Monaco","MN":"Mongolei","ME":"Montenegro","MS":"Montserrat","MA":"Marokko","MZ":"Mosambik","MM":"Myanmar","NA":"Namibia","NR":"Nauru","NP":"Nepal","NL":"Niederlande","NC":"Neukaledonien","NZ":"Neuseeland","NI":"Nicaragua","NE":"Niger","NG":"Nigeria","NU":"Niue","NF":"Norfolkinsel","MK":"Nordmazedonien","MP":"N\u00f6rdliche Marianen","NO":"Norwegen","OM":"Oman","PK":"Pakistan","PW":"Palau","PS":"Pal\u00e4stina, Bundesstaat","PA":"Panama","PG":"Papua Neu Guinea","PY":"Paraguay","PE":"Peru","PH":"Philippinen","PN":"Pitcairninseln","PL":"Polen","PT":"Portugal","PR":"Puerto Rico","QA":"Katar","RE":"R\u00e9union","RO":"Rum\u00e4nien","RU":"Russische F\u00f6deration","RW":"Ruanda","BL":"Saint-Barth\u00e9lemy","SH":"St. Helena, Ascension und Tristan da Cunha","KN":"St. Kitts und Nevis","LC":"St. Lucia","MF":"St. Martin","PM":"Saint-Pierre und Miquelon","VC":"St. Vincent und die Grenadinen","WS":"Samoa","SM":"San Marino","ST":"S\u00e3o Tom\u00e9 und Pr\u00edncipe","SA":"Saudi-Arabien","SN":"Senegal","RS":"Serbien","SC":"Seychellen","SL":"Sierra Leone","SG":"Singapur","SX":"Sint Maarten","SK":"Slowakei","SI":"Slovenien","SB":"Salomonen","SO":"Somalia","ZA":"S\u00fcdafrika","GS":"S\u00fcdgeorgien und die S\u00fcdlichen Sandwichinseln","SS":"S\u00fcdsudan","ES":"Spanien","LK":"Sri Lanka","SD":"Sudan","SR":"Surinam","SJ":"Svalbard und Jan Mayen","SE":"Schweden","CH":"Schweiz","SY":"Syrien, Arabische Republik","TW":"Taiwan","TJ":"Tadschikistan","TZ":"Tansania, Vereinte Republik","TH":"Thailand","TL":"Osttimor","TG":"Togo","TK":"Tokelau","TO":"Tonga","TT":"Trinidad und Tobago","TN":"Tunesien","TR":"T\u00fcrkei","TM":"Turkmenistan","TC":"Turks- und Caicosinseln","TV":"Tuvalu","UG":"Uganda","UA":"Ukraine","AE":"Vereinigte Arabische Emirate","GB":"Gro\u00dfbritannien","US":"Vereinigte Staaten von Amerika","UY":"Uruguay","UM":"US Minor Outlying Islands","UZ":"Usbekistan","VU":"Vanuatu","VE":"Venezuela","VN":"Vietnam","VG":"Britische Jungferninseln","VI":"Amerikanische Jungferninseln","WF":"Futuna (Wallis und Futuna)","EH":"Westsahara","YE":"Jemen","ZM":"Sambia","ZW":"Simbabwe"},"strings":{"newRowAdded":"Neue Zeile hinzugef\u00fcgt.","rowRemoved":"Zeile entfernt","formSaved":"Das Formular wurde gespeichert. Der Inhalt beinhaltet den Link zum Zur\u00fcckkehren und Vervollst\u00e4ndigen des Formulars."}};
+//# sourceURL=gform_gravityforms-js-extra
+</script>
+<script id="gform_gravityforms-js" defer='defer' src="https://inselparkarena.de/wp-content/plugins/gravityforms/js/gravityforms.min.js?ver=3.3.0"></script>
+<script id="gform_placeholder-js" defer='defer' src="https://inselparkarena.de/wp-content/plugins/gravityforms/js/placeholders.jquery.min.js?ver=3.3.0"></script>
+<script id="gform_gravityforms_utils-js" defer='defer' src="https://inselparkarena.de/wp-content/plugins/gravityforms/assets/js/dist/utils.min.js?ver=d7e103405223e60d2719f4c330fd11cf"></script>
+<script id="gform_gravityforms_theme_vendors-js" defer='defer' src="https://inselparkarena.de/wp-content/plugins/gravityforms/assets/js/dist/vendor-theme.min.js?ver=1aa1964c86710776ad94499a59e1ebae"></script>
+<script id="gform_gravityforms_theme-js-extra">
+var gform_theme_config = {"common":{"form":{"honeypot":{"version_hash":"5845774a0a87d3aac9be4c84793a8766"},"ajax":{"ajaxurl":"https://inselparkarena.de/wp-admin/admin-ajax.php","ajax_submission_nonce":"efd9273f12","i18n":{"step_announcement":"Schritt %1$s von %2$s, %3$s","unknown_error":"Bei der Bearbeitung deiner Anfrage ist ein unbekannter Fehler aufgetreten. Bitte versuche es erneut.","error_403":"Die Anfrage wurde aus unbekannten Sicherheitsgr\u00fcnden blockiert (Fehler 403). Entferne alle code\u00e4hnlichen Textstellen (Skripte oder Datenbank-Abfragen) und versuche es erneut."}}}},"fields":{"repeater":{"strings":{"item_added":"added.","item_removed":"removed.","renumbered":"and above renumbered.","max_items":"You have reached the maximum number of repeated items.","confirm_delete":"Are you sure you want to remove {label} {number}?"}}},"hmr_dev":"","public_path":"https://inselparkarena.de/wp-content/plugins/gravityforms/assets/js/dist/","config_nonce":"58f3b75ae1"};
+//# sourceURL=gform_gravityforms_theme-js-extra
+</script>
+<script id="gform_gravityforms_theme-js" defer='defer' src="https://inselparkarena.de/wp-content/plugins/gravityforms/assets/js/dist/scripts-theme.min.js?ver=aadb4fd5a52ecf204a2cc5cbd58b14b5"></script>
+<script id="wp-emoji-settings" type="application/json">
+{"baseUrl":"https://s.w.org/images/core/emoji/17.0.2/72x72/","ext":".png","svgUrl":"https://s.w.org/images/core/emoji/17.0.2/svg/","svgExt":".svg","source":{"concatemoji":"https://inselparkarena.de/wp-includes/js/wp-emoji-release.min.js?ver=8742638cd108d0177fd99b308eb0b289"}}
+</script>
+<script type="module">
+/*! This file is auto-generated */
+var e="script#wp-emoji-settings",t=document.querySelector(e);if(!(t instanceof HTMLScriptElement))throw new Error("Element missing: "+e);const o=JSON.parse(t.text),s=(window._wpemojiSettings=o,"wpEmojiSettingsSupports"),i=["flag","emoji"];function c(e){try{var t={supportTests:e,timestamp:(new Date).valueOf()};sessionStorage.setItem(s,JSON.stringify(t))}catch(e){}}function p(e,t,n){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);t=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(n,0,0);const r=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);return t.every((e,t)=>e===r[t])}function f(e,t){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);var n=e.getImageData(16,16,1,1);for(let e=0;e<n.data.length;e++)if(0!==n.data[e])return!1;return!0}function u(e,t,n,r){switch(t){case"flag":return n(e,"\ud83c\udff3\ufe0f\u200d\u26a7\ufe0f","\ud83c\udff3\ufe0f\u200b\u26a7\ufe0f")?!1:!n(e,"\ud83c\udde8\ud83c\uddf6","\ud83c\udde8\u200b\ud83c\uddf6")&&!n(e,"\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f","\ud83c\udff4\u200b\udb40\udc67\u200b\udb40\udc62\u200b\udb40\udc65\u200b\udb40\udc6e\u200b\udb40\udc67\u200b\udb40\udc7f");case"emoji":return!r(e,"\ud83e\udec8")}}function l(e,t,n,r){let a;if(!(a=("undefined"!=typeof WorkerGlobalScope&&self instanceof WorkerGlobalScope?new OffscreenCanvas(300,150):document.createElement("canvas")).getContext("2d",{willReadFrequently:!0})))throw new Error("Unable to obtain a 2D context for the emoji support tests.");a.textBaseline="top",a.font="600 32px Arial";const o={};return e.forEach(e=>{o[e]=t(a,e,n,r)}),o}function g(e){var t=document.createElement("script");t.src=e,t.defer=!0,document.head.appendChild(t)}o.supports={everything:!0,everythingExceptFlag:!0},new Promise(t=>{var e=function(){try{var e=sessionStorage.getItem(s);if(null===e)return null;var t=JSON.parse(e);if("object"==typeof t&&"number"==typeof t.timestamp&&(new Date).valueOf()<t.timestamp+604800&&"object"==typeof t.supportTests)return t.supportTests}catch(e){}return null}();if(e)t(e);else{if("undefined"!=typeof Worker&&"undefined"!=typeof OffscreenCanvas&&"undefined"!=typeof URL&&"function"==typeof URL.createObjectURL&&"undefined"!=typeof Blob)try{var n="postMessage("+l.toString()+"("+[JSON.stringify(i),u.toString(),p.toString(),f.toString()].join(",")+"));",r=new Blob([n],{type:"text/javascript"});const a=new Worker(URL.createObjectURL(r),{name:"wpTestEmojiSupports"});return void(a.onmessage=e=>{c(e.data),a.terminate(),t(e.data)})}catch(e){}e=l(i,u,p,f);c(e),t(e)}}).then(e=>{for(const a in e){var t=a,n=e[t];o.supports[t]=n,o.supports.everything=o.supports.everything&&n,"flag"!==t&&(o.supports.everythingExceptFlag=o.supports.everythingExceptFlag&&n)}var r;o.supports.everythingExceptFlag=o.supports.everythingExceptFlag&&!o.supports.flag,o.supports.everything||((r=o.source||{}).concatemoji?g(r.concatemoji):r.wpemoji&&r.twemoji&&(g(r.twemoji),g(r.wpemoji)))});
+//# sourceURL=https://inselparkarena.de/wp-includes/js/wp-emoji-loader.min.js
+</script>
+<script>
+gform.initializeOnLoaded( function() { jQuery(document).on('gform_post_render', function(event, formId, currentPage){if(formId == 1) {if(typeof Placeholders != 'undefined'){
+                        Placeholders.enable();
+                    }} } );jQuery(document).on('gform_post_conditional_logic', function(event, formId, fields, isInit){} ) } );
+</script>
+<script>
+gform.initializeOnLoaded( function() {jQuery(document).trigger("gform_pre_post_render", [{ formId: "1", currentPage: "1", abort: function() { this.preventDefault(); } }]);        if (event && event.defaultPrevented) {                return;        }        const gformWrapperDiv = document.getElementById( "gform_wrapper_1" );        if ( gformWrapperDiv ) {            const visibilitySpan = document.createElement( "span" );            visibilitySpan.id = "gform_visibility_test_1";            gformWrapperDiv.insertAdjacentElement( "afterend", visibilitySpan );        }        const visibilityTestDiv = document.getElementById( "gform_visibility_test_1" );        let postRenderFired = false;        function triggerPostRender() {            if ( postRenderFired ) {                return;            }            postRenderFired = true;            gform.core.triggerPostRenderEvents( 1, 1 );            if ( visibilityTestDiv ) {                visibilityTestDiv.parentNode.removeChild( visibilityTestDiv );            }        }        function debounce( func, wait, immediate ) {            var timeout;            return function() {                var context = this, args = arguments;                var later = function() {                    timeout = null;                    if ( !immediate ) func.apply( context, args );                };                var callNow = immediate && !timeout;                clearTimeout( timeout );                timeout = setTimeout( later, wait );                if ( callNow ) func.apply( context, args );            };        }        const debouncedTriggerPostRender = debounce( function() {            triggerPostRender();        }, 200 );        if ( visibilityTestDiv && visibilityTestDiv.offsetParent === null ) {            const observer = new MutationObserver( ( mutations ) => {                mutations.forEach( ( mutation ) => {                    if ( mutation.type === 'attributes' && visibilityTestDiv.offsetParent !== null ) {                        debouncedTriggerPostRender();                        observer.disconnect();                    }                });            });            observer.observe( document.body, {                attributes: true,                childList: false,                subtree: true,                attributeFilter: [ 'style', 'class' ],            });        } else {            triggerPostRender();        }    } );
+</script>
+	</body>
+
+	</html>
+<!-- Dynamic page generated in 0.264 seconds. -->
+<!-- Cached page generated by WP-Super-Cache on 2026-12-23 13:15:24 -->
+
+<!-- super cache -->
