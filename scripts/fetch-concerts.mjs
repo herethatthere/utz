@@ -12,6 +12,7 @@
 import { readFile, writeFile } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 import { normName } from '../assets/library.js';
+import { fetchVenues, fetchRA, raArea, makeMatcher } from './sources.mjs';
 
 const ROOT = new URL('../', import.meta.url);
 const TZ = 'Europe/Berlin';
@@ -175,7 +176,9 @@ function merge(a, b) {
     for (const k of ['priceMin', 'priceMax', 'currency', 'priceChecked', 'saleStart']) if (b[k] != null) out[k] = b[k];
   }
   out.status = b.status || a.status || null;
-  // Ticketmaster ist maßgeblich; "ausverkauft" aus Bandsintown gewinnt trotzdem
+  if (b.source !== 'ticketmaster' && b.priceMin != null && a.priceMin == null) { out.priceMin = b.priceMin; out.currency = b.currency; out.priceChecked = b.priceChecked; }
+  if (b.lastSeen) out.lastSeen = b.lastSeen;
+  // Ticketmaster ist maßgeblich; "ausverkauft" aus anderen Quellen gewinnt trotzdem
   out.availability = b.source === 'ticketmaster'
     ? (b.availability ?? a.availability ?? null)
     : (b.availability === 'soldout' ? 'soldout' : (a.availability ?? b.availability ?? null));
@@ -197,7 +200,7 @@ console.log(`Heute: ${today}. Prüfe ${todo.length} von ${artists.length} Artist
 
 const fresh = [];
 let checked = 0, budgetHit = false, authFailed = false;
-if (!haveSource) console.warn('Kein TM_API_KEY und keine BIT_APP_ID gesetzt: überspringe Abruf, verarbeite nur Erinnerungen.');
+if (!haveSource) console.log('Ticketmaster/Bandsintown: kein Schlüssel gesetzt, übersprungen.');
 else {
   for (const artist of todo) {
     const nk = normName(artist.name);
@@ -230,6 +233,64 @@ else {
       }
     }
   }
+}
+
+// ---------- Schlüssellose Quellen: Venues + Resident Advisor ----------
+const srcCfg = config.sources || {};
+const nowIso = new Date().toISOString();
+const matcher = makeMatcher(artists);
+state.sourcesInit = state.sourcesInit || {};
+const sourceOk = {};
+async function addRaw(raw, srcName) {
+  const firstRun = !state.sourcesInit[srcName];
+  let n = 0;
+  for (const r of raw) {
+    if (!r.date || r.date < today) continue;
+    for (const a of matcher(r.title, r.artists || [])) {
+      const ev = {
+        artist: a.name, date: r.date, time: r.time || null, title: r.title, venue: r.venue, city: r.city, country: r.country || 'DE',
+        lat: r.lat ?? null, lon: r.lon ?? null, url: r.url, ticketUrl: r.url,
+        status: r.cancelled ? 'abgesagt' : null, availability: r.soldOut ? 'soldout' : null,
+        priceMin: r.price ?? null, priceMax: null, currency: r.price != null ? 'EUR' : null, priceChecked: r.price != null ? nowIso : null,
+        festival: (r.artists || []).length > 4, lineup: (r.artists || [a.name]).slice(0, 12), source: srcName, lastSeen: nowIso
+      };
+      const id = idOf(keyOf(ev));
+      const existing = events.get(id);
+      if (existing) events.set(id, merge(existing, ev));
+      else {
+        const e = merge({ id, firstSeen: nowIso, initial: firstRun }, ev);
+        events.set(id, e);
+        if (!firstRun) fresh.push(e);
+      }
+      n++;
+    }
+  }
+  state.sourcesInit[srcName] = true;
+  return n;
+}
+if (srcCfg.venues !== false) {
+  console.log('Venues Hamburg:');
+  const raw = await fetchVenues(m => console.log(m));
+  sourceOk.venue = raw.length > 0;
+  if (raw.length) console.log(`  -> ${await addRaw(raw, 'venue')} Treffer mit deiner Mediathek`);
+}
+if (srcCfg.residentAdvisor !== false) {
+  state.raAreas = state.raAreas || {};
+  for (const w of config.watch || []) {
+    try {
+      const area = state.raAreas[w.name] || await raArea(w.name);
+      if (!area) { console.log(`  Resident Advisor: keine Region für ${w.name}`); continue; }
+      state.raAreas[w.name] = area;
+      const raw = await fetchRA(area, w, m => console.log(m));
+      sourceOk.ra = sourceOk.ra || raw.length > 0;
+      console.log(`  -> ${await addRaw(raw, 'ra')} Treffer mit deiner Mediathek`);
+    } catch (err) { console.log(`  Resident Advisor ${w.name}: Fehler ${err.message}`); }
+  }
+}
+// Termine, die nur aus Venues/RA stammen und dort seit 4 Tagen fehlen, entfernen (abgesagt oder verschoben)
+for (const [id, e] of events) {
+  const srcs = e.sources || [e.source];
+  if (srcs.every(x => x === 'venue' || x === 'ra') && e.lastSeen && (Date.now() - Date.parse(e.lastSeen)) > 4 * 864e5 && srcs.every(x => sourceOk[x])) events.delete(id);
 }
 
 // Ticketmaster Inventory Status: "wenige Tickets" / "ausverkauft" (nur falls der Key dafür freigeschaltet ist)
@@ -266,7 +327,7 @@ await writeJSON('data/concerts.json', {
   updated: new Date().toISOString(),
   checkedArtists: haveSource ? checked : (prev.checkedArtists ?? 0),
   totalArtists: artists.length,
-  sources: { ticketmaster: !!env.TM_API_KEY, bandsintown: !!env.BIT_APP_ID, web: list.some(e => (e.sources || []).includes('web')) },
+  sources: { ticketmaster: !!env.TM_API_KEY && !authFailed, bandsintown: !!env.BIT_APP_ID, venues: !!sourceOk.venue, residentAdvisor: !!sourceOk.ra, web: list.some(e => (e.sources || []).includes('web')) },
   events: list
 });
 

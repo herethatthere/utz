@@ -5,6 +5,7 @@ Persönlicher Konzert-Feed auf Basis der eigenen Apple-Music-Mediathek. Läuft k
 ## So funktioniert es
 
 - `data/artists.json` enthält alle Artists der Mediathek mit Ranking. Score = 65 % Plays + 35 % Songanzahl (beides logarithmisch), plus bis zu 5 Punkte für Favoriten. Kollaborationen wie „Mine & Fatoni“ werden auf die Einzel-Artists verteilt.
+- Hauptquellen ohne Schlüssel: die Programmseiten von zehn Hamburger Venues (Mojo, Große Freiheit 36, Uebel & Gefährlich, Knust, Logo, Markthalle, Gruenspan, Fabrik, Barclays Arena, Stadtpark Open Air) und Resident Advisor für alle Städte aus `config.json`. Die Leser stehen in `scripts/sources.mjs`. Baut eine Venue ihre Website um, liefert sie 0 Termine, bis der Leser angepasst ist; das steht dann im Log der Action.
 - `scripts/fetch-concerts.mjs` läuft täglich um 07:23 UTC. Die Top 300 werden jeden Tag geprüft, der Rest rotierend in 7 Tagen. Quellen: Ticketmaster Discovery API und optional Bandsintown.
 - Neue Konzerte gehen als Push raus, wenn sie im Radius einer Stadt aus `config.json` liegen oder ein Top-25-Artist irgendwo spielt. Am Vortag eines Konzerts im Radius kommt eine Erinnerung.
 - Preise und Ticketstatus kommen von Ticketmaster (Preisspanne, Vorverkaufsstart) und Bandsintown (ausverkauft). Ist der Key für die Ticketmaster Inventory Status API freigeschaltet, kommen „wenige Tickets“ und „ausverkauft“ täglich aktuell dazu. Wechselt ein Konzert in deiner Region auf „wenige Tickets“ oder „ausverkauft“, gibt es einen Push.

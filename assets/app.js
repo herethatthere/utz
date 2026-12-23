@@ -361,8 +361,9 @@ function viewSetup(v) {
   v.innerHTML = `<div class="setup">
   <div class="panel" style="--c:var(--yellow)"><h2>Status</h2><div class="kv">
     <span>Stand</span><span>${S.data.updated ? new Date(S.data.updated).toLocaleString('de-DE') : '–'}</span>
+    <span>Venues Hamburg</span><span>${on(src.venues)}</span>
+    <span>Resident Advisor</span><span>${on(src.residentAdvisor)}</span>
     <span>Ticketmaster</span><span>${on(src.ticketmaster)}</span>
-    <span>Bandsintown</span><span>${on(src.bandsintown)}</span>
     <span>Region</span><span>${esc(S.city.name)}, ${S.radius >= 99999 ? 'überall' : S.radius + ' km'}</span>
     <span>Ausgeblendet</span><span>${S.muted.size} Artists ${S.muted.size ? '<button class="pill" id="unmute">Alle zeigen</button>' : ''}</span>
   </div></div>

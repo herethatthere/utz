@@ -14,6 +14,10 @@
     "availability": true,
     "maxPerPush": 8
   },
+  "sources": {
+    "venues": true,
+    "residentAdvisor": true
+  },
   "scan": {
     "dailyTop": 300,
     "rotationDays": 7,
