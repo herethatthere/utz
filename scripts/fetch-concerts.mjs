@@ -241,6 +241,7 @@ const nowIso = new Date().toISOString();
 const matcher = makeMatcher(artists);
 state.sourcesInit = state.sourcesInit || {};
 const sourceOk = {};
+const okVenues = new Set();
 async function addRaw(raw, srcName) {
   const firstRun = !state.sourcesInit[srcName];
   let n = 0;
@@ -270,7 +271,7 @@ async function addRaw(raw, srcName) {
 }
 if (srcCfg.venues !== false) {
   console.log('Venues Hamburg:');
-  const raw = await fetchVenues(m => console.log(m));
+  const raw = await fetchVenues(m => console.log(m), okVenues);
   sourceOk.venue = raw.length > 0;
   if (raw.length) console.log(`  -> ${await addRaw(raw, 'venue')} Treffer mit deiner Mediathek`);
 }
@@ -290,7 +291,8 @@ if (srcCfg.residentAdvisor !== false) {
 // Termine, die nur aus Venues/RA stammen und dort seit 4 Tagen fehlen, entfernen (abgesagt oder verschoben)
 for (const [id, e] of events) {
   const srcs = e.sources || [e.source];
-  if (srcs.every(x => x === 'venue' || x === 'ra') && e.lastSeen && (Date.now() - Date.parse(e.lastSeen)) > 4 * 864e5 && srcs.every(x => sourceOk[x])) events.delete(id);
+  const reachable = srcs.every(x => x === 'ra' ? sourceOk.ra : okVenues.has(e.venue));
+  if (srcs.every(x => x === 'venue' || x === 'ra') && e.lastSeen && (Date.now() - Date.parse(e.lastSeen)) > 4 * 864e5 && reachable) events.delete(id);
 }
 
 // Ticketmaster Inventory Status: "wenige Tickets" / "ausverkauft" (nur falls der Key dafür freigeschaltet ist)

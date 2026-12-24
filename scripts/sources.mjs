@@ -27,7 +27,11 @@ const timeIn = s => { const m = String(s || '').match(/\b([01]?\d|2[0-3]):([0-5]
 const abs = (base, href) => { try { return new URL(href, base).href; } catch { return href; } };
 const soldOutIn = s => /ausverkauft|sold\s*out/i.test(s || '');
 
-async function get(url, { json = false, timeout = 25000 } = {}) {
+async function get(url, opts = {}, tries = 2) {
+  try { return await get1(url, opts); }
+  catch (e) { if (tries <= 1) throw e; await new Promise(r => setTimeout(r, 4000)); return get(url, opts, tries - 1); }
+}
+async function get1(url, { json = false, timeout = 25000 } = {}) {
   const res = await fetch(url, { headers: { 'user-agent': UA, 'accept-language': 'de-DE,de;q=0.9', accept: json ? 'application/json' : 'text/html,*/*' }, redirect: 'follow', signal: AbortSignal.timeout(timeout) });
   if (!res.ok) throw new Error(`HTTP ${res.status}`);
   return json ? res.json() : res.text();
@@ -139,7 +143,7 @@ function barclays(h, b) {
   return out;
 }
 
-export async function fetchVenues(log = console.log) {
+export async function fetchVenues(log = console.log, okVenues = new Set()) {
   const all = [];
   for (const v of VENUES) {
     let list = [];
@@ -148,6 +152,7 @@ export async function fetchVenues(log = console.log) {
       if (!list.length) list = v.parse(await get(v.url), v.url);
     } catch (e) { log(`  ${v.name}: Fehler ${e.message}`); continue; }
     log(`  ${v.name}: ${list.length} Termine`);
+    if (list.length) okVenues.add(v.name);
     for (const e of list.map(clean)) all.push({ ...e, venue: v.name, city: 'Hamburg', country: 'DE', lat: v.lat, lon: v.lon, source: 'venue' });
   }
   return all;
