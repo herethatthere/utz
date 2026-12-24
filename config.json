@@ -18,6 +18,10 @@
     "venues": true,
     "residentAdvisor": true
   },
+  "songs": {
+    "perRun": 200,
+    "country": "DE"
+  },
   "scan": {
     "dailyTop": 300,
     "rotationDays": 7,

@@ -331,6 +331,44 @@ await writeJSON('data/concerts.json', {
   events: list
 });
 
+
+// ---------- Apple-Music-Links zum meistgehörten Song (data/songs.json) ----------
+// iTunes Search API, ohne Schlüssel, ca. 20 Anfragen pro Minute erlaubt.
+{
+  const songs = await readJSON('data/songs.json', {});
+  const cfg = config.songs || {};
+  const perRun = cfg.perRun ?? 200;
+  const country = cfg.country || 'DE';
+  const withShows = new Set(list.map(e => normName(e.artist)));
+  const stale = x => !x || (!x.url && Date.now() - Date.parse(x.checked || 0) > 60 * 864e5);
+  const todoSongs = artists
+    .filter(a => a.topSong && (stale(songs[normName(a.name)]) || songs[normName(a.name)]?.song !== a.topSong))
+    .sort((a, b) => (withShows.has(normName(b.name)) - withShows.has(normName(a.name))) || a.rank - b.rank)
+    .slice(0, perRun);
+  const strip = t => normName(String(t).replace(/\s*[\(\[](feat|ft|with|prod)[^\)\]]*[\)\]]/gi, '').replace(/\s+-\s+.*(remaster|version|edit|mix).*$/i, ''));
+  let found = 0, done = 0;
+  for (const a of todoSongs) {
+    const url = `https://itunes.apple.com/search?term=${encodeURIComponent(a.name + ' ' + a.topSong)}&media=music&entity=song&country=${country}&limit=15`;
+    let res;
+    try {
+      res = await fetch(url, { headers: { accept: 'application/json' }, signal: AbortSignal.timeout(15000) });
+      if (res.status === 403 || res.status === 429) { console.log(`  iTunes-Suche: Limit erreicht nach ${done} Anfragen`); break; }
+      res = res.ok ? await res.json() : null;
+    } catch { res = null; }
+    done++;
+    const rs = res?.results || [];
+    const an = normName(a.name), sn = strip(a.topSong);
+    const artistOk = r => { const x = normName(r.artistName || ''); return x === an || x.includes(an) || an.includes(x); };
+    const hit = rs.find(r => artistOk(r) && strip(r.trackName) === sn)
+      || rs.find(r => artistOk(r) && (strip(r.trackName).startsWith(sn) || sn.startsWith(strip(r.trackName))));
+    songs[an] = { song: a.topSong, url: hit ? hit.trackViewUrl.replace(/[?&]uo=\d+/, '') : null, checked: new Date().toISOString() };
+    if (hit) found++;
+    await sleep(3100);
+  }
+  if (done) console.log(`Apple-Music-Links: ${found} von ${done} gefunden, ${Object.values(songs).filter(x => x.url).length} insgesamt.`);
+  await writeJSON('data/songs.json', songs);
+}
+
 // ---------- Kalender-Abo (data/radar.ics) ----------
 // Notiz pro Termin: immer eine Preiszeile, dazu Ticketstatus und Link
 function icsNotes(e) {

@@ -80,6 +80,16 @@ function toast(msg) {
   document.body.append(t); setTimeout(() => t.remove(), 2200);
 }
 function color(el, i) { el.style.setProperty('--c', `var(${PALETTE[i % PALETTE.length]})`); }
+// Apple-Music-Link zum meistgehörten Song: exakter Link aus data/songs.json, sonst Suche
+function songLink(name) {
+  const k = normName(name);
+  const a = S.artistBy?.get(k);
+  const song = a?.topSong;
+  if (!song) return '';
+  const hit = S.songs?.[k];
+  const url = hit?.url && hit.song === song ? hit.url : `https://music.apple.com/de/search?term=${encodeURIComponent(name + ' ' + song)}`;
+  return `<a class="pill song" href="${esc(url)}" target="_blank" rel="noopener" title="In Apple Music öffnen">♫ ${esc(song)}</a>`;
+}
 // Schriftgröße so wählen, dass der Name in eine Zeile passt
 const fit = name => `--len:${Math.max(6, [...name].length)}`;
 
@@ -123,8 +133,8 @@ function download(name, text, type) {
 // ---------- Daten ----------
 async function load() {
   const get = (p, d) => fetch(p, { cache: 'no-cache' }).then(r => r.ok ? r.json() : d).catch(() => d);
-  const [config, data, artists] = await Promise.all([get('config.json', {}), get('data/concerts.json', { events: [] }), get('data/artists.json', { artists: [] })]);
-  S.config = config; S.data = data; S.artists = artists.artists || [];
+  const [config, data, artists, songs] = await Promise.all([get('config.json', {}), get('data/concerts.json', { events: [] }), get('data/artists.json', { artists: [] }), get('data/songs.json', {})]);
+  S.config = config; S.data = data; S.artists = artists.artists || []; S.songs = songs || {};
   const w = config.watch?.[0];
   if (!S.city) S.city = w ? { name: w.name, lat: w.lat, lon: w.lon } : { name: 'Hamburg', lat: 53.5511, lon: 9.9937 };
   if (!S.radius) S.radius = w?.radiusKm || 60;
@@ -145,6 +155,7 @@ async function load() {
     S.byArtist.get(k).push(e);
   }
   for (const l of S.byArtist.values()) l.sort(byDate);
+  S.artistBy = by;
   header();
   render();
   notifyNew();
@@ -200,6 +211,7 @@ function eventBand(e, i) {
       ${e.ticketUrl || e.url ? `<a class="go" href="${esc(e.ticketUrl || e.url)}" target="_blank" rel="noopener" aria-label="Tickets">→</a>
       <a class="pill dark" href="${esc(e.ticketUrl || e.url)}" target="_blank" rel="noopener">${e.availability === 'soldout' ? 'Restkarten suchen' : 'Tickets'}</a>` : ''}
       <button class="pill cal">+ Kalender</button>
+      ${songLink(e.artist)}
       <button class="pill mute">Artist ausblenden</button>
       ${others.length || e.festival || priceTxt ? `<div class="txt">${[priceTxt, e.festival ? 'Festival' : '', others.length ? 'mit ' + esc(others.join(', ')) : ''].filter(Boolean).join(' · ')}</div>` : ''}
     </div>`;
@@ -237,7 +249,7 @@ function artistBand(a, i) {
       <h3 class="ttl" style="${fit(a.name)}">${esc(a.name)}<span class="ttl2">${near[0] ? long(near[0].date) : shows[0] ? shows[0].city : '—'}</span></h3></div></div>
     <div class="meta">${meta}</div>
     <button class="ico" aria-label="${muted ? 'Wieder anzeigen' : 'Ausblenden'}">${muted ? ICON_BACK : ICON_X}</button>
-    <div class="more">${shows.map(e => `<a class="pill" href="${esc(e.ticketUrl || e.url || '#')}" target="_blank" rel="noopener">${short(e.date)} ${esc(e.city)}${e.availability === 'soldout' ? ' · ausverkauft' : (e.priceMin ?? e.price) != null ? ' · ab ' + euro(e.priceMin ?? e.price) : ''}</a>`).join('') || '<div class="txt">Sobald ein Konzert angekündigt wird, taucht es hier auf.</div>'}</div>`;
+    <div class="more">${songLink(a.name)}${shows.map(e => `<a class="pill" href="${esc(e.ticketUrl || e.url || '#')}" target="_blank" rel="noopener">${short(e.date)} ${esc(e.city)}${e.availability === 'soldout' ? ' · ausverkauft' : (e.priceMin ?? e.price) != null ? ' · ab ' + euro(e.priceMin ?? e.price) : ''}</a>`).join('') || '<div class="txt">Sobald ein Konzert angekündigt wird, taucht es hier auf.</div>'}</div>`;
   el.onclick = ev => { if (!ev.target.closest('button, a')) select(i, true); };
   $('.ico', el).onclick = () => { muted ? S.muted.delete(k) : S.muted.add(k); store.set('muted', [...S.muted]); render(); };
   return el;

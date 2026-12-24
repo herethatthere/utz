@@ -102,8 +102,10 @@ export function rankArtists(plist) {
     if (!isMusic(t)) continue;
     const name = (artistOf(t) || '').trim();
     if (!name || VARIOUS.test(name)) continue;
-    const a = raw.get(name) || { name, plays: 0, tracks: 0, loved: 0 };
-    a.plays += t['Play Count'] || 0;
+    const a = raw.get(name) || { name, plays: 0, tracks: 0, loved: 0, top: null };
+    const pc = t['Play Count'] || 0;
+    if (t['Name'] && (!a.top || pc > a.top.plays)) a.top = { song: t['Name'], album: t['Album'] || '', plays: pc };
+    a.plays += pc;
     a.tracks += 1;
     if (t['Loved'] || t['Favorited']) a.loved += 1;
     raw.set(name, a);
@@ -116,8 +118,9 @@ export function rankArtists(plist) {
   const merged = new Map();
   const add = (name, p) => {
     const k = normName(name);
-    const a = merged.get(k) || { name, plays: 0, tracks: 0, loved: 0 };
+    const a = merged.get(k) || { name, plays: 0, tracks: 0, loved: 0, top: null };
     a.plays += p.plays; a.tracks += p.tracks; a.loved += p.loved;
+    if (p.top && (!a.top || p.top.plays > a.top.plays)) a.top = p.top;
     merged.set(k, a);
   };
   for (const a of raw.values()) {
@@ -137,6 +140,7 @@ export function rankArtists(plist) {
   }
   list.sort((x, y) => y.score - x.score || y.plays - x.plays);
   list.forEach((a, i) => {
+    a.topSong = a.top?.song || null; a.topAlbum = a.top?.album || null; delete a.top;
     a.rank = i + 1;
     a.tier = a.rank <= 25 ? 'S' : a.rank <= 100 ? 'A' : a.rank <= 400 ? 'B' : 'C';
   });

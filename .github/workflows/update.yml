@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths-ignore: ["data/concerts.json", "data/state.json", "data/radar.ics"]
+    paths-ignore: ["data/concerts.json", "data/state.json", "data/radar.ics", "data/songs.json"]
 
 permissions:
   contents: write
@@ -41,7 +41,7 @@ jobs:
         run: |
           git config user.name "konzertradar-bot"
           git config user.email "konzertradar-bot@users.noreply.github.com"
-          git add data/concerts.json data/state.json data/radar.ics
+          git add data/concerts.json data/state.json data/radar.ics data/songs.json
           git diff --cached --quiet || git commit -m "Konzerte aktualisiert $(date -u +%F)"
           git push
       - uses: actions/configure-pages@v5
